@@ -1,0 +1,119 @@
+"""Check the printed MicroATX quadrants and joint stack against the drawing."""
+from pathlib import Path
+import unittest
+
+import numpy as np
+import trimesh
+
+from oomp_populate_helper import build_oomp_id
+import working_mother_board_plate
+import working_populate_mother_board_plate
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class MotherBoardPlateTests(unittest.TestCase):
+    def test_bed_size_and_mounting_geometry(self):
+        part = next(part for part in working_populate_mother_board_plate.main() if "skeleton" not in part["geometry"])
+        folder = ROOT / "parts" / build_oomp_id(part)
+        data = part["geometry"]
+        self.assertEqual(part["mother_board_oomp_id"], "computer_component_mother_board_micro_atx")
+        self.assertEqual(len(data["perimeter"]["m6"]), 68)
+        self.assertEqual(len(data["perimeter"]["m3"]), 64)
+
+        assembled = trimesh.load_mesh(folder / "3dpr_assembled.stl")
+        self.assertTrue(assembled.is_watertight)
+        self.assertEqual(len(assembled.split()), 4)
+        np.testing.assert_allclose(assembled.extents, [269, 269, 7], atol=.03)
+        for quadrant in working_mother_board_plate.QUADRANTS:
+            piece = trimesh.load_mesh(folder / f"3dpr_{quadrant}.stl")
+            self.assertTrue(piece.is_watertight)
+            self.assertEqual(len(piece.split()), 1)
+            self.assertLess(max(piece.extents[:2]), 256)
+            self.assertAlmostEqual(piece.bounds[0, 2], 0)
+
+        # Figure 3 positions transformed to centred CAD coordinates, rear at +Y.
+        mounts = [(-87.63, 111.76), (-41.91, 111.76), (115.57, 88.90),
+                  (-41.91, -43.18), (115.57, -43.18), (-41.91, -115.57),
+                  (115.57, -115.57), (-107.95, -43.18), (-87.63, -43.18)]
+        self.assertFalse(assembled.contains([[x, y, 6.5] for x, y in mounts]).any())
+        self.assertFalse(assembled.contains([[x + 3, y, 3] for x, y in mounts]).any())
+        self.assertTrue(assembled.contains([[x + 3, y, 6.5] for x, y in mounts]).all())
+        for centres in data["perimeter"].values():
+            self.assertFalse(assembled.contains([[x, y, 3.5] for x, y in centres]).any())
+
+        self.assertEqual(len(data["joints"]), 12)
+        self.assertAlmostEqual(data["thread_reach_mm"], 2.4)
+        for joint in data["joints"]:
+            x, y = joint["centre"]
+            self.assertFalse(assembled.contains([[x, y, z] for z in (.5, 3.6, 4.3, 6.9)]).any())
+            self.assertFalse(assembled.contains([[x + 3, y, .5], [x + 3, y, 6.5]]).any())
+            self.assertTrue(assembled.contains([[x + 4, y, 3.8], [x + 4, y, 6.4]]).all())
+
+    def test_skeleton_exports_preserve_hardware_and_open_areas(self):
+        solid, skeleton = working_populate_mother_board_plate.main()
+        data = skeleton["geometry"]
+        folder = ROOT / "parts" / build_oomp_id(skeleton)
+        assembled = trimesh.load_mesh(folder / "3dpr_assembled.stl")
+        self.assertIn("_style_skeleton_", folder.name)
+        self.assertEqual(data["perimeter"], solid["geometry"]["perimeter"])
+        self.assertEqual(data["standoffs"], solid["geometry"]["standoffs"])
+        self.assertEqual(len(data["joints"]), 12)
+        self.assertAlmostEqual(data["thread_reach_mm"], 2.4)
+        np.testing.assert_allclose(assembled.extents, [269, 269, 10], atol=.03)
+        self.assertTrue(assembled.is_watertight)
+        self.assertEqual(len(assembled.split()), 4)
+        for quadrant in working_mother_board_plate.QUADRANTS:
+            piece = trimesh.load_mesh(folder / f"3dpr_{quadrant}.stl")
+            self.assertTrue(piece.is_watertight)
+            self.assertEqual(len(piece.split()), 1)
+            self.assertLess(max(piece.extents[:2]), 256)
+            self.assertAlmostEqual(piece.bounds[0, 2], 0)
+
+        # The 14 mm perimeter ends at 120.5 mm, and the shared rib
+        # at the south-west standoffs spans Y=-43.18 ± 7 mm.
+        self.assertTrue(assembled.contains([[90, 120.6, 5], [120.6, 75, 5], [-64, -36.28, 5],
+                                           [-64, -50.08, 5]]).all())
+        self.assertFalse(assembled.contains([[90, 120.4, 5], [120.4, 75, 5], [-64, -36.08, 5],
+                                            [-64, -50.28, 5]]).any())
+
+        # Probe opposite sides of the R7 tab contour and its mating
+        # 0.35 mm clearance. Select the two bodies via their frame corners.
+        north_west = next(body for body in assembled.split() if body.contains([[-130, 130, 5]])[0])
+        north_east = next(body for body in assembled.split() if body.contains([[130, 130, 5]])[0])
+        joint = next(j for j in data["joints"] if (j["upper"], j["lower"]) == ("north_west", "north_east"))
+        corner = np.array(joint["tongue_centre"]) + np.array(joint["tongue_size"]) / 2 - 7
+        inside, clearance, outside = [[*(corner + radius / np.sqrt(2)), 9.5] for radius in (6.85, 7.17, 7.55)]
+        np.testing.assert_array_equal(north_west.contains([inside, clearance, outside]), [True, False, False])
+        np.testing.assert_array_equal(north_east.contains([inside, clearance, outside]), [False, False, True])
+
+        for mount in data["standoffs"]:
+            x, y = mount["x_mm"], mount["y_mm"]
+            self.assertFalse(assembled.contains([[x + 3, y, 4], [x, y, 9.5]]).any())
+            self.assertTrue(assembled.contains([[x + 3, y, 9.5]])[0])
+        for joint in data["joints"]:
+            x, y = joint["centre"]
+            self.assertFalse(assembled.contains([[x, y, z] for z in (.5, 6.6, 7.3, 9.9)]).any())
+            self.assertTrue(assembled.contains([[x + 4, y, 6.8], [x + 4, y, 9.4]]).all())
+
+    def test_skeleton_layout_accepts_a_rectangular_board(self):
+        ddict_mounts = []
+        ddict_mounts.append({"label": "A", "x_from_left_mm": 40, "y_from_rear_mm": 40})
+        ddict_mounts.append({"label": "B", "x_from_left_mm": 130, "y_from_rear_mm": 111})
+        board = {
+            "id": "computer_component_mother_board_test_rectangular",
+            "mother_board_dimensions": {"width_mm": 180, "depth_mm": 150, "mounts": ddict_mounts},
+            "sources": {},
+        }
+        part = working_populate_mother_board_plate.make_part(board=board, width=14, height=12,
+                                                             depth=10, style="skeleton")
+        data = part["geometry"]
+        self.assertEqual((data["half_x_mm"], data["half_y_mm"]), (104.5, 89.5))
+        self.assertEqual(len(data["joints"]), 8)
+        self.assertEqual(len(data["skeleton"]["quadrants"]), 4)
+        self.assertEqual(part["taxonomy_7"], "test_rectangular")
+
+
+if __name__ == "__main__":
+    unittest.main()

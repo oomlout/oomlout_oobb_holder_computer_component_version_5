@@ -2881,6 +2881,2018 @@ thing:
       r: 1.5
       shape: cylinder
       type: negative
+  - inclusion: 3dpr
+    objects:
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos: &id001
+        - -18.0
+        - -6.0
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos: *id001
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos: *id001
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: laser
+        pos: &id002
+        - -18.0
+        - -6.0
+        - 3.1
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 3dpr
+        pos: *id002
+        r: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 'true'
+        pos: *id002
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+    - - objects:
+        - - depth: 6.0
+            h: 1.7
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.4
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.9
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -1.9
+            r1: 1.8
+            r2: 3.6
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.7
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.9
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        pos:
+        - -18.0
+        - -6.0
+        - 0
+        rot:
+        - 180
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 4.8
+        h: 4.8
+        inclusion: laser
+        pos: &id003
+        - -18.0
+        - 6.0
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 3dpr
+        pos: *id003
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 'true'
+        pos: *id003
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 1.3
+        h: 1.3
+        inclusion: laser
+        pos: &id004
+        - -18.0
+        - 6.0
+        - 4.7
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 3dpr
+        pos: *id004
+        r: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 'true'
+        pos: *id004
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+    - - objects:
+        - depth: 3.1
+          height: 3.1
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.4619999999999997
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        pos:
+        - -18.0
+        - 6.0
+        - -0.1
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 6.2
+        h: 6.2
+        inclusion: laser
+        pos:
+        - -18.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 3dpr
+        pos:
+        - -18.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 'true'
+        pos:
+        - -18.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos: &id005
+        - -6.0
+        - -6.0
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos: *id005
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos: *id005
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: laser
+        pos: &id006
+        - -6.0
+        - -6.0
+        - 3.1
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 3dpr
+        pos: *id006
+        r: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 'true'
+        pos: *id006
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+    - - objects:
+        - - depth: 6.0
+            h: 1.7
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.4
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.9
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -1.9
+            r1: 1.8
+            r2: 3.6
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.7
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.9
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        pos:
+        - -6.0
+        - -6.0
+        - 0
+        rot:
+        - 180
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 4.8
+        h: 4.8
+        inclusion: laser
+        pos: &id007
+        - -6.0
+        - 6.0
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 3dpr
+        pos: *id007
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 'true'
+        pos: *id007
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 1.3
+        h: 1.3
+        inclusion: laser
+        pos: &id008
+        - -6.0
+        - 6.0
+        - 4.7
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 3dpr
+        pos: *id008
+        r: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 'true'
+        pos: *id008
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+    - - objects:
+        - depth: 3.1
+          height: 3.1
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.4619999999999997
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        pos:
+        - -6.0
+        - 6.0
+        - -0.1
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 6.2
+        h: 6.2
+        inclusion: laser
+        pos:
+        - -6.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 3dpr
+        pos:
+        - -6.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 'true'
+        pos:
+        - -6.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos: &id009
+        - 6.0
+        - -6.0
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos: *id009
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos: *id009
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: laser
+        pos: &id010
+        - 6.0
+        - -6.0
+        - 3.1
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 3dpr
+        pos: *id010
+        r: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 'true'
+        pos: *id010
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+    - - objects:
+        - - depth: 6.0
+            h: 1.7
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.4
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.9
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -1.9
+            r1: 1.8
+            r2: 3.6
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.7
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.9
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        pos:
+        - 6.0
+        - -6.0
+        - 0
+        rot:
+        - 180
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 4.8
+        h: 4.8
+        inclusion: laser
+        pos: &id011
+        - 6.0
+        - 6.0
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 3dpr
+        pos: *id011
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 'true'
+        pos: *id011
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 1.3
+        h: 1.3
+        inclusion: laser
+        pos: &id012
+        - 6.0
+        - 6.0
+        - 4.7
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 3dpr
+        pos: *id012
+        r: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 'true'
+        pos: *id012
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+    - - objects:
+        - depth: 3.1
+          height: 3.1
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.4619999999999997
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        pos:
+        - 6.0
+        - 6.0
+        - -0.1
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 6.2
+        h: 6.2
+        inclusion: laser
+        pos:
+        - 6.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 3dpr
+        pos:
+        - 6.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 'true'
+        pos:
+        - 6.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos: &id013
+        - 18.0
+        - -6.0
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos: *id013
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos: *id013
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: laser
+        pos: &id014
+        - 18.0
+        - -6.0
+        - 3.1
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 3dpr
+        pos: *id014
+        r: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 'true'
+        pos: *id014
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+    - - objects:
+        - - depth: 6.0
+            h: 1.7
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.4
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.9
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -1.9
+            r1: 1.8
+            r2: 3.6
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.7
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.9
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        pos:
+        - 18.0
+        - -6.0
+        - 0
+        rot:
+        - 180
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 4.8
+        h: 4.8
+        inclusion: laser
+        pos: &id015
+        - 18.0
+        - 6.0
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 3dpr
+        pos: *id015
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 'true'
+        pos: *id015
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 1.3
+        h: 1.3
+        inclusion: laser
+        pos: &id016
+        - 18.0
+        - 6.0
+        - 4.7
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 3dpr
+        pos: *id016
+        r: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 'true'
+        pos: *id016
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+    - - objects:
+        - depth: 3.1
+          height: 3.1
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.4619999999999997
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        pos:
+        - 18.0
+        - 6.0
+        - -0.1
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 6.2
+        h: 6.2
+        inclusion: laser
+        pos:
+        - 18.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 3dpr
+        pos:
+        - 18.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 'true'
+        pos:
+        - 18.0
+        - 6.0
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+    pos:
+    - 0
+    - 97.4
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+    typetype: p
   components_objects:
   - depth: 3.0
     height: 11

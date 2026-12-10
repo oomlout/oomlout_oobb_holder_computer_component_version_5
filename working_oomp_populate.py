@@ -7,6 +7,8 @@ from oomp_populate_helper import build_oomp_id, write_extras
 
 import working_populate_drive
 import working_populate_fan_plate
+import working_populate_mother_board_plate
+import working_populate_expansion_card_adapter
 import working_nzxt_grid
 import working_graphics_card_support
 
@@ -72,6 +74,10 @@ def main(**kwargs):
     for part in working_populate_drive.main(**kwargs):
         ddict_parts.append(part)
     for part in working_populate_fan_plate.main(**kwargs):
+        ddict_parts.append(part)
+    for part in working_populate_mother_board_plate.main(**kwargs):
+        ddict_parts.append(part)
+    for part in working_populate_expansion_card_adapter.main(**kwargs):
         ddict_parts.append(part)
     for part in working_nzxt_grid.main(**kwargs):
         ddict_parts.append(part)

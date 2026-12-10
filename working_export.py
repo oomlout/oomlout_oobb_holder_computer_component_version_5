@@ -27,12 +27,17 @@ def main(**kwargs):
         part = yaml.safe_load(path.read_text(encoding="utf-8"))
         part_type = part.get("oobb_type")
         if part_filter not in path.parent.name or part_type not in (
-            "drive_tray", "drive_adapter", "nzxt_grid_adapter_plate", "graphics_card_support", "fan_plate"
+            "drive_tray", "drive_adapter", "nzxt_grid_adapter_plate", "graphics_card_support",
+            "fan_plate", "mother_board_plate", "expansion_card_adapter"
         ):
             continue
         gpu_pair = part_type == "graphics_card_support" and part["oobb_details"].get("piece") == "pair"
-        expected_bodies = 2 if gpu_pair else 1
+        board_plate = part_type == "mother_board_plate"
+        fan_plate = part_type == "fan_plate"
         for mode in modes:
+            expected_bodies = 4 if board_plate else (2 if gpu_pair else 1)
+            if fan_plate and mode == "3dpr":
+                expected_bodies = 9
             scad = path.parent / f"{mode}.scad"
             stl = path.parent / f"{mode}.stl"
             if not scad.is_file():
@@ -57,7 +62,32 @@ def main(**kwargs):
             }
             ddict_records.append(record)
             print(f"Exported and checked {stl}", flush=True)
-            if part_type == "fan_plate":
+            if board_plate:
+                from working_mother_board_plate import QUADRANTS
+                if any(max(body.extents[:2]) > part["geometry"]["bed_size_mm"] for body in bodies):
+                    raise ValueError(f"A motherboard plate quadrant exceeds the printer bed: {stl}")
+                record["exports"] = {}
+                for piece in ("assembled", *QUADRANTS):
+                    piece_scad = path.parent / f"{mode}_{piece}.scad"
+                    piece_stl = piece_scad.with_suffix(".stl")
+                    result = subprocess.run([openscad, "--export-format", "binstl", "-o", str(piece_stl), str(piece_scad)],
+                                            capture_output=True, text=True, timeout=300)
+                    if result.returncode or not piece_stl.is_file():
+                        raise RuntimeError(f"OpenSCAD failed for {piece_scad}: {result.stderr}")
+                    piece_mesh = trimesh.load_mesh(piece_stl)
+                    body_count = 4 if piece == "assembled" else 1
+                    piece_bodies = piece_mesh.split()
+                    if not piece_mesh.is_watertight or len(piece_bodies) != body_count or any(body.volume <= 0 for body in piece_bodies):
+                        raise ValueError(f"Expected {body_count} closed bodies: {piece_stl}")
+                    if body_count == 1 and max(piece_mesh.extents[:2]) > part["geometry"]["bed_size_mm"]:
+                        raise ValueError(f"Motherboard plate quadrant exceeds the printer bed: {piece_stl}")
+                    record["exports"][piece] = {
+                        "extent_mm": piece_mesh.extents.tolist(),
+                        "body_count": body_count,
+                        "stl_sha256": hashlib.sha256(piece_stl.read_bytes()).hexdigest(),
+                    }
+                    print(f"Exported and checked {piece_stl}", flush=True)
+            if fan_plate:
                 kit_scad = path.parent / f"{mode}_mounting_adapters.scad"
                 kit_stl = kit_scad.with_suffix(".stl")
                 result = subprocess.run([openscad, "--export-format", "binstl", "-o", str(kit_stl), str(kit_scad)],
@@ -84,10 +114,19 @@ def main(**kwargs):
                     if not extra_mesh.is_watertight or len(extra_mesh.split()) != expected_bodies:
                         raise ValueError(f"Expected {expected_bodies} closed printed bodies: {extra_stl}")
         if render_previews:
+            preview_mode = "true" if gpu_pair or part_type == "expansion_card_adapter" else (
+                "3dpr_assembled" if board_plate else "3dpr")
+            label = "Print geometry: angled and top views"
+            if gpu_pair:
+                label = "Inner piece and wide sleeve with bolt-retaining base"
+            elif board_plate:
+                label = "Assembled MicroATX motherboard mounting plate"
+            elif part_type == "expansion_card_adapter":
+                label = "MicroATX expansion card adapter in installed orientation"
             ddict_jobs.append({
                 "key": path.parent.name,
-                "source": str((path.parent / ("true.stl" if part_type == "graphics_card_support" else "3dpr.stl")).resolve()),
-                "label": "Inner and outer pieces with plates on top" if gpu_pair else "Print geometry: angled and top views",
+                "source": str((path.parent / f"{preview_mode}.stl").resolve()),
+                "label": label,
                 "directory": str((Path("temporary/render") / path.parent.name).resolve()),
             })
     if ddict_jobs:

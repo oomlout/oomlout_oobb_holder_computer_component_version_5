@@ -18,8 +18,11 @@ def main(**kwargs):
     sliding_clearance_mm = kwargs.get("sliding_clearance_mm", .4)
     plate_depth_mm = kwargs.get("plate_depth_mm", 3.0)
     print_gap_mm = kwargs.get("print_gap_mm", 10.0)
-    bolt_socket_flats_mm = kwargs.get("bolt_socket_flats_mm", 10.25)
-    bolt_socket_depth_mm = kwargs.get("bolt_socket_depth_mm", 4.0)
+    bolt_socket_diameter_mm = kwargs.get("bolt_socket_diameter_mm", 20.0)
+    bolt_socket_depth_mm = kwargs.get("bolt_socket_depth_mm", 4.35)
+    bridge_layer_mm = kwargs.get("bridge_layer_mm", 0.3)
+    cap_web_mm = kwargs.get("cap_web_mm", 2.2)
+    retaining_nut_depth_mm = kwargs.get("retaining_nut_depth_mm", 5.2)
     stem_length_25_mm = kwargs.get("stem_length_25_mm", 49.0)
     stem_length_50_mm = kwargs.get("stem_length_50_mm", 67.0)
     stem_length_100_mm = kwargs.get("stem_length_100_mm", 110.0)
@@ -34,7 +37,9 @@ def main(**kwargs):
         settings.update(inner_bore_mm=inner_bore_mm, inner_wall_mm=inner_wall_mm,
                         outer_wall_mm=outer_wall_mm, sliding_clearance_mm=sliding_clearance_mm,
                         plate_depth_mm=plate_depth_mm, print_gap_mm=print_gap_mm,
-                        bolt_socket_flats_mm=bolt_socket_flats_mm, bolt_socket_depth_mm=bolt_socket_depth_mm)
+                        bolt_socket_diameter_mm=bolt_socket_diameter_mm, bolt_socket_depth_mm=bolt_socket_depth_mm,
+                        bridge_layer_mm=bridge_layer_mm,
+                        cap_web_mm=cap_web_mm, retaining_nut_depth_mm=retaining_nut_depth_mm)
         inner = support.layout(piece="inner", **settings)
         outer = support.layout(piece="outer", **settings)
         depth = inner["part_height_mm"]

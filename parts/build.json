@@ -85,10 +85,10 @@
       43.972373962402344,
       113.0
     ],
-    "volume_mm3": 53000.31391836053,
+    "volume_mm3": 53037.89588659259,
     "watertight": true,
     "body_count": 2,
-    "stl_sha256": "3e0d45460718bdb2472c60a2dd845a6d6cb33ed87a78fcdac3210c0286c7b608"
+    "stl_sha256": "fc50a98288409317fd48badb2f57e92dce7dcabdb7ed555dd89d6b2559547888"
   },
   {
     "part_id": "oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth",
@@ -98,10 +98,10 @@
       43.972373962402344,
       113.0
     ],
-    "volume_mm3": 52600.56019535311,
+    "volume_mm3": 52588.256370048075,
     "watertight": true,
     "body_count": 2,
-    "stl_sha256": "a71ad1babec891d1c5d2004e01cf826e68d842d246378545e66ea00916fdbfac"
+    "stl_sha256": "2dbef0293a22e33d8b823427c5e71d06d80a1d195fb4bc71b30f72bb9f463813"
   },
   {
     "part_id": "oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth",
@@ -111,10 +111,10 @@
       43.972373962402344,
       52.0
     ],
-    "volume_mm3": 29834.97066779288,
+    "volume_mm3": 29872.55263602491,
     "watertight": true,
     "body_count": 2,
-    "stl_sha256": "e4d10ebd42f592fc5100732c22c7a5da44f90425c89effabb3ab97bde0fae1dc"
+    "stl_sha256": "9a02d8b8fcb34f301cb336645b75c29cc80ea8d4974808823a7751cc286638f1"
   },
   {
     "part_id": "oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth",
@@ -124,10 +124,10 @@
       43.972373962402344,
       52.0
     ],
-    "volume_mm3": 29435.21712547785,
+    "volume_mm3": 29422.91320695115,
     "watertight": true,
     "body_count": 2,
-    "stl_sha256": "f1090119bd81092344f37adcde8439f82660b8661df759b835f6b426d8b521fa"
+    "stl_sha256": "a725e9493c1c495269032d682b481d427e8a8fa80b16fc2ca3bb75d57e889690"
   },
   {
     "part_id": "oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth",
@@ -137,10 +137,10 @@
       43.972373962402344,
       70.0
     ],
-    "volume_mm3": 36670.64572533744,
+    "volume_mm3": 36708.22769356946,
     "watertight": true,
     "body_count": 2,
-    "stl_sha256": "ec0122f4e47ed9d68d8b0f68212d03c4df78c843684db05013bacb4d4939b2cd"
+    "stl_sha256": "03a885613c4bdd1f4e68c4d6902d38d7ee2a9e7f5473581dc3f0b7629d22ac2e"
   },
   {
     "part_id": "oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth",
@@ -150,10 +150,10 @@
       43.972373962402344,
       70.0
     ],
-    "volume_mm3": 36270.89200233001,
+    "volume_mm3": 36258.58817702496,
     "watertight": true,
     "body_count": 2,
-    "stl_sha256": "982ec0a40994dd5acd0b03ce3098c591ffc17d476590f2d4f0b832f682aa2a4d"
+    "stl_sha256": "a500d759755f858793195341103dd15fea6503b7c4787639fb3768d1d075a44d"
   },
   {
     "part_id": "oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth",
@@ -227,13 +227,13 @@
     "mode": "3dpr",
     "extent_mm": [
       149.0,
-      148.97238159179688,
-      3.0
+      174.7775115966797,
+      6.0
     ],
-    "volume_mm3": 30968.727497482974,
+    "volume_mm3": 32360.80758758866,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "b27ef8949f40c1ef0474fdb81d50ecd5b87489b06c1a2ec66f53189d05943427",
+    "body_count": 9,
+    "stl_sha256": "d0f74a30701c2517a7fdce4fcf82d1e080c5b9a914cdd582bd213b195f7770da",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -257,13 +257,13 @@
     "mode": "3dpr",
     "extent_mm": [
       164.0,
-      163.97238159179688,
-      3.0
+      189.7775115966797,
+      6.0
     ],
-    "volume_mm3": 42340.68165087321,
+    "volume_mm3": 43732.761740978916,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "ff8963803ce48034010c0cd13c83c5a7e204c3b4032bc037ff4ec53dd4a48df4",
+    "body_count": 9,
+    "stl_sha256": "35a2d26ea5d2f5b7fe814e94438688b5305618d1873b678c5f4b41d992d63a6d",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -287,13 +287,13 @@
     "mode": "3dpr",
     "extent_mm": [
       164.0,
-      163.97238159179688,
-      3.0
+      189.7775115966797,
+      6.0
     ],
-    "volume_mm3": 32877.51994509098,
+    "volume_mm3": 34269.60003519667,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "268fbadf6b63e256d35e67bd699bd10b94777dda0602f1cae9307af9da4c48c0",
+    "body_count": 9,
+    "stl_sha256": "055d77fe4254e53bc3c912289f7bb9400f9acc4f143e3d99aba25bff45c83ed9",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -317,13 +317,13 @@
     "mode": "3dpr",
     "extent_mm": [
       179.0,
-      178.97238159179688,
-      3.0
+      204.7775115966797,
+      6.0
     ],
-    "volume_mm3": 45355.82646700896,
+    "volume_mm3": 46747.90655711465,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "790bcc3b385ece13baf8c55750981cf5af90c2a90e74afac294f07c6c7218577",
+    "body_count": 9,
+    "stl_sha256": "b6e571f2fb9654218b32f32ecfc496c9fcfcbfec7337b65425c7f4dc12eb9936",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -347,13 +347,13 @@
     "mode": "3dpr",
     "extent_mm": [
       74.0,
-      73.97237396240234,
-      3.0
+      99.77750396728516,
+      6.0
     ],
-    "volume_mm3": 10158.841405436995,
+    "volume_mm3": 11550.92200077576,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "3f15ae9910611becddc2a1b1125362d368b12a09ba358053a1a1c7eaab0146e0",
+    "body_count": 9,
+    "stl_sha256": "a83a253ff9032804cc5af27c6196326e0889716421129330417cfcc6b07762a2",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -377,13 +377,13 @@
     "mode": "3dpr",
     "extent_mm": [
       89.0,
-      88.97237396240234,
-      3.0
+      114.77750778198242,
+      6.0
     ],
-    "volume_mm3": 15999.033111834282,
+    "volume_mm3": 17391.113706835178,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "8c47ec2ba3dd8b2ab84b1930a8dbaa197d3e6fe2dc9dc111173599c9f4ba9445",
+    "body_count": 9,
+    "stl_sha256": "c52fadf83743b91d3a7a13ab39395e1e9c439f7f2adff838d78c8e4f80d7a940",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -407,13 +407,13 @@
     "mode": "3dpr",
     "extent_mm": [
       89.0,
-      88.97237396240234,
-      3.0
+      114.77750778198242,
+      6.0
     ],
-    "volume_mm3": 13641.421416113486,
+    "volume_mm3": 15033.502011114375,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "520f3b124d6344eaaff7ff3df22702bf767ae2d08f330ca58769fc0055f5a0a9",
+    "body_count": 9,
+    "stl_sha256": "880c7d2cdfed383b4d8e0e7bebcfe0e7adcce3a2e48a9555a33f79b3cba110ad",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -437,13 +437,13 @@
     "mode": "3dpr",
     "extent_mm": [
       104.0,
-      103.97237396240234,
-      3.0
+      129.77750778198242,
+      6.0
     ],
-    "volume_mm3": 20587.965352931984,
+    "volume_mm3": 21980.045672678218,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "e9f60466740c30edda7cdff065ddb86476ffdd5cf561a20c64ac59b418ea56ab",
+    "body_count": 9,
+    "stl_sha256": "91781bb2a8464de6d4daa7e7705602d2785e9c7cf00dbeb32997682208b2a816",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -467,13 +467,13 @@
     "mode": "3dpr",
     "extent_mm": [
       104.0,
-      103.97237396240234,
-      3.0
+      129.77750778198242,
+      6.0
     ],
-    "volume_mm3": 16046.359114225503,
+    "volume_mm3": 17438.439433971736,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "aa6214f1a650dcfce3a10de3096e4740f3687038d76adfd52cedba29fd1ead0c",
+    "body_count": 9,
+    "stl_sha256": "569a1c5aee0eea46bbac84707f317f5ff3d5ff8876bb7088518e1441cc9bfcce",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -497,13 +497,13 @@
     "mode": "3dpr",
     "extent_mm": [
       119.0,
-      118.97237396240234,
-      3.0
+      144.77750778198242,
+      6.0
     ],
-    "volume_mm3": 24099.25517369008,
+    "volume_mm3": 25491.335263795772,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "b6353a3a26528b90ab44896f52328b4e6f82f58a7f1acdd01d9b8f2501498fee",
+    "body_count": 9,
+    "stl_sha256": "a57aafef8d83eadd7fc449e75c618c2a0fe36ad3385b0376e3abf13fc67d0222",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -527,13 +527,13 @@
     "mode": "3dpr",
     "extent_mm": [
       119.0,
-      118.97237396240234,
-      3.0
+      144.77750778198242,
+      6.0
     ],
-    "volume_mm3": 21049.146293238457,
+    "volume_mm3": 22441.22638334415,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "ff2c2f9aaab72515d6eb6f7286296691e70d35b3e50b697d16cd7af990a8522e",
+    "body_count": 9,
+    "stl_sha256": "44f2029ba64bb7669b0dcf003ab5b38f49b8bf4e5901c9134536f0db2258fec2",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
   },
@@ -557,14 +557,280 @@
     "mode": "3dpr",
     "extent_mm": [
       134.0,
-      133.97238159179688,
-      3.0
+      159.7775115966797,
+      6.0
     ],
-    "volume_mm3": 30208.3972774898,
+    "volume_mm3": 31600.47736759549,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "45b16af4fbe7d46c657a54926676657121cb4d34fafdde39b9404d7e0251cd2d",
+    "body_count": 9,
+    "stl_sha256": "fc2b8a2f881211ff53cf51a58f46b159bb5e395d05a107a0e10f6b1c9c0ed5c8",
     "mounting_adapters_body_count": 8,
     "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth",
+    "mode": "true",
+    "extent_mm": [
+      313.0,
+      313.0,
+      7.0
+    ],
+    "volume_mm3": 484677.8534445983,
+    "watertight": true,
+    "body_count": 4,
+    "stl_sha256": "7e9d59c0e240dec9c504f66c3306a060e982b047b456909442865418cb98a960",
+    "exports": {
+      "assembled": {
+        "extent_mm": [
+          269.0,
+          269.0,
+          7.0
+        ],
+        "body_count": 4,
+        "stl_sha256": "08321dd67ad9eb3ed34567f0ad32397f9976ebc2c6631093d26ed2e85950e92e"
+      },
+      "north_west": {
+        "extent_mm": [
+          152.5,
+          152.5,
+          7.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "2cdc1ff3007656358eefe53a1ee5ac437bff37da87138a8c0a6be9adb25361f3"
+      },
+      "north_east": {
+        "extent_mm": [
+          134.3000030517578,
+          134.3000030517578,
+          7.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "a75104a74e38b413a945d2b7e31fa746db1221090a2cd611f9baca87eb209593"
+      },
+      "south_west": {
+        "extent_mm": [
+          134.3000030517578,
+          134.3000030517578,
+          7.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "72b3477cdb5f9c5807de2dd2f26dd486b8eec2202e7f6e9cde7e4679c54f2f4c"
+      },
+      "south_east": {
+        "extent_mm": [
+          152.5,
+          152.5,
+          7.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "e3c7e62f2b502a3a1b2ee57f46d5a3c0343cbcf92bb14eea58ce1e35bdaaa2d1"
+      }
+    }
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      313.0,
+      313.0,
+      7.0
+    ],
+    "volume_mm3": 480107.1744716587,
+    "watertight": true,
+    "body_count": 4,
+    "stl_sha256": "74c88e1d981735a86dec64aa60c967b9c1cdff2adbdd1c7c85f92ec38cc2c615",
+    "exports": {
+      "assembled": {
+        "extent_mm": [
+          269.0,
+          269.0,
+          7.0
+        ],
+        "body_count": 4,
+        "stl_sha256": "14e692ccfdcb1abef228be10a989bd8dbfe1c34f268caa894657ad5f4ab56474"
+      },
+      "north_west": {
+        "extent_mm": [
+          152.5,
+          152.5,
+          7.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "2b93752738700cd945684362d5ca39a9684a419fce1ea6598416a1316899887e"
+      },
+      "north_east": {
+        "extent_mm": [
+          134.3000030517578,
+          134.3000030517578,
+          7.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "eeab5e40934083cb6c7d4fe2571b1d848979e23c6ef58fd5974823416e69818c"
+      },
+      "south_west": {
+        "extent_mm": [
+          134.3000030517578,
+          134.3000030517578,
+          7.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "0b74405a0d4bce7b151c980056e4a1b55c806d93231a35c1741b2f74102e51da"
+      },
+      "south_east": {
+        "extent_mm": [
+          152.5,
+          152.5,
+          7.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "74ee130c4f5a32bffa602028ade5b1ee8c13d6bdaa1ff879fa5f4ee2b3330de5"
+      }
+    }
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth",
+    "mode": "true",
+    "extent_mm": [
+      313.0,
+      312.9723815917969,
+      10.0
+    ],
+    "volume_mm3": 284957.10429736314,
+    "watertight": true,
+    "body_count": 4,
+    "stl_sha256": "8e0c256ef83434888f1bbd6f3f1536490d3bb44929e7e1398d6800e8593ab8b8",
+    "exports": {
+      "assembled": {
+        "extent_mm": [
+          269.0,
+          269.0,
+          10.0
+        ],
+        "body_count": 4,
+        "stl_sha256": "50b692d1341f00db0aab31685b7504d7bbcfd4b0761b4569d9ca62e2f1ff4f51"
+      },
+      "north_west": {
+        "extent_mm": [
+          152.5,
+          152.48619079589844,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "33493a45aa6f49d353c9d64b03da0b48825c2636d7d4420b84abab2f95ff4a71"
+      },
+      "north_east": {
+        "extent_mm": [
+          134.3000030517578,
+          134.3000030517578,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "022b895c0179d15a21ac28ee1bd4d92b3f0f6cd9e1837626caabf5723701f01a"
+      },
+      "south_west": {
+        "extent_mm": [
+          134.3000030517578,
+          134.3000030517578,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "bcb3ff97ced955295305978732b94ca43af7ee7d9d712e3df2e0461c97c989fa"
+      },
+      "south_east": {
+        "extent_mm": [
+          152.5,
+          152.48619079589844,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "b60a7923c07272aaaef9c9bc43a54e0271e95cedd61c77c2e887c045f1861505"
+      }
+    }
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      313.0,
+      312.9723815917969,
+      10.0
+    ],
+    "volume_mm3": 278478.75653818,
+    "watertight": true,
+    "body_count": 4,
+    "stl_sha256": "a76f2175f7b45c68793b0aa9e16a5b07188e7066c6c7479bd1946cfa920b6869",
+    "exports": {
+      "assembled": {
+        "extent_mm": [
+          269.0,
+          269.0,
+          10.0
+        ],
+        "body_count": 4,
+        "stl_sha256": "e4aea9858b7d7036554711fe490e654dbffc63c5d9f4c0ff0a2237af45e21f78"
+      },
+      "north_west": {
+        "extent_mm": [
+          152.5,
+          152.48619079589844,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "ee3fa9ef613c19bf46ffba2f8a6718c13919c2f5431d4e1eab037ca1b4b7d714"
+      },
+      "north_east": {
+        "extent_mm": [
+          134.3000030517578,
+          134.3000030517578,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "88725ee889397308fd7d2bb8515364e354d4004c1c56c0d08b1d9dfcb4dfc046"
+      },
+      "south_west": {
+        "extent_mm": [
+          134.3000030517578,
+          134.3000030517578,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "a9fef1863dad4fb4351a68c40c91c4660278429c1ef2ba7a5456c62715f0492d"
+      },
+      "south_east": {
+        "extent_mm": [
+          152.5,
+          152.48619079589844,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "44dd11c874215922ddf92dc0463b9309e5bbddd7662223c5c8f941cb00e75617"
+      }
+    }
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff",
+    "mode": "true",
+    "extent_mm": [
+      119.0,
+      21.080001831054688,
+      119.5199966430664
+    ],
+    "volume_mm3": 33945.71945160849,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "ac129c9e9b1490fdb855faf0f2d15173230acf404ed0ae3342530d9b596588a6"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff",
+    "mode": "3dpr",
+    "extent_mm": [
+      119.0,
+      119.5199966430664,
+      21.079999923706055
+    ],
+    "volume_mm3": 33769.47124077409,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "c3e72b25f923ed93076e18de008580ff28f1d23782031fd33a4192c2dda3f67c"
   }
 ]

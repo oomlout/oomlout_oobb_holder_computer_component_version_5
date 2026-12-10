@@ -1,0 +1,143 @@
+display_name: MicroATX full-height expansion card adapter, 4 slots
+geometry:
+  ear_front_mm: 122.12
+  foot:
+  - -134.5
+  - -15.5
+  - 124.92
+  - 140.5
+  - 0
+  - 6.0
+  foot_half_mm: 7.0
+  frame_mount_indices:
+  - 1
+  - 8
+  frame_mounts:
+  - - -127.5
+    - 127.5
+  - - -22.5
+    - 127.5
+  ledge:
+  - -116.96000000000001
+  - -37.58
+  - 119.42
+  - 125.92
+  - 0
+  - 3.0
+  left_post:
+  - -120.96000000000001
+  - -116.96000000000001
+  - 123.57000000000001
+  - 140.5
+  - 0
+  - 119.52
+  nut_depth_mm: 3.0
+  right_post:
+  - -37.58
+  - -34.58
+  - 123.57000000000001
+  - 140.5
+  - 0
+  - 119.52
+  screw_rail_z_mm: 119.52
+  slot_pitch_mm: 20.32
+  slots:
+  - screw_centre:
+    - -99.436
+    - 128.143
+    tab_centre:
+    - -107.75
+    - 122.61
+  - screw_centre:
+    - -79.11600000000001
+    - 128.143
+    tab_centre:
+    - -87.43
+    - 122.61
+  - screw_centre:
+    - -58.79600000000001
+    - 128.143
+    tab_centre:
+    - -67.11
+    - 122.61
+  - screw_centre:
+    - -38.476000000000006
+    - 128.143
+    tab_centre:
+    - -46.79
+    - 122.61
+  standoff_height_mm: 10.0
+  tab_slot_size:
+  - 11.3
+  - 2.2
+  tab_tip_z_mm: 0.41
+  top_rail:
+  - -120.96000000000001
+  - -29.58
+  - 123.57000000000001
+  - 140.5
+  - 113.52
+  - 119.52
+mother_board_oomp_id: computer_component_mother_board_micro_atx
+mounting_sources:
+  PCI Express Card Electromechanical Specification, full-height I/O bracket: https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=137
+  Protocase MicroATX cutout DXF: https://www.protocase.com/resources/how-to-design-for-motherboards/mini-itx-micro-atx-atx-boards.zip
+  Protocase MicroATX enclosure guide, pages 13 and 29–30: https://www.protocase.com/pdf/guide/Motherboard%20Enclosure%20Design%20Guide.pdf#page=29
+oobb_details:
+  board:
+    depth_mm: 243.84
+    hole_diameter_mm: 3.96
+    mounts:
+    - label: B
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 10.16
+    - label: C
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 10.16
+    - label: F
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 33.02
+    - label: H
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 165.1
+    - label: J
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 165.1
+    - label: L
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 237.49
+    - label: M
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 237.49
+    - label: R
+      x_from_left_mm: 13.97
+      y_from_rear_mm: 165.1
+    - label: S
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 165.1
+    thickness_mm: 1.57
+    width_mm: 243.84
+  frame_height: 18
+  frame_width: 18
+  oobb_type: expansion_card_adapter
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  slot_count: 4
+  standoff_height_mm: 10.0
+oobb_type: expansion_card_adapter
+taxonomy_1: oobb
+taxonomy_10: full_height
+taxonomy_11: 10_mm_standoff
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: adapter
+taxonomy_7: expansion_card
+taxonomy_8: micro_atx
+taxonomy_9: 4_slot

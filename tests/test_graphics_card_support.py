@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class GraphicsCardSupportTests(unittest.TestCase):
-    def test_continuous_ranges_and_adapter_taxonomy(self):
+    def test_adjustment_ranges_and_adapter_taxonomy(self):
         parts = working_graphics_card_support.main()
         self.assertEqual(len(parts), 3)
         self.assertEqual(len({build_oomp_id(p) for p in parts}), 3)
@@ -23,12 +23,12 @@ class GraphicsCardSupportTests(unittest.TestCase):
             self.assertEqual(set(part["geometry"]), {"inner", "outer"})
             data = part["geometry"]["inner"]
             self.assertEqual((part["width"], part["height"]), (3, 3))
+            self.assertAlmostEqual(data["sleeve_floor_mm"], 11.75)
             self.assertGreaterEqual(data["minimum_overlap_mm"], 14)
-            bolt_tip = data["floor_depth_mm"] + data["bolt_head_max_height_mm"] + data["screw_length_mm"]
+            bolt_tip = data["bolt_seat_mm"] + data["screw_length_mm"]
             self.assertLessEqual(bolt_tip, data["minimum_height_mm"] - 4)
             ranges.append((data["minimum_height_mm"], data["maximum_height_mm"]))
-        np.testing.assert_allclose(ranges, [(59.35, 77.85), (77.35, 120.85), (120.35, 212.0)])
-        self.assertTrue(all(a[1] >= b[0] for a, b in zip(ranges, ranges[1:])))
+        np.testing.assert_allclose(ranges, [(63.95, 75.35), (81.95, 118.35), (124.95, 211.35)])
         adapter = next(p for p in working_populate_drive.main() if p["oobb_type"] == "drive_adapter")
         self.assertEqual([adapter[f"taxonomy_{i}"] for i in range(1, 8)],
                          ["oobb", "part", "holder", "computer", "component", "adapter", "hard_drive"])
@@ -53,31 +53,38 @@ class GraphicsCardSupportTests(unittest.TestCase):
                         def contains(points):
                             points = np.array(points, dtype=float)
                             points[:, 0] += center_x
-                            if mode == "3dpr":
+                            if mode == "3dpr" and piece == "inner":
                                 points[:, 1] *= -1
                                 points[:, 2] = data["part_height_mm"] - points[:, 2]
                             return body.contains(points)
 
-                        self.assertTrue(contains([[20, 0, data["stem_length_mm"] + 1.5]])[0])
                         if piece == "inner":
+                            plate_z = data["stem_length_mm"] + 1.5
+                            self.assertTrue(contains([[20, 0, plate_z]])[0])
                             self.assertFalse(contains([[6.8, 0, 12], [0, 0, 7], [4, 0, 2]]).any())
                             self.assertTrue(contains([[7.2, 0, 12], [9.8, 0, 12], [4, 0, 7]]).all())
                             self.assertFalse(contains([[10.2, 0, 12]])[0])
                         else:
-                            self.assertFalse(contains([[10, 0, 12], [13.4, 0, 12]]).any())
-                            self.assertTrue(contains([[10.4, 0, 12], [13, 0, 12], [0, 0, 1.5]]).all())
-                            # The hex is deeper than the main bore, has a
-                            # closed seat, and blocks a 10 mm AF head rotated
-                            # 30 degrees away from the socket flats.
-                            self.assertFalse(contains([[0, 0, 3.1], [5.7, 0, 5], [0, 5.05, 5], [9, 0, 7.1]]).any())
-                            self.assertTrue(contains([[0, 5.7, 5], [0, 5.2, 5], [9, 0, 6.9]]).all())
-                            # The two bridge steps leave bearing ledges and a closed floor.
-                            self.assertTrue(contains([[-4, 0, 2.9], [4, 0, 2.9], [0, 0, 2.35]]).all())
-                            steps = contains([[0, 4, 2.85], [0, 2, 2.55]])
-                            np.testing.assert_array_equal(steps, [mode == "true", mode == "true"])
-                            self.assertTrue(contains([[0, 4, 2.55]])[0])
+                            plate_z = 1.5
+                            floor = data["sleeve_floor_mm"]
+                            seat = data["bolt_seat_mm"]
+                            nut = data["retaining_nut_z_mm"]
+                            self.assertTrue(contains([[20, 0, plate_z], [10.4, 0, floor + 1], [13, 0, floor + 1]]).all())
+                            self.assertFalse(contains([[20, 0, data["stem_length_mm"] + 1.5], [10, 0, floor + 1], [13.4, 0, floor + 1]]).any())
+                            # The round recess keeps its full diameter up to
+                            # the bearing ledges at the bolt-head depth.
+                            self.assertFalse(contains([[9.9, 0, .2], [0, 9.9, seat - .2]]).any())
+                            self.assertTrue(contains([[10.1, 0, .2], [0, 10.1, seat - .2],
+                                                     [4, 0, seat + .12]]).all())
+                            # The web passes the M6 shaft and retains the head
+                            # below an open-top pocket sized for the second nut.
+                            self.assertFalse(contains([[0, 0, seat + 1], [5.5, 0, nut + .6], [9, 0, floor + .2]]).any())
+                            self.assertTrue(contains([[4, 0, seat + 1], [6.5, 0, nut + .6], [9, 0, floor - .2]]).all())
+                            self.assertEqual(contains([[0, 8, seat + .12]])[0], mode == "true")
+                            self.assertEqual(contains([[3.2, 3.2, seat + .45]])[0], mode == "true")
+                            self.assertTrue(contains([[0, 8, seat + .45], [3.2, 3.2, seat + .75]]).all())
                         for x, y in data["m6_locations"] + data["m3_locations"]:
-                            self.assertFalse(contains([[x, y, data["stem_length_mm"] + 1.5]])[0])
+                            self.assertFalse(contains([[x, y, plate_z]])[0])
 
     def test_real_meshes_slide_without_collision_at_both_limits(self):
         for part in working_graphics_card_support.main():

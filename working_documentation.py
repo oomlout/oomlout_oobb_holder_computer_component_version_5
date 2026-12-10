@@ -61,25 +61,25 @@ AI-generated CAD and instructions. Physical fit and load capacity have not been 
 
 ## Summary
 
-![Nominal inner and outer pieces with their plates on top](3dpr.png)
+![Inner piece and wide sleeve with its capped base plate](3dpr.png)
 
-This folder contains both pieces for the axial M6 x {data["screw_length_mm"]} mm graphics-card support. The assembled contact height is {data["minimum_height_mm"]:g}–{data["maximum_height_mm"]:g} mm from the sleeve's closed bottom to the upper plate's top.
+This folder contains both pieces for the M6 x {data["screw_length_mm"]} mm graphics-card support. The assembled contact height is {data["minimum_height_mm"]:g}–{data["maximum_height_mm"]:g} mm from the sleeve's base to the upper plate.
 
 ## Parts
 
 - One inner and one outer printed piece, both with 3 x 3 OOBB plates.
-- One fully threaded M6 x {data["screw_length_mm"]} mm external hex-head bolt (ISO 4017 / DIN 933, 10 mm across flats) and one standard M6 steel hex nut.
+- One fully threaded M6 x {data["screw_length_mm"]} mm external hex-head bolt (ISO 4017 / DIN 933, 10 mm across flats) and two standard M6 steel hex nuts.
 - A thin nonconductive contact pad, if required for the card's shroud or backplate. Its thickness adds to the height figures.
 
-The inner piece has a 14 mm central bore, 20 mm outside diameter and a hex seat for the M6 nut. The outer sleeve has a 20.4 mm bore and 26.4 mm outside diameter, giving 3 mm walls and 0.4 mm diametral sliding clearance. Its internal hex socket measures {outer["bolt_socket_flats_mm"]:g} mm across flats and {outer["bolt_socket_depth_mm"]:g} mm deep at the seating ledges. The socket holds the bolt head steady while the inner piece turns. The print file includes OOBB bridge steps in both hex pockets.
+The inner piece has a 14 mm central bore, 20 mm outside diameter and an M6 nut seat. The wide sleeve has a 20.4 mm bore, 26.4 mm outside diameter and a 3 × 3 OOBB plate at its {outer["sleeve_floor_mm"]:g} mm capped end. The underside has a Ø{outer["bolt_socket_diameter_mm"]:g} mm recess for the bolt head and socket wrench. The shaft passes through a {outer["cap_web_mm"]:g} mm web into a second M6 hex recess inside the sleeve. The print file adds two bridge steps between the round recess and the shaft, plus relief at the nut pocket.
 
 ## Assembly
 
 1. Print [3dpr.stl](3dpr.stl) to make both pieces in one job. Their OOBB plates sit side by side on the bed with a {part["oobb_details"]["print_gap_mm"]:g} mm gap. Clear the nut pocket and bolt socket of any print debris. Check the bridge at the sleeve's closed end.
-2. Fit the M6 nut into the lower hex seat of the inner piece. Thread the bolt into the nut with its hex head pointing down. Slide the assembly into the outer sleeve and turn it until the bolt head drops into the socket.
-3. With the card lifted clear, hold the outer sleeve steady and keep light downward pressure on the inner piece to seat the bolt head. Twist the upper plate by hand to raise or lower the support.
-4. Keep the clear gap between the plates within {data["minimum_extension_mm"] - data["plate_depth_mm"]:g}–{data["maximum_extension_mm"] - data["plate_depth_mm"]:g} mm (top-to-top plate offset {data["minimum_extension_mm"]:g}–{data["maximum_extension_mm"]:g} mm). At maximum height, {data["minimum_overlap_mm"]:g} mm of guided overlap and at least {data["minimum_engagement_mm"]:g} mm of bolt reach remain.
-5. Seat the upper contact plate against a rigid, nonconductive contact area on the graphics card, clear of fans, exposed PCB and components. Adjust only enough to support the card.
+2. Drop one M6 nut into the recess inside the wide sleeve. Insert the bolt from underneath and tighten it with a 10 mm socket until the nut clamps the bolt against the cap. The bolt should stay fixed when the upper piece turns.
+3. Load the second M6 nut into the inner piece. Slide the inner piece into the sleeve and turn it onto the protruding bolt.
+4. With the card lifted clear, hold the sleeve steady and turn the upper plate by hand. Stay within the stated contact-height range. At maximum height, {data["minimum_overlap_mm"]:g} mm of guided overlap and {data["minimum_engagement_mm"]:g} mm of bolt reach remain.
+5. Seat the upper plate against a rigid, nonconductive contact area of the graphics card, clear of fans and PCB components.
 
 ## Details
 
@@ -87,9 +87,88 @@ Full ID: `{part["id"]}`. Stem length {data["stem_length_mm"]:g} mm; individual p
 
 The inner plate has {len(data["m6_locations"])} M6 and {len(data["m3_locations"])} M3 mounting holes. The outer plate has {len(outer["m6_locations"])} M6 and {len(outer["m3_locations"])} M3 mounting holes. Every primitive request uses `overhang=True`.
 
-The calculated height range allows for a bolt head {outer["bolt_head_min_height_mm"]:g}–{outer["bolt_head_max_height_mm"]:g} mm tall. Retest fit and overlap after changing defaults.
+The lower recess is {outer["bolt_socket_depth_mm"]:g} mm deep at the seat. Use a bolt head {outer["bolt_head_min_height_mm"]:g}–{outer["bolt_head_max_height_mm"]:g} mm tall.
 
 Regenerate with `python action_make_all.py`. Declarations are in `working_graphics_card_support.py`. Geometry and limits are in `components/graphics_card_support/working.py`. [M6 hex-head bolt dimensions](https://www.asmc.net/m6-x-1-00-x-100-mm-ft-coarse-thread-din-933-iso-4017-class-8-8-hex-cap-screw-bolt-medium-carbon-steel-zinc-plated/)
+'''
+
+
+def mother_board_page(**kwargs):
+    part = kwargs["part"]
+    data = part["geometry"]
+    from working_mother_board_plate import QUADRANTS
+
+    files = "\n".join(
+        f'- [{piece.replace("_", " ").title()} quadrant](3dpr_{piece}.stl)' for piece in QUADRANTS
+    )
+    mounts = ", ".join(mount["label"] for mount in data["standoffs"])
+    standoff_thread = data["depth_mm"] - data["standoff_nut_depth_mm"] + 2.4
+    skeleton = data.get("skeleton")
+    layout_text = ""
+    reuse_text = ""
+    if skeleton:
+        layout_text = (f'\n\nThe M3 and M6 hole rows sit in a {skeleton["perimeter_band_mm"]:g} mm perimeter band. '
+                       f'{skeleton["rib_width_mm"]:g} mm ribs connect each standoff to the frame and tie the lap joints into it. '
+                       f'The interlocking tabs have {skeleton["joint_corner_radius_mm"]:g} mm corner radii and fit into rounded pockets. '
+                       'The open areas give access to the underside of the board.')
+        reuse_text = ('\n\nFor another board size, pass its catalogue record and OOBB grid width and height to '
+                      '`make_part` in [working_populate_mother_board_plate.py](../../working_populate_mother_board_plate.py). '
+                      'Set the plate thickness, perimeter band and rib width in the same declaration.')
+    source_title, source_url = next(iter(part["mounting_sources"].items()))
+    return f'''# {part["display_name"]}
+
+![Assembled plate](3dpr.png)
+
+The {part["width"]} × {part["height"]} OOBB plate measures {2 * data["half_x_mm"]:g} × {2 * data["half_y_mm"]:g} × {data["depth_mm"]:g} mm assembled. It has {len(data["perimeter"]["m6"])} M6 and {len(data["perimeter"]["m3"])} M3 perimeter holes. The four individual pieces fit a {data["bed_size_mm"]:g} mm square print bed.{layout_text}
+
+## Print files
+
+{files}
+
+[Four-piece print set for splitting in a slicer](3dpr.stl) · [Assembled reference](3dpr_assembled.stl)
+
+## Assembly
+
+1. Print each quadrant in the supplied orientation. The two quadrants with upper tabs are already upside down for printing.
+2. Insert {len(data["joints"])} M3 hex nuts into the underside pockets at the lap joints. Set the tabbed quadrants into the matching recesses and join them from above using {len(data["joints"])} M3 × {data["joining_screw_length_mm"]:g} mm countersunk screws.
+3. Fit M3 hex nuts under the standoff positions that match your actual motherboard. The plate supports positions {mounts}. Use male-female M3 standoffs with at least {standoff_thread:g} mm of male thread and check PCB underside clearance before fitting the board.
+
+The underside joint and standoff nut pockets use `overhang=True`. The nominal screw reach into the joint nut is {data["thread_reach_mm"]:g} mm. Physical fit has yet to be tested.
+
+## Source and regeneration
+
+The board follows the [generic computer catalogue record](https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/{part["mother_board_oomp_id"]}). [{source_title}]({source_url})
+
+Run `python action_make_all.py` to regenerate the assembly and the individual quadrants. To refresh the mounting pattern after a computer catalogue edit, rebuild the computer record and run `python working_populate_mother_board_plate.py` here before make-all.{reuse_text}
+'''
+
+
+def expansion_card_page(**kwargs):
+    part = kwargs["part"]
+    data = part["geometry"]
+    details = part["oobb_details"]
+    left_anchor, right_anchor = data["frame_mount_indices"]
+    sources = "\n".join(f"- [{title}]({url})" for title, url in part["mounting_sources"].items())
+    return f'''# {part["display_name"]}
+
+![Expansion card adapter](3dpr.png)
+
+This carrier bolts to the rear M6 row of either {details["frame_width"]} × {details["frame_height"]} MicroATX OOBB mounting plate. It has {len(data["slots"])} full-height bracket positions at {data["slot_pitch_mm"]:g} mm pitch, with lower tab slots and an upper screw rail. The open window gives access to card connectors.
+
+## Print and assembly
+
+1. Print [3dpr.stl](3dpr.stl) in its supplied rear-face-down orientation. [true.stl](true.stl) uses the installed orientation, with Z = 0 at the top of the mounting frame.
+2. Orient the board with its rear I/O edge away from you and the expansion slots on the left. Bolt the carrier to rear M6 holes {left_anchor} and {right_anchor}, counting from that left corner. Use M6 socket-head screws with 10 mm heads and M6 nuts below the frame.
+3. Use {data["standoff_height_mm"]:g} mm motherboard standoffs, measured from the mounting frame to the underside of the PCB. Press an M3 hex nut into each pocket under the adapter's top rail. The pockets use `overhang=True`.
+4. Guide the bottom tab of the card's metal bracket into its slot while seating the card in the motherboard connector. Fit an M3 × 8 pan-head screw and washer through the bracket flange into the captive nut.
+
+The screw rail is {data["screw_rail_z_mm"]:g} mm above the frame. Verify that each card seats fully before tightening. Physical fit and load capacity have yet to be checked.
+
+## Regeneration and dimensions
+
+Run `python action_make_all.py` to regenerate the SCAD, STL and preview. Adjust the standoff height in [working_populate_expansion_card_adapter.py](../../working_populate_expansion_card_adapter.py). The slot and fastener datums are in [working_expansion_card_adapter.py](../../working_expansion_card_adapter.py) and are referenced to the board's left and rear edges.
+
+{sources}
 '''
 
 
@@ -98,11 +177,18 @@ def main(**kwargs):
     ddict_parts = []
     for path in sorted(parts_root.glob("*/working.yaml")):
         part = yaml.safe_load(path.read_text(encoding="utf-8"))
-        if part.get("oobb_type") not in ("drive_adapter", "drive_tray", "nzxt_grid_adapter_plate", "graphics_card_support"):
+        if part.get("oobb_type") not in ("drive_adapter", "drive_tray", "nzxt_grid_adapter_plate",
+                                        "graphics_card_support", "mother_board_plate", "expansion_card_adapter"):
             continue
         ddict_parts.append(part)
         if part["oobb_type"] == "graphics_card_support":
             (path.parent / "README.md").write_text(graphics_card_page(part=part), encoding="utf-8")
+            continue
+        if part["oobb_type"] == "mother_board_plate":
+            (path.parent / "README.md").write_text(mother_board_page(part=part), encoding="utf-8")
+            continue
+        if part["oobb_type"] == "expansion_card_adapter":
+            (path.parent / "README.md").write_text(expansion_card_page(part=part), encoding="utf-8")
             continue
         if part.get("oobb_type") == "nzxt_grid_adapter_plate":
             (path.parent / "README.md").write_text(nzxt_page(part=part), encoding="utf-8")
@@ -162,14 +248,14 @@ Bottom-hole X centres: {drive["bottom_x_mm"]} mm about the drive centreline. Y c
 Regenerate from the project root with `python action_make_all.py`. Editable declarations are in `working_populate_drive.py`; sourced drive datums are in `working_drive_dimensions.py`; geometry is in `working_scad.py`. Individual nominal and print-adjusted SCAD/STL files live here. Native CAD/STEP export is disabled for these parts because the configured helper rejects the underside countersink Booleans.
 '''
         (path.parent / "README.md").write_text(text, encoding="utf-8")
-    lines = ["# Computer component holders", "", "AI-generated CAD and instructions. Physical fit has not been tested.", "", "## Summary", "", "Drive adapters, open-ended drive trays, NZXT-grid captive-nut adapter plates and adjustable graphics-card supports. Built with the shared OOBB primitives and presentation style.", "", "## Parts", ""]
+    lines = ["# Computer component holders", "", "AI-generated CAD and instructions. Physical fit has not been tested.", "", "## Summary", "", "Drive adapters, open-ended drive trays, NZXT-grid captive-nut adapter plates, a four-piece MicroATX mounting plate and adjustable graphics-card supports. Built with the shared OOBB primitives and presentation style.", "", "## Parts", ""]
     for part in ddict_parts:
         lines.append(f'- [{part["display_name"]}](parts/{part["id"]}/)')
     lines.extend(["", "## Assembly", "", "Follow the instructions in the selected part folder. M3 fits 2.5-inch drives; 6-32 UNC fits standard 3.5-inch drives. The adapter bay holes require tapping. Check your drive's mounting pattern and screw penetration before use.", "", "## Details", "", "Run `python action_make_all.py` from this folder. The populate → working_oomp → working_scad → working_action pipeline regenerates individual SCAD, STL, PNG and instruction files without an AI or GUI session. OpenSCAD, Blender and the shared OOBB/OOMP Python libraries must be installed. The make-all entry also calls the configured SolidCraft helper; these parts disable that route because the helper rejects their underside countersink Booleans. Pass `action_make_all.main(run_solidcraft=False)` to omit the native launcher entirely.", "", "All drive mounting datums and source URLs are in [working_drive_dimensions.py](working_drive_dimensions.py). Edit the top-of-routine kwargs defaults in [working_populate_drive.py](working_populate_drive.py). The adapter is labelled 1 x 1; trays are 7 x 7 and 9 x 10. The OOBB side walls extend above the drive to form an adjustable front-to-back airflow channel when stacked. M6 and intermediate M3 holes run through the full wall height. `parts/drive_build.json` records mesh checks and hashes.", ""])
     Path("README.md").write_text("\n".join(lines), encoding="utf-8")
     with Path("README.md").open("a", encoding="utf-8") as handle:
         handle.write("\nAdd an NZXT captive-nut size with `python action_add_nzxt_grid.py --width 5 --height 4 --nut m6`. Sizes persist in [working_nzxt_grid.yaml](working_nzxt_grid.yaml). The four countersunk M4 mounting holes snap inward to the measured 6 mm grid; other compatible captive nuts remain on their OOBB grid. Each part includes single-body pause-print and separate base/cover files.\n")
-        handle.write("\nGPU supports use a 14 mm inner-piece bore and 3 mm sleeve walls. An internal hex socket holds the M6 bolt head so the upper plate adjusts the height when twisted. Both 3 x 3 OOBB pieces are included in each size's `3dpr.stl`. Physical fit and load capacity have not been tested.\n\n")
+        handle.write("\nGPU supports use a 14 mm inner-piece bore and 3 mm sleeve walls. The sleeve's bottom plate sits at its capped end, which clamps the M6 bolt between the round underside recess and an internal M6 nut. Both 3 × 3 OOBB pieces are included in each size's `3dpr.stl`. Physical fit and load capacity have not been tested.\n\n")
         handle.write("| M6 bolt length | Contact-height range | Parts folder |\n| --- | --- | --- |\n")
         gpu_pairs = [part for part in ddict_parts if part["oobb_type"] == "graphics_card_support"]
         for pair in sorted(gpu_pairs, key=lambda part: part["geometry"]["inner"]["screw_length_mm"]):

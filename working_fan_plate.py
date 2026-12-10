@@ -75,6 +75,7 @@ def draw(thing, **kwargs):
     pos = kwargs.get("pos", [0, 0, 0])
     overhang = kwargs.get("overhang", True)
     cut_overlap = kwargs.get("cut_overlap_mm", 0.1)
+    adapter_print_gap = kwargs.get("adapter_print_gap_mm", 5.0)
     geometry = layout(**kwargs)
     cut_depth = depth + 2 * cut_overlap
     cut_z = pos[2] - cut_overlap
@@ -89,6 +90,23 @@ def draw(thing, **kwargs):
         for x, y in geometry[f"{size}_centres"]:
             oobb.append_full(thing, type="n", shape="oobb_hole", radius_name=size,
                              depth=cut_depth, pos=[pos[0] + x, pos[1] + y, cut_z], overhang=overhang)
+
+    # Keep the original plate centred and place the two adapter rows beyond
+    # its edge. Isolate their cuts and include the group only in the print file.
+    if not math.isfinite(adapter_print_gap) or adapter_print_gap <= 0:
+        raise ValueError("The plate and adapters need a positive print gap")
+    adapters = oobb.get_default_thing(type="fan_mounting_adapters")
+    adapter_rows_length = draw_mounting_adapters(adapters, **kwargs)
+    plate_length = height * oobb.gv("osp") - oobb.gv("osp_minus")
+    kit_y = pos[1] + (plate_length + adapter_rows_length) / 2 + adapter_print_gap
+    thing["components"].append({
+        "type": "rotation",
+        "typetype": "p",
+        "pos": [pos[0], kit_y, pos[2]],
+        "rot": [0, 0, 0],
+        "inclusion": "3dpr",
+        "objects": adapters["components"],
+    })
 
 
 def draw_mounting_adapters(thing, **kwargs):
@@ -145,3 +163,4 @@ def draw_mounting_adapters(thing, **kwargs):
         oobb.append_full(thing, type="n", shape="oobb_hole", radius=rear_shaft_diameter / 2,
                          depth=rear_cap_depth + rear_pilot_depth + 2 * cut_overlap,
                          pos=[x, rear_y, -cut_overlap], overhang=overhang)
+    return print_spacing + cap_diameter

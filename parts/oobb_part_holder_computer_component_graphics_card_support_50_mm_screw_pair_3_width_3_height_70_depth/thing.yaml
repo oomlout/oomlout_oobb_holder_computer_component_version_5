@@ -35,9 +35,11 @@ geometry:
   inner:
     bolt_head_max_height_mm: 4.15
     bolt_head_min_height_mm: 3.85
-    bolt_socket_depth_mm: 4.0
-    bolt_socket_flats_mm: 10.25
-    floor_depth_mm: 3.0
+    bolt_seat_mm: 4.35
+    bolt_socket_depth_mm: 4.35
+    bolt_socket_diameter_mm: 20.0
+    bridge_layer_mm: 0.3
+    cap_web_mm: 2.2
     inner_bore_mm: 14.0
     inner_od_mm: 20.0
     m3_locations:
@@ -74,31 +76,35 @@ geometry:
       - 0.0
     - - 15.0
       - 15.0
-    maximum_extension_mm: 50.85
-    maximum_height_mm: 120.85
+    maximum_extension_mm: 48.35
+    maximum_height_mm: 118.35
     minimum_engagement_mm: 6.0
-    minimum_extension_mm: 7.3500000000000005
-    minimum_height_mm: 77.35
-    minimum_overlap_mm: 19.15
+    minimum_extension_mm: 11.95
+    minimum_height_mm: 81.95
+    minimum_overlap_mm: 21.65
     nut_depth_mm: 5.5
     nut_roof_mm: 3.0
     outer_wall_mm: 3.0
     part_height_mm: 70.0
     piece: inner
     plate_depth_mm: 3.0
+    retaining_nut_depth_mm: 5.2
+    retaining_nut_z_mm: 6.55
     screw_length_mm: 50
     screw_thread: M6 x 1
     sleeve_bore_mm: 20.4
-    sleeve_floor_mm: 7.0
+    sleeve_floor_mm: 11.75
     sleeve_od_mm: 26.4
     sliding_clearance_mm: 0.4
     stem_length_mm: 67.0
   outer:
     bolt_head_max_height_mm: 4.15
     bolt_head_min_height_mm: 3.85
-    bolt_socket_depth_mm: 4.0
-    bolt_socket_flats_mm: 10.25
-    floor_depth_mm: 3.0
+    bolt_seat_mm: 4.35
+    bolt_socket_depth_mm: 4.35
+    bolt_socket_diameter_mm: 20.0
+    bridge_layer_mm: 0.3
+    cap_web_mm: 2.2
     inner_bore_mm: 14.0
     inner_od_mm: 20.0
     m3_locations:
@@ -127,22 +133,24 @@ geometry:
       - -15.0
     - - 15.0
       - 15.0
-    maximum_extension_mm: 50.85
-    maximum_height_mm: 120.85
+    maximum_extension_mm: 48.35
+    maximum_height_mm: 118.35
     minimum_engagement_mm: 6.0
-    minimum_extension_mm: 7.3500000000000005
-    minimum_height_mm: 77.35
-    minimum_overlap_mm: 19.15
+    minimum_extension_mm: 11.95
+    minimum_height_mm: 81.95
+    minimum_overlap_mm: 21.65
     nut_depth_mm: 5.5
     nut_roof_mm: 3.0
     outer_wall_mm: 3.0
     part_height_mm: 70.0
     piece: outer
     plate_depth_mm: 3.0
+    retaining_nut_depth_mm: 5.2
+    retaining_nut_z_mm: 6.55
     screw_length_mm: 50
     screw_thread: M6 x 1
     sleeve_bore_mm: 20.4
-    sleeve_floor_mm: 7.0
+    sleeve_floor_mm: 11.75
     sleeve_od_mm: 26.4
     sliding_clearance_mm: 0.4
     stem_length_mm: 67.0
@@ -153,8 +161,10 @@ id_no_size: oobb_part_holder_computer_component_graphics_card_support_50_mm_scre
 id_no_type: oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth
 id_oobb: oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth
 kwargs:
-  bolt_socket_depth_mm: 4.0
-  bolt_socket_flats_mm: 10.25
+  bolt_socket_depth_mm: 4.35
+  bolt_socket_diameter_mm: 20.0
+  bridge_layer_mm: 0.3
+  cap_web_mm: 2.2
   depth: 70.0
   filter: ''
   height: 3
@@ -169,10 +179,11 @@ kwargs:
   outer_wall_mm: 3.0
   overhang: true
   overwrite: true
+  part_filter: graphics_card_support
   piece: pair
   plate_depth_mm: 3.0
   print_gap_mm: 10.0
-  render_previews: false
+  retaining_nut_depth_mm: 5.2
   screw_length_mm: 50
   sliding_clearance_mm: 0.4
   stem_length_mm: 67.0
@@ -200,8 +211,10 @@ name_no_type: Oobb Part Holder Computer Component Graphics Card Support 50 Mm Sc
   Pair 3 Width 3 Height 70 Depth
 name_proper: Graphics-card support pair, M6 x 50 mm screw
 oobb_details:
-  bolt_socket_depth_mm: 4.0
-  bolt_socket_flats_mm: 10.25
+  bolt_socket_depth_mm: 4.35
+  bolt_socket_diameter_mm: 20.0
+  bridge_layer_mm: 0.3
+  cap_web_mm: 2.2
   depth: 70.0
   height: 3
   inner_bore_mm: 14.0
@@ -212,6 +225,7 @@ oobb_details:
   piece: pair
   plate_depth_mm: 3.0
   print_gap_mm: 10.0
+  retaining_nut_depth_mm: 5.2
   run_scad: true
   run_solidcraft: false
   screw_length_mm: 50
@@ -3093,8 +3107,8 @@ thing:
     typetype: p
   - inclusion: 'true'
     objects:
-    - - depth: 67.1
-        h: 67.1
+    - - depth: 70.0
+        h: 70.0
         inclusion: laser
         pos: &id004
         - 54.0
@@ -3104,16 +3118,16 @@ thing:
         radius: 13.2
         shape: cylinder
         type: positive
-      - depth: 67.1
-        h: 67.1
+      - depth: 70.0
+        h: 70.0
         inclusion: 3dpr
         pos: *id004
         r: 13.2
         radius: 13.2
         shape: cylinder
         type: positive
-      - depth: 67.1
-        h: 67.1
+      - depth: 70.0
+        h: 70.0
         inclusion: 'true'
         pos: *id004
         r: 13.2
@@ -3124,7 +3138,7 @@ thing:
         pos:
         - 54.0
         - 0
-        - 67.0
+        - 0
         r: 7
         shape: rounded_rectangle
         size:
@@ -3133,13 +3147,299 @@ thing:
         - 3.0
         type: positive
         width: 3
+    - - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: laser
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        radius: 10.0
+        shape: cylinder
+        type: negative
+      - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: 3dpr
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        radius: 10.0
+        shape: cylinder
+        type: negative
+      - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: 'true'
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        shape: cylinder
+        type: negative
+    - - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: laser
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.0
+        shape: cylinder
+        type: negative
+      - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: 3dpr
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.25
+        shape: cylinder
+        type: negative
+      - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: 'true'
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - depth: 5.3
+          height: 5.3
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - depth: 5.3
+          height: 5.3
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.914249999999999
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - depth: 5.3
+          height: 5.3
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        pos:
+        - 54.0
+        - 0
+        - 6.55
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: n
     - - depth: 70.0
         h: 70.0
         inclusion: laser
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         radius: 10.2
         shape: cylinder
@@ -3150,7 +3450,7 @@ thing:
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         radius: 10.2
         shape: cylinder
@@ -3161,47 +3461,32 @@ thing:
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         shape: cylinder
         type: negative
-    - - height: 4.1
-        pos:
-        - 54.0
-        - 0
-        - 3.0
-        r: 5.917840259193665
-        shape: polyg
-        sides: 6
-        type: negative
-    - - - - - inclusion: 3dpr
-              pos:
-              - 51.125
-              - -5.0
-              - 2.7
-              rotX: 0
-              rotY: 0
-              rotZ: 0
-              shape: cube
-              size:
-              - 5.75
-              - 10
-              - 0.3
-              type: negative
-      - - - - inclusion: 3dpr
-              pos:
-              - 51.125
-              - -2.875
-              - 2.4000000000000004
-              rotX: 0
-              rotY: 0
-              rotZ: 0
-              shape: cube
-              size:
-              - 5.75
-              - 5.75
-              - 0.3
-              type: negative
+    - - - inclusion: 3dpr
+          pos:
+          - 50.65
+          - -10.0
+          - 4.34
+          shape: cube
+          size:
+          - 6.7
+          - 20.0
+          - 0.32
+          type: negative
+    - - - inclusion: 3dpr
+          pos:
+          - 50.65
+          - -3.35
+          - 4.64
+          shape: cube
+          size:
+          - 6.7
+          - 6.7
+          - 0.32
+          type: negative
     - - - depth: 3.2
           h: 3.2
           inclusion: laser
@@ -3209,7 +3494,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3220,7 +3505,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -3231,7 +3516,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3242,7 +3527,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3253,7 +3538,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -3264,7 +3549,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3275,7 +3560,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3286,7 +3571,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -3297,7 +3582,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3308,7 +3593,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3319,7 +3604,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -3330,7 +3615,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3341,7 +3626,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3352,7 +3637,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3363,7 +3648,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3374,7 +3659,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3385,7 +3670,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3396,7 +3681,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3407,7 +3692,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3418,7 +3703,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3429,7 +3714,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3440,7 +3725,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3451,7 +3736,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3462,7 +3747,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3473,7 +3758,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3484,7 +3769,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3495,7 +3780,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3506,7 +3791,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3517,7 +3802,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3528,7 +3813,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3539,7 +3824,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3550,7 +3835,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3561,7 +3846,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3572,7 +3857,7 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3583,7 +3868,7 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3594,7 +3879,7 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3610,8 +3895,8 @@ thing:
     typetype: p
   - inclusion: laser
     objects:
-    - - depth: 67.1
-        h: 67.1
+    - - depth: 70.0
+        h: 70.0
         inclusion: laser
         pos: &id005
         - 54.0
@@ -3621,16 +3906,16 @@ thing:
         radius: 13.2
         shape: cylinder
         type: p
-      - depth: 67.1
-        h: 67.1
+      - depth: 70.0
+        h: 70.0
         inclusion: 3dpr
         pos: *id005
         r: 13.2
         radius: 13.2
         shape: cylinder
         type: p
-      - depth: 67.1
-        h: 67.1
+      - depth: 70.0
+        h: 70.0
         inclusion: 'true'
         pos: *id005
         r: 13.2
@@ -3642,7 +3927,7 @@ thing:
         pos:
         - 54.0
         - 0
-        - 67.0
+        - 0
         r: 7
         shape: rounded_rectangle
         size:
@@ -3651,13 +3936,300 @@ thing:
         - 3.0
         type: p
         width: 3
+    - - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: laser
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        radius: 10.0
+        shape: cylinder
+        type: n
+      - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: 3dpr
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        radius: 10.0
+        shape: cylinder
+        type: n
+      - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: 'true'
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        radius: 10.0
+        shape: cylinder
+        type: n
+    - - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: laser
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.0
+        shape: cylinder
+        type: n
+      - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: 3dpr
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.25
+        shape: cylinder
+        type: n
+      - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: 'true'
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.0
+        shape: cylinder
+        type: n
+    - - objects:
+        - depth: 5.3
+          height: 5.3
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - depth: 5.3
+          height: 5.3
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.914249999999999
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - depth: 5.3
+          height: 5.3
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        pos:
+        - 54.0
+        - 0
+        - 6.55
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: n
     - - depth: 70.0
         h: 70.0
         inclusion: laser
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         radius: 10.2
         shape: cylinder
@@ -3668,7 +4240,7 @@ thing:
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         radius: 10.2
         shape: cylinder
@@ -3679,48 +4251,33 @@ thing:
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         radius: 10.2
         shape: cylinder
         type: n
-    - - height: 4.1
-        pos:
-        - 54.0
-        - 0
-        - 3.0
-        r: 5.917840259193665
-        shape: polyg
-        sides: 6
-        type: n
-    - - - - - inclusion: 3dpr
-              pos:
-              - 51.125
-              - -5.0
-              - 2.7
-              rotX: 0
-              rotY: 0
-              rotZ: 0
-              shape: cube
-              size:
-              - 5.75
-              - 10
-              - 0.3
-              type: n
-      - - - - inclusion: 3dpr
-              pos:
-              - 51.125
-              - -2.875
-              - 2.4000000000000004
-              rotX: 0
-              rotY: 0
-              rotZ: 0
-              shape: cube
-              size:
-              - 5.75
-              - 5.75
-              - 0.3
-              type: n
+    - - - inclusion: 3dpr
+          pos:
+          - 50.65
+          - -10.0
+          - 4.34
+          shape: cube
+          size:
+          - 6.7
+          - 20.0
+          - 0.32
+          type: n
+    - - - inclusion: 3dpr
+          pos:
+          - 50.65
+          - -3.35
+          - 4.64
+          shape: cube
+          size:
+          - 6.7
+          - 6.7
+          - 0.32
+          type: n
     - - - depth: 3.2
           h: 3.2
           inclusion: laser
@@ -3728,7 +4285,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3739,7 +4296,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -3750,7 +4307,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3761,7 +4318,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3772,7 +4329,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -3783,7 +4340,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3794,7 +4351,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3805,7 +4362,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -3816,7 +4373,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3827,7 +4384,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3838,7 +4395,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -3849,7 +4406,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -3860,7 +4417,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3871,7 +4428,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3882,7 +4439,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3893,7 +4450,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3904,7 +4461,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3915,7 +4472,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3926,7 +4483,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3937,7 +4494,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3948,7 +4505,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3959,7 +4516,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3970,7 +4527,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -3981,7 +4538,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -3992,7 +4549,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4003,7 +4560,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4014,7 +4571,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4025,7 +4582,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4036,7 +4593,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4047,7 +4604,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4058,7 +4615,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4069,7 +4626,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4080,7 +4637,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4091,7 +4648,7 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4102,7 +4659,7 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4113,7 +4670,7 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4129,8 +4686,8 @@ thing:
     typetype: p
   - inclusion: 3dpr
     objects:
-    - - depth: 67.1
-        h: 67.1
+    - - depth: 70.0
+        h: 70.0
         inclusion: laser
         pos: &id006
         - 54.0
@@ -4140,15 +4697,15 @@ thing:
         radius: 13.2
         shape: cylinder
         type: positive
-      - depth: 67.1
-        h: 67.1
+      - depth: 70.0
+        h: 70.0
         inclusion: 3dpr
         pos: *id006
         r: 13.2
         shape: cylinder
         type: positive
-      - depth: 67.1
-        h: 67.1
+      - depth: 70.0
+        h: 70.0
         inclusion: 'true'
         pos: *id006
         r: 13.2
@@ -4160,7 +4717,7 @@ thing:
         pos:
         - 54.0
         - 0
-        - 67.0
+        - 0
         r: 7
         shape: rounded_rectangle
         size:
@@ -4169,13 +4726,299 @@ thing:
         - 3.0
         type: positive
         width: 3
+    - - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: laser
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        radius: 10.0
+        shape: cylinder
+        type: negative
+      - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: 3dpr
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        shape: cylinder
+        type: negative
+      - depth: 4.449999999999999
+        h: 4.449999999999999
+        inclusion: 'true'
+        pos:
+        - 54.0
+        - 0
+        - -0.1
+        r: 10.0
+        radius: 10.0
+        shape: cylinder
+        type: negative
+    - - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: laser
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.0
+        shape: cylinder
+        type: negative
+      - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: 3dpr
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.25
+        shape: cylinder
+        type: negative
+      - depth: 7.6000000000000005
+        h: 7.6000000000000005
+        inclusion: 'true'
+        pos:
+        - 54.0
+        - 0
+        - 4.25
+        r: 3.0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - depth: 5.3
+          height: 5.3
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - depth: 5.3
+          height: 5.3
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.914249999999999
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - depth: 5.3
+          height: 5.3
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - depth: 5.3
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        pos:
+        - 54.0
+        - 0
+        - 6.55
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: n
     - - depth: 70.0
         h: 70.0
         inclusion: laser
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         radius: 10.2
         shape: cylinder
@@ -4186,7 +5029,7 @@ thing:
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         shape: cylinder
         type: negative
@@ -4196,48 +5039,33 @@ thing:
         pos:
         - 54.0
         - 0
-        - 7.0
+        - 11.75
         r: 10.2
         radius: 10.2
         shape: cylinder
         type: negative
-    - - height: 4.1
-        pos:
-        - 54.0
-        - 0
-        - 3.0
-        r: 5.917840259193665
-        shape: polyg
-        sides: 6
-        type: negative
-    - - - - - inclusion: 3dpr
-              pos:
-              - 51.125
-              - -5.0
-              - 2.7
-              rotX: 0
-              rotY: 0
-              rotZ: 0
-              shape: cube
-              size:
-              - 5.75
-              - 10
-              - 0.3
-              type: negative
-      - - - - inclusion: 3dpr
-              pos:
-              - 51.125
-              - -2.875
-              - 2.4000000000000004
-              rotX: 0
-              rotY: 0
-              rotZ: 0
-              shape: cube
-              size:
-              - 5.75
-              - 5.75
-              - 0.3
-              type: negative
+    - - - inclusion: 3dpr
+          pos:
+          - 50.65
+          - -10.0
+          - 4.34
+          shape: cube
+          size:
+          - 6.7
+          - 20.0
+          - 0.32
+          type: negative
+    - - - inclusion: 3dpr
+          pos:
+          - 50.65
+          - -3.35
+          - 4.64
+          shape: cube
+          size:
+          - 6.7
+          - 6.7
+          - 0.32
+          type: negative
     - - - depth: 3.2
           h: 3.2
           inclusion: laser
@@ -4245,7 +5073,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -4256,7 +5084,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -4267,7 +5095,7 @@ thing:
           pos:
           - 39.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -4278,7 +5106,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -4289,7 +5117,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -4300,7 +5128,7 @@ thing:
           pos:
           - 39.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -4311,7 +5139,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -4322,7 +5150,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -4333,7 +5161,7 @@ thing:
           pos:
           - 69.0
           - -15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -4344,7 +5172,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -4355,7 +5183,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.25
           shape: cylinder
           type: negative
@@ -4366,7 +5194,7 @@ thing:
           pos:
           - 69.0
           - 15.0
-          - 66.9
+          - -0.1
           r: 3.0
           shape: cylinder
           type: negative
@@ -4377,7 +5205,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4388,7 +5216,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4399,7 +5227,7 @@ thing:
           pos:
           - 39.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4410,7 +5238,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4421,7 +5249,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4432,7 +5260,7 @@ thing:
           pos:
           - 39.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4443,7 +5271,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4454,7 +5282,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4465,7 +5293,7 @@ thing:
           pos:
           - 46.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4476,7 +5304,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4487,7 +5315,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4498,7 +5326,7 @@ thing:
           pos:
           - 46.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4509,7 +5337,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4520,7 +5348,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4531,7 +5359,7 @@ thing:
           pos:
           - 61.5
           - -15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4542,7 +5370,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4553,7 +5381,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4564,7 +5392,7 @@ thing:
           pos:
           - 61.5
           - 15.0
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4575,7 +5403,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4586,7 +5414,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4597,7 +5425,7 @@ thing:
           pos:
           - 69.0
           - -7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4608,7 +5436,7 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
@@ -4619,7 +5447,7 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.8
           shape: cylinder
           type: negative
@@ -4630,16 +5458,16 @@ thing:
           pos:
           - 69.0
           - 7.5
-          - 66.9
+          - -0.1
           r: 1.5
           shape: cylinder
           type: negative
     pos:
     - 0
     - 0
-    - 70.0
+    - 0
     rot:
-    - 180
+    - 0
     - 0
     - 0
     type: rotation
@@ -4775,7 +5603,7 @@ thing:
     shape: oobb_holes
     type: n
     width: 3
-  - depth: 67.1
+  - depth: 70.0
     overhang: true
     pos:
     - 54.0
@@ -4792,38 +5620,74 @@ thing:
     pos:
     - 54.0
     - 0
-    - 67.0
+    - 0
     shape: oobb_plate
     type: p
     width: 3
+  - depth: 4.449999999999999
+    overhang: true
+    pos:
+    - 54.0
+    - 0
+    - -0.1
+    radius: 10.0
+    shape: oobb_hole
+    type: n
+  - depth: 7.6000000000000005
+    overhang: true
+    pos:
+    - 54.0
+    - 0
+    - 4.25
+    radius_name: m6
+    shape: oobb_hole
+    type: n
+  - depth: 5.3
+    hole: false
+    overhang: true
+    pos:
+    - 54.0
+    - 0
+    - 6.55
+    radius_name: m6
+    shape: oobb_nut
+    type: n
+    zz: bottom
   - depth: 70.0
     overhang: true
     pos:
     - 54.0
     - 0
-    - 7.0
+    - 11.75
     radius: 10.2
     shape: oobb_hole
     type: n
-  - height: 4.1
+  - inclusion: 3dpr
     overhang: true
     pos:
     - 54.0
     - 0
-    - 3.0
-    r: 5.917840259193665
-    shape: polyg
-    sides: 6
+    - 4.34
+    shape: oobb_cube
+    size:
+    - 6.7
+    - 20.0
+    - 0.32
     type: n
-  - overhang: true
+    zz: bottom
+  - inclusion: 3dpr
+    overhang: true
     pos:
     - 54.0
     - 0
-    - 3.0
-    radius_name: m6
-    shape: oobb_overhang
+    - 4.64
+    shape: oobb_cube
+    size:
+    - 6.7
+    - 6.7
+    - 0.32
     type: n
-    zz: top
+    zz: bottom
   - depth: 3.2
     height: 3
     holes: single
@@ -4840,7 +5704,7 @@ thing:
     pos:
     - 54.0
     - 0
-    - 66.9
+    - -0.1
     radius_name: m6
     shape: oobb_holes
     type: n
@@ -4869,7 +5733,7 @@ thing:
     pos:
     - 54.0
     - 0
-    - 66.9
+    - -0.1
     radius_name: m3
     shape: oobb_holes
     type: n
@@ -4884,13 +5748,16 @@ thing:
   - oobb_nut_shape_n_type_m6_radius_name_5.6_depth_0_0_-0.1_pos_bottom_zz_true_overhang_3dpr_mode
   - oobb_holes_shape_n_type_m6_radius_name_3.2_depth_0_0_66.9_pos_3_width_3_height_single_holes_1.0_1.0_1.0_2.0_1.0_3.0_2.0_1.0_2.0_3.0_3.0_1.0_3.0_2.0_3.0_3.0_loc_true_overhang
   - oobb_holes_shape_n_type_m3_radius_name_3.2_depth_0_0_66.9_pos_3_width_3_height_single_holes_1.0_1.5_1.0_2.5_1.5_1.0_1.5_3.0_2.5_1.0_2.5_3.0_3.0_1.5_3.0_2.5_loc_true_overhang
-  - oobb_cylinder_shape_p_type_67.1_depth_54.0_0_0_pos_13.2_radius_bottom_zz_true_overhang
-  - oobb_plate_shape_p_type_3.0_depth_54.0_0_67.0_pos_3_width_3_height_false_holes_true_overhang
-  - oobb_hole_shape_n_type_70.0_depth_54.0_0_7.0_pos_10.2_radius_true_overhang
-  - polyg_shape_n_type_54.0_0_3.0_pos_6_sides_5.917840259193665_r_4.1_height_true_overhang
-  - oobb_overhang_shape_n_type_m6_radius_name_54.0_0_3.0_pos_top_zz_true_overhang
-  - oobb_holes_shape_n_type_m6_radius_name_3.2_depth_54.0_0_66.9_pos_3_width_3_height_single_holes_1.0_1.0_1.0_3.0_3.0_1.0_3.0_3.0_loc_true_overhang
-  - oobb_holes_shape_n_type_m3_radius_name_3.2_depth_54.0_0_66.9_pos_3_width_3_height_single_holes_1.0_1.5_1.0_2.5_1.5_1.0_1.5_3.0_2.5_1.0_2.5_3.0_3.0_1.5_3.0_2.5_loc_true_overhang
+  - oobb_cylinder_shape_p_type_70.0_depth_54.0_0_0_pos_13.2_radius_bottom_zz_true_overhang
+  - oobb_plate_shape_p_type_3.0_depth_54.0_0_0_pos_3_width_3_height_false_holes_true_overhang
+  - oobb_hole_shape_n_type_4.449999999999999_depth_54.0_0_-0.1_pos_10.0_radius_true_overhang
+  - oobb_hole_shape_n_type_m6_radius_name_7.6000000000000005_depth_54.0_0_4.25_pos_true_overhang
+  - oobb_nut_shape_n_type_m6_radius_name_5.3_depth_54.0_0_6.55_pos_false_hole_bottom_zz_true_overhang
+  - oobb_hole_shape_n_type_70.0_depth_54.0_0_11.75_pos_10.2_radius_true_overhang
+  - oobb_cube_shape_n_type_54.0_0_4.34_pos_6.7_20.0_0.32_size_bottom_zz_true_overhang
+  - oobb_cube_shape_n_type_54.0_0_4.64_pos_6.7_6.7_0.32_size_bottom_zz_true_overhang
+  - oobb_holes_shape_n_type_m6_radius_name_3.2_depth_54.0_0_-0.1_pos_3_width_3_height_single_holes_1.0_1.0_1.0_3.0_3.0_1.0_3.0_3.0_loc_true_overhang
+  - oobb_holes_shape_n_type_m3_radius_name_3.2_depth_54.0_0_-0.1_pos_3_width_3_height_single_holes_1.0_1.5_1.0_2.5_1.5_1.0_1.5_3.0_2.5_1.0_2.5_3.0_3.0_1.5_3.0_2.5_loc_true_overhang
   depth: 70.0
   description: default graphics card support 3x3x0
   description_extra: 70.0_depth
@@ -4901,9 +5768,11 @@ thing:
     inner:
       bolt_head_max_height_mm: 4.15
       bolt_head_min_height_mm: 3.85
-      bolt_socket_depth_mm: 4.0
-      bolt_socket_flats_mm: 10.25
-      floor_depth_mm: 3.0
+      bolt_seat_mm: 4.35
+      bolt_socket_depth_mm: 4.35
+      bolt_socket_diameter_mm: 20.0
+      bridge_layer_mm: 0.3
+      cap_web_mm: 2.2
       inner_bore_mm: 14.0
       inner_od_mm: 20.0
       m3_locations:
@@ -4940,31 +5809,35 @@ thing:
         - 0.0
       - - 15.0
         - 15.0
-      maximum_extension_mm: 50.85
-      maximum_height_mm: 120.85
+      maximum_extension_mm: 48.35
+      maximum_height_mm: 118.35
       minimum_engagement_mm: 6.0
-      minimum_extension_mm: 7.3500000000000005
-      minimum_height_mm: 77.35
-      minimum_overlap_mm: 19.15
+      minimum_extension_mm: 11.95
+      minimum_height_mm: 81.95
+      minimum_overlap_mm: 21.65
       nut_depth_mm: 5.5
       nut_roof_mm: 3.0
       outer_wall_mm: 3.0
       part_height_mm: 70.0
       piece: inner
       plate_depth_mm: 3.0
+      retaining_nut_depth_mm: 5.2
+      retaining_nut_z_mm: 6.55
       screw_length_mm: 50
       screw_thread: M6 x 1
       sleeve_bore_mm: 20.4
-      sleeve_floor_mm: 7.0
+      sleeve_floor_mm: 11.75
       sleeve_od_mm: 26.4
       sliding_clearance_mm: 0.4
       stem_length_mm: 67.0
     outer:
       bolt_head_max_height_mm: 4.15
       bolt_head_min_height_mm: 3.85
-      bolt_socket_depth_mm: 4.0
-      bolt_socket_flats_mm: 10.25
-      floor_depth_mm: 3.0
+      bolt_seat_mm: 4.35
+      bolt_socket_depth_mm: 4.35
+      bolt_socket_diameter_mm: 20.0
+      bridge_layer_mm: 0.3
+      cap_web_mm: 2.2
       inner_bore_mm: 14.0
       inner_od_mm: 20.0
       m3_locations:
@@ -4993,22 +5866,24 @@ thing:
         - -15.0
       - - 15.0
         - 15.0
-      maximum_extension_mm: 50.85
-      maximum_height_mm: 120.85
+      maximum_extension_mm: 48.35
+      maximum_height_mm: 118.35
       minimum_engagement_mm: 6.0
-      minimum_extension_mm: 7.3500000000000005
-      minimum_height_mm: 77.35
-      minimum_overlap_mm: 19.15
+      minimum_extension_mm: 11.95
+      minimum_height_mm: 81.95
+      minimum_overlap_mm: 21.65
       nut_depth_mm: 5.5
       nut_roof_mm: 3.0
       outer_wall_mm: 3.0
       part_height_mm: 70.0
       piece: outer
       plate_depth_mm: 3.0
+      retaining_nut_depth_mm: 5.2
+      retaining_nut_z_mm: 6.55
       screw_length_mm: 50
       screw_thread: M6 x 1
       sleeve_bore_mm: 20.4
-      sleeve_floor_mm: 7.0
+      sleeve_floor_mm: 11.75
       sleeve_od_mm: 26.4
       sliding_clearance_mm: 0.4
       stem_length_mm: 67.0
@@ -5019,8 +5894,10 @@ thing:
   id_no_size: oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth
   id_no_type: oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth
   kwargs:
-    bolt_socket_depth_mm: 4.0
-    bolt_socket_flats_mm: 10.25
+    bolt_socket_depth_mm: 4.35
+    bolt_socket_diameter_mm: 20.0
+    bridge_layer_mm: 0.3
+    cap_web_mm: 2.2
     depth: 70.0
     filter: ''
     height: 3
@@ -5035,10 +5912,11 @@ thing:
     outer_wall_mm: 3.0
     overhang: true
     overwrite: true
+    part_filter: graphics_card_support
     piece: pair
     plate_depth_mm: 3.0
     print_gap_mm: 10.0
-    render_previews: false
+    retaining_nut_depth_mm: 5.2
     save_type: none
     screw_length_mm: 50
     sliding_clearance_mm: 0.4
@@ -5070,8 +5948,10 @@ thing:
   name_short: Default Graphics Card Support 3x3x70
   name_text: Oobb Part Default Graphics Card Support 3 Width 3 Height 70 Depth
   oobb_details:
-    bolt_socket_depth_mm: 4.0
-    bolt_socket_flats_mm: 10.25
+    bolt_socket_depth_mm: 4.35
+    bolt_socket_diameter_mm: 20.0
+    bridge_layer_mm: 0.3
+    cap_web_mm: 2.2
     depth: 70.0
     height: 3
     inner_bore_mm: 14.0
@@ -5082,6 +5962,7 @@ thing:
     piece: pair
     plate_depth_mm: 3.0
     print_gap_mm: 10.0
+    retaining_nut_depth_mm: 5.2
     run_scad: true
     run_solidcraft: false
     screw_length_mm: 50

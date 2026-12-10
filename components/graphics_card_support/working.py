@@ -11,11 +11,13 @@ def layout(**kwargs):
     outer_wall_mm = kwargs.get("outer_wall_mm", 3.0)
     sliding_clearance_mm = kwargs.get("sliding_clearance_mm", 0.4)
     plate_depth_mm = kwargs.get("plate_depth_mm", 3.0)
-    floor_depth_mm = kwargs.get("floor_depth_mm", 3.0)
-    bolt_socket_flats_mm = kwargs.get("bolt_socket_flats_mm", 10.25)
-    bolt_socket_depth_mm = kwargs.get("bolt_socket_depth_mm", 4.0)
+    bolt_socket_diameter_mm = kwargs.get("bolt_socket_diameter_mm", 20.0)
+    bolt_socket_depth_mm = kwargs.get("bolt_socket_depth_mm", 4.35)
+    bridge_layer_mm = kwargs.get("bridge_layer_mm", 0.3)
     bolt_head_min_height_mm = kwargs.get("bolt_head_min_height_mm", 3.85)
     bolt_head_max_height_mm = kwargs.get("bolt_head_max_height_mm", 4.15)
+    cap_web_mm = kwargs.get("cap_web_mm", 2.2)
+    retaining_nut_depth_mm = kwargs.get("retaining_nut_depth_mm", 5.2)
     minimum_engagement_mm = kwargs.get("minimum_engagement_mm", 6.0)
     minimum_sleeve_overlap_mm = kwargs.get("minimum_sleeve_overlap_mm", 14.0)
     end_gap_mm = kwargs.get("end_gap_mm", 0.2)
@@ -24,26 +26,30 @@ def layout(**kwargs):
     stem_length_mm = kwargs.get("stem_length_mm", {25: 49.0, 50: 67.0, 100: 110.0}.get(screw_length_mm))
     if piece not in ("inner", "outer") or stem_length_mm is None:
         raise ValueError("Expected inner/outer piece and a 25, 50 or 100 mm screw (or explicit stem length)")
-    if min(inner_bore_mm, inner_wall_mm, outer_wall_mm, plate_depth_mm, floor_depth_mm,
-           sliding_clearance_mm, nut_roof_mm) <= 0:
+    if min(inner_bore_mm, inner_wall_mm, outer_wall_mm, plate_depth_mm,
+           sliding_clearance_mm, nut_roof_mm, cap_web_mm, retaining_nut_depth_mm) <= 0:
         raise ValueError("Tube walls, bore, plate and sliding clearance must be positive")
     inner_od = inner_bore_mm + 2 * inner_wall_mm
     sleeve_bore = inner_od + sliding_clearance_mm
     sleeve_od = sleeve_bore + 2 * outer_wall_mm
     part_height = stem_length_mm + plate_depth_mm
-    sleeve_floor_z = floor_depth_mm + bolt_socket_depth_mm
-    if not 0 < bolt_head_min_height_mm <= bolt_head_max_height_mm or bolt_socket_depth_mm <= 0:
-        raise ValueError("Bolt head heights and socket depth must be positive and ordered")
-    if not 10 <= bolt_socket_flats_mm < min(10 / math.cos(math.pi / 6), sleeve_bore * math.cos(math.pi / 6)):
-        raise ValueError("Socket must admit the M6 hex head through the bore and stop it turning")
-    # Use the tallest head for retraction clearance and the shortest head for
-    # thread reach. Keep enough cylinder overlap even with the longest bolt.
-    minimum_extension = max(sleeve_floor_z, floor_depth_mm + bolt_head_max_height_mm) + end_gap_mm
-    thread_limit = floor_depth_mm + bolt_head_min_height_mm + screw_length_mm - minimum_engagement_mm
+    bolt_seat_mm = bolt_socket_depth_mm
+    retaining_nut_z = bolt_seat_mm + cap_web_mm
+    sleeve_floor_z = retaining_nut_z + retaining_nut_depth_mm
+    if not 0 < bolt_head_min_height_mm <= bolt_head_max_height_mm <= bolt_socket_depth_mm:
+        raise ValueError("The underside socket must fully recess the M6 bolt head")
+    if not 10 / math.cos(math.pi / 6) < bolt_socket_diameter_mm <= sleeve_od - 2 * outer_wall_mm:
+        raise ValueError("The bolt recess needs clearance for the head and enough sleeve wall")
+    if not 0 < 2 * bridge_layer_mm < cap_web_mm:
+        raise ValueError("The bridge steps must fit inside the cap web")
+    # The bolt is retained through the cap. Only the thread above the nut
+    # pocket can enter the inner slider. Keep the same overlap at extension.
+    minimum_extension = sleeve_floor_z + end_gap_mm
+    thread_limit = bolt_seat_mm + screw_length_mm - minimum_engagement_mm
     maximum_extension = min(thread_limit, part_height - minimum_sleeve_overlap_mm)
     if maximum_extension <= minimum_extension:
         raise ValueError("Length leaves insufficient telescoping overlap or adjustment travel")
-    if floor_depth_mm + bolt_head_max_height_mm + screw_length_mm > minimum_extension + stem_length_mm - 1:
+    if bolt_seat_mm + screw_length_mm > minimum_extension + stem_length_mm - 1:
         raise ValueError("Adjustment screw could protrude into the GPU contact area")
     m6_locations = []
     m3_locations = []
@@ -70,10 +76,14 @@ def layout(**kwargs):
         "stem_length_mm": stem_length_mm,
         "part_height_mm": part_height,
         "plate_depth_mm": plate_depth_mm,
-        "floor_depth_mm": floor_depth_mm,
+        "bolt_seat_mm": bolt_seat_mm,
+        "retaining_nut_z_mm": retaining_nut_z,
+        "retaining_nut_depth_mm": retaining_nut_depth_mm,
+        "cap_web_mm": cap_web_mm,
         "sleeve_floor_mm": sleeve_floor_z,
-        "bolt_socket_flats_mm": bolt_socket_flats_mm,
+        "bolt_socket_diameter_mm": bolt_socket_diameter_mm,
         "bolt_socket_depth_mm": bolt_socket_depth_mm,
+        "bridge_layer_mm": bridge_layer_mm,
         "bolt_head_min_height_mm": bolt_head_min_height_mm,
         "bolt_head_max_height_mm": bolt_head_max_height_mm,
         "nut_depth_mm": nut_depth_mm,
@@ -113,23 +123,34 @@ def draw(thing, api, **kwargs):
         api.append_full(thing, **settings)
 
     tube_diameter = data["inner_od_mm"] if data["piece"] == "inner" else data["sleeve_od_mm"]
+    outer = data["piece"] == "outer"
+    plate_z = 0 if outer else data["stem_length_mm"]
+    tube_depth = data["part_height_mm"] if outer else data["stem_length_mm"] + 0.1
     add(type="p", shape="oobb_cylinder", radius=tube_diameter / 2,
-        depth=data["stem_length_mm"] + 0.1, pos=[0, 0, 0], zz="bottom")
+        depth=tube_depth, pos=[0, 0, 0], zz="bottom")
     add(type="p", shape="oobb_plate", width=3, height=3,
-        depth=data["plate_depth_mm"], pos=[0, 0, data["stem_length_mm"]], holes=False)
-    if data["piece"] == "outer":
-        # Keep a closed seat beneath the internal hex socket. The socket
-        # opens into the sleeve bore so the bolt drops in head first.
+        depth=data["plate_depth_mm"], pos=[0, 0, plate_z], holes=False)
+    if outer:
+        seat_z = data["bolt_seat_mm"]
+        socket_diameter = data["bolt_socket_diameter_mm"]
+        add(type="n", shape="oobb_hole", radius=socket_diameter / 2, depth=seat_z + .1,
+            pos=[0, 0, -.1])
+        add(type="n", shape="oobb_hole", radius_name="m6",
+            depth=data["sleeve_floor_mm"] - seat_z + .2, pos=[0, 0, seat_z - .1])
+        add(type="n", shape="oobb_nut", radius_name="m6", hole=False,
+            depth=data["retaining_nut_depth_mm"] + .1, pos=[0, 0, data["retaining_nut_z_mm"]],
+            zz="bottom", overhang=overhang)
         add(type="n", shape="oobb_hole", radius=data["sleeve_bore_mm"] / 2,
             depth=data["part_height_mm"], pos=[0, 0, data["sleeve_floor_mm"]])
-        add(type="n", shape="polyg", sides=6,
-            r=data["bolt_socket_flats_mm"] / math.sqrt(3),
-            height=data["bolt_socket_depth_mm"] + 0.1, pos=[0, 0, data["floor_depth_mm"]])
         if overhang:
-            # The print is flipped onto its plate, so the socket floor
-            # bridges last. Cut the standard M6 steps between its ledges.
-            add(type="n", shape="oobb_overhang", radius_name="m6", zz="top",
-                pos=[0, 0, data["floor_depth_mm"]], overhang=True)
+            # The shared M6 bridge spans its nut pocket. Scale this pair of
+            # steps to the larger head recess before closing to the shaft.
+            layer = data["bridge_layer_mm"]
+            shaft_width = 2 * api.gv("hole_radius_m6", "3dpr") + .2
+            add(type="n", shape="oobb_cube", size=[shaft_width, socket_diameter, layer + .02],
+                pos=[0, 0, seat_z - .01], zz="bottom", inclusion="3dpr")
+            add(type="n", shape="oobb_cube", size=[shaft_width, shaft_width, layer + .02],
+                pos=[0, 0, seat_z + layer - .01], zz="bottom", inclusion="3dpr")
     else:
         bore_start = data["nut_depth_mm"] + data["nut_roof_mm"]
         add(type="n", shape="oobb_hole", radius=data["inner_bore_mm"] / 2,
@@ -147,17 +168,17 @@ def draw(thing, api, **kwargs):
                 grid_locations.append([x / 15 + 2, y / 15 + 2])
             add(type="n", shape="oobb_holes", width=3, height=3, holes="single", loc=grid_locations,
                 radius_name=radius_name, depth=data["plate_depth_mm"] + .2,
-                pos=[0, 0, data["stem_length_mm"] - .1])
-    # Nominal CAD has the plate on top. Flip only the print file onto its
-    # plate; every printable piece remains one independent solid.
+                pos=[0, 0, plate_z - .1])
+    # The sleeve is already plate-down. Flip the inner piece for printing.
     objects = copy.deepcopy(thing["components"][initial_components:])
     del thing["components"][initial_components:]
     for mode in ("true", "laser", "3dpr"):
+        flip = mode == "3dpr" and not outer
         thing["components"].append({
             "type": "rotation",
             "typetype": "p",
-            "rot": [180, 0, 0] if mode == "3dpr" else [0, 0, 0],
-            "pos": [0, 0, data["part_height_mm"] + 2 * pos[2]] if mode == "3dpr" else [0, 0, 0],
+            "rot": [180, 0, 0] if flip else [0, 0, 0],
+            "pos": [0, 0, data["part_height_mm"] + 2 * pos[2]] if flip else [0, 0, 0],
             "inclusion": mode,
             "objects": copy.deepcopy(objects),
         })

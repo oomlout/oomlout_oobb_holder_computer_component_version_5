@@ -35,9 +35,11 @@ geometry:
   inner:
     bolt_head_max_height_mm: 4.15
     bolt_head_min_height_mm: 3.85
-    bolt_socket_depth_mm: 4.0
-    bolt_socket_flats_mm: 10.25
-    floor_depth_mm: 3.0
+    bolt_seat_mm: 4.35
+    bolt_socket_depth_mm: 4.35
+    bolt_socket_diameter_mm: 20.0
+    bridge_layer_mm: 0.3
+    cap_web_mm: 2.2
     inner_bore_mm: 14.0
     inner_od_mm: 20.0
     m3_locations:
@@ -74,31 +76,35 @@ geometry:
       - 0.0
     - - 15.0
       - 15.0
-    maximum_extension_mm: 25.85
-    maximum_height_mm: 77.85
+    maximum_extension_mm: 23.35
+    maximum_height_mm: 75.35
     minimum_engagement_mm: 6.0
-    minimum_extension_mm: 7.3500000000000005
-    minimum_height_mm: 59.35
-    minimum_overlap_mm: 26.15
+    minimum_extension_mm: 11.95
+    minimum_height_mm: 63.95
+    minimum_overlap_mm: 28.65
     nut_depth_mm: 5.5
     nut_roof_mm: 3.0
     outer_wall_mm: 3.0
     part_height_mm: 52.0
     piece: inner
     plate_depth_mm: 3.0
+    retaining_nut_depth_mm: 5.2
+    retaining_nut_z_mm: 6.55
     screw_length_mm: 25
     screw_thread: M6 x 1
     sleeve_bore_mm: 20.4
-    sleeve_floor_mm: 7.0
+    sleeve_floor_mm: 11.75
     sleeve_od_mm: 26.4
     sliding_clearance_mm: 0.4
     stem_length_mm: 49.0
   outer:
     bolt_head_max_height_mm: 4.15
     bolt_head_min_height_mm: 3.85
-    bolt_socket_depth_mm: 4.0
-    bolt_socket_flats_mm: 10.25
-    floor_depth_mm: 3.0
+    bolt_seat_mm: 4.35
+    bolt_socket_depth_mm: 4.35
+    bolt_socket_diameter_mm: 20.0
+    bridge_layer_mm: 0.3
+    cap_web_mm: 2.2
     inner_bore_mm: 14.0
     inner_od_mm: 20.0
     m3_locations:
@@ -127,22 +133,24 @@ geometry:
       - -15.0
     - - 15.0
       - 15.0
-    maximum_extension_mm: 25.85
-    maximum_height_mm: 77.85
+    maximum_extension_mm: 23.35
+    maximum_height_mm: 75.35
     minimum_engagement_mm: 6.0
-    minimum_extension_mm: 7.3500000000000005
-    minimum_height_mm: 59.35
-    minimum_overlap_mm: 26.15
+    minimum_extension_mm: 11.95
+    minimum_height_mm: 63.95
+    minimum_overlap_mm: 28.65
     nut_depth_mm: 5.5
     nut_roof_mm: 3.0
     outer_wall_mm: 3.0
     part_height_mm: 52.0
     piece: outer
     plate_depth_mm: 3.0
+    retaining_nut_depth_mm: 5.2
+    retaining_nut_z_mm: 6.55
     screw_length_mm: 25
     screw_thread: M6 x 1
     sleeve_bore_mm: 20.4
-    sleeve_floor_mm: 7.0
+    sleeve_floor_mm: 11.75
     sleeve_od_mm: 26.4
     sliding_clearance_mm: 0.4
     stem_length_mm: 49.0
@@ -153,8 +161,10 @@ id_no_size: oobb_part_holder_computer_component_graphics_card_support_25_mm_scre
 id_no_type: oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
 id_oobb: oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
 kwargs:
-  bolt_socket_depth_mm: 4.0
-  bolt_socket_flats_mm: 10.25
+  bolt_socket_depth_mm: 4.35
+  bolt_socket_diameter_mm: 20.0
+  bridge_layer_mm: 0.3
+  cap_web_mm: 2.2
   depth: 52.0
   filter: ''
   height: 3
@@ -169,10 +179,11 @@ kwargs:
   outer_wall_mm: 3.0
   overhang: true
   overwrite: true
+  part_filter: graphics_card_support
   piece: pair
   plate_depth_mm: 3.0
   print_gap_mm: 10.0
-  render_previews: false
+  retaining_nut_depth_mm: 5.2
   screw_length_mm: 25
   sliding_clearance_mm: 0.4
   stem_length_mm: 49.0
@@ -200,8 +211,10 @@ name_no_type: Oobb Part Holder Computer Component Graphics Card Support 25 Mm Sc
   Pair 3 Width 3 Height 52 Depth
 name_proper: Graphics-card support pair, M6 x 25 mm screw
 oobb_details:
-  bolt_socket_depth_mm: 4.0
-  bolt_socket_flats_mm: 10.25
+  bolt_socket_depth_mm: 4.35
+  bolt_socket_diameter_mm: 20.0
+  bridge_layer_mm: 0.3
+  cap_web_mm: 2.2
   depth: 52.0
   height: 3
   inner_bore_mm: 14.0
@@ -212,6 +225,7 @@ oobb_details:
   piece: pair
   plate_depth_mm: 3.0
   print_gap_mm: 10.0
+  retaining_nut_depth_mm: 5.2
   run_scad: true
   run_solidcraft: false
   screw_length_mm: 25

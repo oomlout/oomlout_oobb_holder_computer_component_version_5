@@ -1,0 +1,543 @@
+depth: 7.0
+display_name: MicroATX motherboard mounting plate, four piece
+geometry:
+  bed_size_mm: 256.0
+  depth_mm: 7.0
+  half_x_mm: 134.5
+  half_y_mm: 134.5
+  head_z_mm: 6.6
+  joining_screw_length_mm: 6.0
+  joint_nut_depth_mm: 3.0
+  joints:
+  - centre:
+    - 9.0
+    - 35.0
+    lower: north_east
+    recess_size:
+    - 18.7
+    - 22.7
+    tongue_centre:
+    - 8.0
+    - 35.0
+    tongue_size:
+    - 20.0
+    - 22.0
+    upper: north_west
+  - centre:
+    - 9.0
+    - 75.0
+    lower: north_east
+    recess_size:
+    - 18.7
+    - 22.7
+    tongue_centre:
+    - 8.0
+    - 75.0
+    tongue_size:
+    - 20.0
+    - 22.0
+    upper: north_west
+  - centre:
+    - 9.0
+    - 110.0
+    lower: north_east
+    recess_size:
+    - 18.7
+    - 22.7
+    tongue_centre:
+    - 8.0
+    - 110.0
+    tongue_size:
+    - 20.0
+    - 22.0
+    upper: north_west
+  - centre:
+    - -35.0
+    - -9.0
+    lower: south_west
+    recess_size:
+    - 22.7
+    - 18.7
+    tongue_centre:
+    - -35.0
+    - -8.0
+    tongue_size:
+    - 22.0
+    - 20.0
+    upper: north_west
+  - centre:
+    - -75.0
+    - -9.0
+    lower: south_west
+    recess_size:
+    - 22.7
+    - 18.7
+    tongue_centre:
+    - -75.0
+    - -8.0
+    tongue_size:
+    - 22.0
+    - 20.0
+    upper: north_west
+  - centre:
+    - -110.0
+    - -9.0
+    lower: south_west
+    recess_size:
+    - 22.7
+    - 18.7
+    tongue_centre:
+    - -110.0
+    - -8.0
+    tongue_size:
+    - 22.0
+    - 20.0
+    upper: north_west
+  - centre:
+    - -9.0
+    - -35.0
+    lower: south_west
+    recess_size:
+    - 18.7
+    - 22.7
+    tongue_centre:
+    - -8.0
+    - -35.0
+    tongue_size:
+    - 20.0
+    - 22.0
+    upper: south_east
+  - centre:
+    - -9.0
+    - -75.0
+    lower: south_west
+    recess_size:
+    - 18.7
+    - 22.7
+    tongue_centre:
+    - -8.0
+    - -75.0
+    tongue_size:
+    - 20.0
+    - 22.0
+    upper: south_east
+  - centre:
+    - -9.0
+    - -110.0
+    lower: south_west
+    recess_size:
+    - 18.7
+    - 22.7
+    tongue_centre:
+    - -8.0
+    - -110.0
+    tongue_size:
+    - 20.0
+    - 22.0
+    upper: south_east
+  - centre:
+    - 35.0
+    - 9.0
+    lower: north_east
+    recess_size:
+    - 22.7
+    - 18.7
+    tongue_centre:
+    - 35.0
+    - 8.0
+    tongue_size:
+    - 22.0
+    - 20.0
+    upper: south_east
+  - centre:
+    - 75.0
+    - 9.0
+    lower: north_east
+    recess_size:
+    - 22.7
+    - 18.7
+    tongue_centre:
+    - 75.0
+    - 8.0
+    tongue_size:
+    - 22.0
+    - 20.0
+    upper: south_east
+  - centre:
+    - 110.0
+    - 9.0
+    lower: north_east
+    recess_size:
+    - 22.7
+    - 18.7
+    tongue_centre:
+    - 110.0
+    - 8.0
+    tongue_size:
+    - 22.0
+    - 20.0
+    upper: south_east
+  lip_z_mm: 4.2
+  perimeter:
+    m3:
+    - - -127.5
+      - -120.0
+    - - -127.5
+      - -105.0
+    - - -127.5
+      - -90.0
+    - - -127.5
+      - -75.0
+    - - -127.5
+      - -60.0
+    - - -127.5
+      - -45.0
+    - - -127.5
+      - -30.0
+    - - -127.5
+      - -15.0
+    - - -127.5
+      - 15.0
+    - - -127.5
+      - 30.0
+    - - -127.5
+      - 45.0
+    - - -127.5
+      - 60.0
+    - - -127.5
+      - 75.0
+    - - -127.5
+      - 90.0
+    - - -127.5
+      - 105.0
+    - - -127.5
+      - 120.0
+    - - -120.0
+      - -127.5
+    - - -120.0
+      - 127.5
+    - - -105.0
+      - -127.5
+    - - -105.0
+      - 127.5
+    - - -90.0
+      - -127.5
+    - - -90.0
+      - 127.5
+    - - -75.0
+      - -127.5
+    - - -75.0
+      - 127.5
+    - - -60.0
+      - -127.5
+    - - -60.0
+      - 127.5
+    - - -45.0
+      - -127.5
+    - - -45.0
+      - 127.5
+    - - -30.0
+      - -127.5
+    - - -30.0
+      - 127.5
+    - - -15.0
+      - -127.5
+    - - -15.0
+      - 127.5
+    - - 15.0
+      - -127.5
+    - - 15.0
+      - 127.5
+    - - 30.0
+      - -127.5
+    - - 30.0
+      - 127.5
+    - - 45.0
+      - -127.5
+    - - 45.0
+      - 127.5
+    - - 60.0
+      - -127.5
+    - - 60.0
+      - 127.5
+    - - 75.0
+      - -127.5
+    - - 75.0
+      - 127.5
+    - - 90.0
+      - -127.5
+    - - 90.0
+      - 127.5
+    - - 105.0
+      - -127.5
+    - - 105.0
+      - 127.5
+    - - 120.0
+      - -127.5
+    - - 120.0
+      - 127.5
+    - - 127.5
+      - -120.0
+    - - 127.5
+      - -105.0
+    - - 127.5
+      - -90.0
+    - - 127.5
+      - -75.0
+    - - 127.5
+      - -60.0
+    - - 127.5
+      - -45.0
+    - - 127.5
+      - -30.0
+    - - 127.5
+      - -15.0
+    - - 127.5
+      - 15.0
+    - - 127.5
+      - 30.0
+    - - 127.5
+      - 45.0
+    - - 127.5
+      - 60.0
+    - - 127.5
+      - 75.0
+    - - 127.5
+      - 90.0
+    - - 127.5
+      - 105.0
+    - - 127.5
+      - 120.0
+    m6:
+    - - -127.5
+      - -127.5
+    - - -127.5
+      - -112.5
+    - - -127.5
+      - -97.5
+    - - -127.5
+      - -82.5
+    - - -127.5
+      - -67.5
+    - - -127.5
+      - -52.5
+    - - -127.5
+      - -37.5
+    - - -127.5
+      - -22.5
+    - - -127.5
+      - -7.5
+    - - -127.5
+      - 7.5
+    - - -127.5
+      - 22.5
+    - - -127.5
+      - 37.5
+    - - -127.5
+      - 52.5
+    - - -127.5
+      - 67.5
+    - - -127.5
+      - 82.5
+    - - -127.5
+      - 97.5
+    - - -127.5
+      - 112.5
+    - - -127.5
+      - 127.5
+    - - -112.5
+      - -127.5
+    - - -112.5
+      - 127.5
+    - - -97.5
+      - -127.5
+    - - -97.5
+      - 127.5
+    - - -82.5
+      - -127.5
+    - - -82.5
+      - 127.5
+    - - -67.5
+      - -127.5
+    - - -67.5
+      - 127.5
+    - - -52.5
+      - -127.5
+    - - -52.5
+      - 127.5
+    - - -37.5
+      - -127.5
+    - - -37.5
+      - 127.5
+    - - -22.5
+      - -127.5
+    - - -22.5
+      - 127.5
+    - - -7.5
+      - -127.5
+    - - -7.5
+      - 127.5
+    - - 7.5
+      - -127.5
+    - - 7.5
+      - 127.5
+    - - 22.5
+      - -127.5
+    - - 22.5
+      - 127.5
+    - - 37.5
+      - -127.5
+    - - 37.5
+      - 127.5
+    - - 52.5
+      - -127.5
+    - - 52.5
+      - 127.5
+    - - 67.5
+      - -127.5
+    - - 67.5
+      - 127.5
+    - - 82.5
+      - -127.5
+    - - 82.5
+      - 127.5
+    - - 97.5
+      - -127.5
+    - - 97.5
+      - 127.5
+    - - 112.5
+      - -127.5
+    - - 112.5
+      - 127.5
+    - - 127.5
+      - -127.5
+    - - 127.5
+      - -112.5
+    - - 127.5
+      - -97.5
+    - - 127.5
+      - -82.5
+    - - 127.5
+      - -67.5
+    - - 127.5
+      - -52.5
+    - - 127.5
+      - -37.5
+    - - 127.5
+      - -22.5
+    - - 127.5
+      - -7.5
+    - - 127.5
+      - 7.5
+    - - 127.5
+      - 22.5
+    - - 127.5
+      - 37.5
+    - - 127.5
+      - 52.5
+    - - 127.5
+      - 67.5
+    - - 127.5
+      - 82.5
+    - - 127.5
+      - 97.5
+    - - 127.5
+      - 112.5
+    - - 127.5
+      - 127.5
+  print_gap_mm: 8.0
+  seam_gap_mm: 0.4
+  shelf_z_mm: 4.1000000000000005
+  standoff_nut_depth_mm: 5.0
+  standoffs:
+  - label: B
+    x_mm: -87.63
+    y_mm: 111.76
+  - label: C
+    x_mm: -41.91
+    y_mm: 111.76
+  - label: F
+    x_mm: 115.57
+    y_mm: 88.9
+  - label: H
+    x_mm: -41.91
+    y_mm: -43.18
+  - label: J
+    x_mm: 115.57
+    y_mm: -43.18
+  - label: L
+    x_mm: -41.91
+    y_mm: -115.57
+  - label: M
+    x_mm: 115.57
+    y_mm: -115.57
+  - label: R
+    x_mm: -107.95
+    y_mm: -43.18
+  - label: S
+    x_mm: -87.63
+    y_mm: -43.18
+  thread_reach_mm: 2.4
+  tongue_reach_mm: 18.0
+height: 18
+mother_board_oomp_id: computer_component_mother_board_micro_atx
+mounting_sources:
+  microATX Motherboard Interface Specification v1.2, Figures 2 and 3: https://xdevs.com/doc/_PC_HW/Form_factors/matxspe1.2.pdf#page=12
+oobb_details:
+  board:
+    depth_mm: 243.84
+    hole_diameter_mm: 3.96
+    mounts:
+    - label: B
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 10.16
+    - label: C
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 10.16
+    - label: F
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 33.02
+    - label: H
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 165.1
+    - label: J
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 165.1
+    - label: L
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 237.49
+    - label: M
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 237.49
+    - label: R
+      x_from_left_mm: 13.97
+      y_from_rear_mm: 165.1
+    - label: S
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 165.1
+    thickness_mm: 1.57
+    width_mm: 243.84
+  depth: 7.0
+  height: 18
+  oobb_type: mother_board_plate
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  width: 18
+oobb_type: mother_board_plate
+taxonomy_1: oobb
+taxonomy_10: 18_width
+taxonomy_11: 18_height
+taxonomy_12: 7_depth
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: mother_board
+taxonomy_7: micro_atx
+taxonomy_8: mounting_plate
+taxonomy_9: four_piece
+width: 18

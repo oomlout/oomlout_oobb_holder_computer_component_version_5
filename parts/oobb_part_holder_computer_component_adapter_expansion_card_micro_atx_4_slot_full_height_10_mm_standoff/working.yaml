@@ -1,0 +1,406 @@
+bip_39_2_word_array:
+- jungle
+- hair
+bip_39_2_word_no_space: junglehair
+bip_39_2_word_space: jungle hair
+bip_39_2_word_underscore: jungle_hair
+bip_39_3_word_array:
+- jungle
+- hair
+- stool
+bip_39_3_word_no_space: junglehairstool
+bip_39_3_word_space: jungle hair stool
+bip_39_3_word_underscore: jungle_hair_stool
+bip_39_full_array:
+- jungle
+- hair
+- stool
+- march
+- lava
+- media
+- toddler
+- 'off'
+- engine
+- trust
+- inner
+- follow
+bip_39_full_no_space: junglehairstoolmarchlavamediatoddleroffenginetrustinnerfollow
+bip_39_full_space: jungle hair stool march lava media toddler off engine trust inner
+  follow
+bip_39_full_underscore: jungle_hair_stool_march_lava_media_toddler_off_engine_trust_inner_follow
+directory: parts/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+display_name: MicroATX full-height expansion card adapter, 4 slots
+geometry:
+  ear_front_mm: 122.12
+  foot:
+  - -134.5
+  - -15.5
+  - 124.92
+  - 140.5
+  - 0
+  - 6.0
+  foot_half_mm: 7.0
+  frame_mount_indices:
+  - 1
+  - 8
+  frame_mounts:
+  - - -127.5
+    - 127.5
+  - - -22.5
+    - 127.5
+  ledge:
+  - -116.96000000000001
+  - -37.58
+  - 119.42
+  - 125.92
+  - 0
+  - 3.0
+  left_post:
+  - -120.96000000000001
+  - -116.96000000000001
+  - 123.57000000000001
+  - 140.5
+  - 0
+  - 119.52
+  nut_depth_mm: 3.0
+  right_post:
+  - -37.58
+  - -34.58
+  - 123.57000000000001
+  - 140.5
+  - 0
+  - 119.52
+  screw_rail_z_mm: 119.52
+  slot_pitch_mm: 20.32
+  slots:
+  - screw_centre:
+    - -99.436
+    - 128.143
+    tab_centre:
+    - -107.75
+    - 122.61
+  - screw_centre:
+    - -79.11600000000001
+    - 128.143
+    tab_centre:
+    - -87.43
+    - 122.61
+  - screw_centre:
+    - -58.79600000000001
+    - 128.143
+    tab_centre:
+    - -67.11
+    - 122.61
+  - screw_centre:
+    - -38.476000000000006
+    - 128.143
+    tab_centre:
+    - -46.79
+    - 122.61
+  standoff_height_mm: 10.0
+  tab_slot_size:
+  - 11.3
+  - 2.2
+  tab_tip_z_mm: 0.41
+  top_rail:
+  - -120.96000000000001
+  - -29.58
+  - 123.57000000000001
+  - 140.5
+  - 113.52
+  - 119.52
+id: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+id_no_class: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+id_no_size: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+id_no_type: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+id_oobb: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+kwargs:
+  board:
+    depth_mm: 243.84
+    hole_diameter_mm: 3.96
+    mounts:
+    - label: B
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 10.16
+    - label: C
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 10.16
+    - label: F
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 33.02
+    - label: H
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 165.1
+    - label: J
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 165.1
+    - label: L
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 237.49
+    - label: M
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 237.49
+    - label: R
+      x_from_left_mm: 13.97
+      y_from_rear_mm: 165.1
+    - label: S
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 165.1
+    thickness_mm: 1.57
+    width_mm: 243.84
+  filter: ''
+  frame_height: 18
+  frame_width: 18
+  modes:
+  - 'true'
+  - 3dpr
+  navigation: false
+  oomp_mode: project
+  oomp_run: true
+  overhang: true
+  overwrite: true
+  part_filter: adapter_expansion_card_micro_atx
+  slot_count: 4
+  standoff_height_mm: 10.0
+  typ: all
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+md5: 790d0b59c3e7dd14f8dcca4a7d35d1ad
+md5_10: 790d0b59c3
+md5_10_upper: 790D0B59C3
+md5_5: 790d0
+md5_5_upper: 790D0
+md5_6: 790d0b
+md5_6_alpha: 4q1aj
+md5_6_alpha_upper: 4Q1AJ
+md5_6_upper: 790D0B
+mother_board_oomp_id: computer_component_mother_board_micro_atx
+mounting_sources:
+  PCI Express Card Electromechanical Specification, full-height I/O bracket: https://whycan.com/files/members/1761/PCIe_CEM_SPEC_R4_V9_12072018_NCB.pdf#page=137
+  Protocase MicroATX cutout DXF: https://www.protocase.com/resources/how-to-design-for-motherboards/mini-itx-micro-atx-atx-boards.zip
+  "Protocase MicroATX enclosure guide, pages 13 and 29\u201330": https://www.protocase.com/pdf/guide/Motherboard%20Enclosure%20Design%20Guide.pdf#page=29
+name: Oobb Part Holder Computer Component Adapter Expansion Card Micro Atx 4 Slot
+  Full Height 10 Mm Standoff
+name_no_class: Oobb Part Holder Computer Component Adapter Expansion Card Micro Atx
+  4 Slot Full Height 10 Mm Standoff
+name_no_size: Oobb Part Holder Computer Component Adapter Expansion Card Micro Atx
+  4 Slot Full Height 10 Mm Standoff
+name_no_type: Oobb Part Holder Computer Component Adapter Expansion Card Micro Atx
+  4 Slot Full Height 10 Mm Standoff
+name_proper: MicroATX full-height expansion card adapter, 4 slots
+oobb_details:
+  board:
+    depth_mm: 243.84
+    hole_diameter_mm: 3.96
+    mounts:
+    - label: B
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 10.16
+    - label: C
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 10.16
+    - label: F
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 33.02
+    - label: H
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 165.1
+    - label: J
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 165.1
+    - label: L
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 237.49
+    - label: M
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 237.49
+    - label: R
+      x_from_left_mm: 13.97
+      y_from_rear_mm: 165.1
+    - label: S
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 165.1
+    thickness_mm: 1.57
+    width_mm: 243.84
+  frame_height: 18
+  frame_width: 18
+  oobb_type: expansion_card_adapter
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  slot_count: 4
+  standoff_height_mm: 10.0
+oobb_name: expansion_card_adapter
+oobb_type: expansion_card_adapter
+oomp_key: oomp_oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+project_name: C:\gh\oomlout_oobb_holder_computer_component_version_5
+taxonomy_1: oobb
+taxonomy_10: full_height
+taxonomy_10_capital: Full Height
+taxonomy_10_first_letter: f
+taxonomy_10_first_letter_upper: F
+taxonomy_10_length_1: f
+taxonomy_10_length_2: fu
+taxonomy_10_length_3: ful
+taxonomy_10_length_4: full
+taxonomy_10_length_5: full_
+taxonomy_10_upper: FULL_HEIGHT
+taxonomy_10_upper_length_1: F
+taxonomy_10_upper_length_2: FU
+taxonomy_10_upper_length_3: FUL
+taxonomy_10_upper_length_4: FULL
+taxonomy_10_upper_length_5: FULL_
+taxonomy_11: 10_mm_standoff
+taxonomy_11_capital: 10 mm Standoff
+taxonomy_11_first_letter: '1'
+taxonomy_11_first_letter_upper: '1'
+taxonomy_11_length_1: '1'
+taxonomy_11_length_2: '10'
+taxonomy_11_length_3: '10_'
+taxonomy_11_length_4: 10_m
+taxonomy_11_length_5: 10_mm
+taxonomy_11_upper: 10_MM_STANDOFF
+taxonomy_11_upper_length_1: '1'
+taxonomy_11_upper_length_2: '10'
+taxonomy_11_upper_length_3: '10_'
+taxonomy_11_upper_length_4: 10_M
+taxonomy_11_upper_length_5: 10_MM
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: holder
+taxonomy_3_capital: Holder
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ho
+taxonomy_3_length_3: hol
+taxonomy_3_length_4: hold
+taxonomy_3_length_5: holde
+taxonomy_3_upper: HOLDER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HO
+taxonomy_3_upper_length_3: HOL
+taxonomy_3_upper_length_4: HOLD
+taxonomy_3_upper_length_5: HOLDE
+taxonomy_4: computer
+taxonomy_4_capital: Computer
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: com
+taxonomy_4_length_4: comp
+taxonomy_4_length_5: compu
+taxonomy_4_upper: COMPUTER
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: COM
+taxonomy_4_upper_length_4: COMP
+taxonomy_4_upper_length_5: COMPU
+taxonomy_5: component
+taxonomy_5_capital: Component
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: co
+taxonomy_5_length_3: com
+taxonomy_5_length_4: comp
+taxonomy_5_length_5: compo
+taxonomy_5_upper: COMPONENT
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CO
+taxonomy_5_upper_length_3: COM
+taxonomy_5_upper_length_4: COMP
+taxonomy_5_upper_length_5: COMPO
+taxonomy_6: adapter
+taxonomy_6_capital: Adapter
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: ad
+taxonomy_6_length_3: ada
+taxonomy_6_length_4: adap
+taxonomy_6_length_5: adapt
+taxonomy_6_upper: ADAPTER
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AD
+taxonomy_6_upper_length_3: ADA
+taxonomy_6_upper_length_4: ADAP
+taxonomy_6_upper_length_5: ADAPT
+taxonomy_7: expansion_card
+taxonomy_7_capital: Expansion Card
+taxonomy_7_first_letter: e
+taxonomy_7_first_letter_upper: E
+taxonomy_7_length_1: e
+taxonomy_7_length_2: ex
+taxonomy_7_length_3: exp
+taxonomy_7_length_4: expa
+taxonomy_7_length_5: expan
+taxonomy_7_upper: EXPANSION_CARD
+taxonomy_7_upper_length_1: E
+taxonomy_7_upper_length_2: EX
+taxonomy_7_upper_length_3: EXP
+taxonomy_7_upper_length_4: EXPA
+taxonomy_7_upper_length_5: EXPAN
+taxonomy_8: micro_atx
+taxonomy_8_capital: Micro Atx
+taxonomy_8_first_letter: m
+taxonomy_8_first_letter_upper: M
+taxonomy_8_length_1: m
+taxonomy_8_length_2: mi
+taxonomy_8_length_3: mic
+taxonomy_8_length_4: micr
+taxonomy_8_length_5: micro
+taxonomy_8_upper: MICRO_ATX
+taxonomy_8_upper_length_1: M
+taxonomy_8_upper_length_2: MI
+taxonomy_8_upper_length_3: MIC
+taxonomy_8_upper_length_4: MICR
+taxonomy_8_upper_length_5: MICRO
+taxonomy_9: 4_slot
+taxonomy_9_capital: 4 Slot
+taxonomy_9_first_letter: '4'
+taxonomy_9_first_letter_upper: '4'
+taxonomy_9_length_1: '4'
+taxonomy_9_length_2: '4_'
+taxonomy_9_length_3: 4_s
+taxonomy_9_length_4: 4_sl
+taxonomy_9_length_5: 4_slo
+taxonomy_9_upper: 4_SLOT
+taxonomy_9_upper_length_1: '4'
+taxonomy_9_upper_length_2: '4_'
+taxonomy_9_upper_length_3: 4_S
+taxonomy_9_upper_length_4: 4_SL
+taxonomy_9_upper_length_5: 4_SLO

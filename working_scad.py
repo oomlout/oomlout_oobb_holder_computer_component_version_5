@@ -24,6 +24,16 @@ def get_fan_plate(thing, **kwargs):
     working_fan_plate.draw(thing, **kwargs)
 
 
+def get_mother_board_plate(thing, **kwargs):
+    import working_mother_board_plate
+    working_mother_board_plate.draw(thing, **kwargs)
+
+
+def get_expansion_card_adapter(thing, **kwargs):
+    import working_expansion_card_adapter
+    working_expansion_card_adapter.draw(thing, **kwargs)
+
+
 def drive_component(thing, **kwargs):
     """Fresh component settings avoid inherited transforms and CAD metadata."""
     overhang = kwargs.get("overhang", True)
@@ -196,6 +206,7 @@ def make_scad(**kwargs):
     scad_help.make_parts(**kwargs)
     make_nzxt_pair_files(**kwargs)
     make_fan_mounting_adapter_files(**kwargs)
+    make_mother_board_plate_files(**kwargs)
 
     if kwargs["navigation"]:
         oobb_style = False  
@@ -235,6 +246,24 @@ def make_fan_mounting_adapter_files(**kwargs):
         for mode in modes:
             oobb.opsc_make_object(f'parts/{part["id"]}/{mode}_mounting_adapters.scad', thing["components"],
                                  mode=mode, save_type="none", overwrite=True)
+
+
+def make_mother_board_plate_files(**kwargs):
+    parts = kwargs.get("parts", [])
+    modes = kwargs.get("modes", ["true", "3dpr"])
+    part_filter = kwargs.get("filter", "")
+    from working_mother_board_plate import QUADRANTS
+
+    for part in parts:
+        if part.get("oobb_type") != "mother_board_plate" or part_filter not in part["id"]:
+            continue
+        for piece in ("assembled", *QUADRANTS):
+            settings = dict(part["kwargs"], piece=piece)
+            thing = oobb.get_default_thing(type="mother_board_plate")
+            get_mother_board_plate(thing, **settings)
+            for mode in modes:
+                oobb.opsc_make_object(f'parts/{part["id"]}/{mode}_{piece}.scad', thing["components"],
+                                     mode=mode, save_type="none", overwrite=True)
 
 
 def get_parts(kwargs, oomp_mode):

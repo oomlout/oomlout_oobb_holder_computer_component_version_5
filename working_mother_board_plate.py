@@ -1,0 +1,348 @@
+"""Four independently printable quadrants with integral screw-fastened laps."""
+import math
+
+import oobb
+
+
+QUADRANTS = {
+    "north_west": (-1, 1),
+    "north_east": (1, 1),
+    "south_west": (-1, -1),
+    "south_east": (1, -1),
+}
+
+
+def layout(**kwargs):
+    board = kwargs["board"]
+    width = kwargs.get("width", 18)
+    height = kwargs.get("height", width)
+    depth = kwargs.get("depth", 7.0)
+    style = kwargs.get("style", "solid")
+    perimeter_band = kwargs.get("perimeter_band_mm", 14.0)
+    rib_width = kwargs.get("rib_width_mm", 14.0)
+    joint_corner_radius = kwargs.get("joint_corner_radius_mm", 7.0)
+    bed_size = kwargs.get("bed_size_mm", 256.0)
+    seam_gap = kwargs.get("seam_gap_mm", 0.4)
+    tongue_reach = kwargs.get("tongue_reach_mm", 18.0)
+    tongue_root = kwargs.get("tongue_root_mm", 2.0)
+    tongue_width = kwargs.get("tongue_width_mm", 22.0)
+    tongue_depth = kwargs.get("tongue_depth_mm", 2.8)
+    joint_side_clearance = kwargs.get("joint_side_clearance_mm", 0.35)
+    joint_vertical_clearance = kwargs.get("joint_vertical_clearance_mm", 0.1)
+    joint_offsets = kwargs.get("joint_offsets_mm")
+    joining_screw_length = kwargs.get("joining_screw_length_mm", 6.0)
+    joint_head_recess = kwargs.get("joint_head_recess_mm", 0.4)
+    joint_nut_depth = kwargs.get("joint_nut_depth_mm", depth - 4.0)
+    standoff_nut_depth = kwargs.get("standoff_nut_depth_mm", depth - 2.0)
+    min_nut_roof = kwargs.get("min_nut_roof_mm", 1.0)
+    min_web = kwargs.get("min_web_mm", 1.5)
+    print_gap = kwargs.get("print_gap_mm", 8.0)
+    pitch = oobb.gv("osp")
+    edge_trim = oobb.gv("osp_minus")
+    m6_radius = oobb.gv("hole_radius_m6", "3dpr")
+    m3_radius = oobb.gv("hole_radius_m3", "3dpr")
+    nut_radius = oobb.gv("nut_radius_m3", "3dpr")
+    half_x = (width * pitch - edge_trim) / 2
+    half_y = (height * pitch - edge_trim) / 2
+    edge_x = (width - 1) * pitch / 2
+    edge_y = (height - 1) * pitch / 2
+    if style not in ("solid", "skeleton"):
+        raise ValueError(f"Unknown motherboard plate style: {style}")
+    if width < 2 or height < 2 or width % 2 or height % 2:
+        raise ValueError("Use an even OOBB grid so no M6 perimeter holes cross the seams")
+    if (edge_x - board["width_mm"] / 2 < m6_radius or edge_y - board["depth_mm"] / 2 < m6_radius
+            or max(half_x, half_y) + tongue_reach > bed_size):
+        raise ValueError("Plate needs exposed perimeter holes and quadrants within the printer bed")
+    if min(seam_gap, tongue_reach, tongue_root, tongue_width, joint_side_clearance,
+           joint_vertical_clearance, print_gap) <= 0:
+        raise ValueError("Tab dimensions and print clearances must be positive")
+    if style == "skeleton" and not 0 < 2 * joint_corner_radius < min(tongue_reach + tongue_root, tongue_width):
+        raise ValueError("The lap corner radius must fit the tongue")
+    lip_z = depth - tongue_depth
+    shelf_z = lip_z - joint_vertical_clearance
+    head_z = depth - joint_head_recess
+    engagement = joining_screw_length - (head_z - joint_nut_depth)
+    if (min(joint_nut_depth, standoff_nut_depth) <= 0
+            or head_z - lip_z <= oobb.gv("screw_countersunk_depth_m3", "3dpr")
+            or min(shelf_z - joint_nut_depth, depth - standoff_nut_depth) < min_nut_roof
+            or not 2.0 <= engagement <= joint_nut_depth):
+        raise ValueError("Countersunk screws need a full seat, nut roof and at least 2 mm of thread reach")
+    joint_half_width = tongue_width / 2 + joint_side_clearance
+    min_offset = tongue_reach + joint_side_clearance + joint_half_width
+    offsets_by_axis = {}
+    for axis, edge in (("x", edge_x), ("y", edge_y)):
+        max_offset = edge - joint_half_width - min_web
+        if joint_offsets is not None:
+            offsets = joint_offsets[axis] if isinstance(joint_offsets, dict) else joint_offsets
+        elif style == "solid":
+            offsets = [35.0, 75.0, 110.0]
+        else:
+            first = min_offset + min_web + pitch / 4
+            last = max_offset - pitch / 4
+            if first > last:
+                raise ValueError("The skeleton quadrant is too small for a lap joint")
+            count = min(3, 1 + math.floor((last - first) / (2 * joint_half_width + min_web)))
+            offsets = [(first + last) / 2] if count == 1 else [
+                first + index * (last - first) / (count - 1) for index in range(count)
+            ]
+        if (not offsets or not min_offset < min(offsets) <= max(offsets) < max_offset
+                or any(b - a <= 2 * joint_half_width for a, b in zip(offsets, offsets[1:]))):
+            raise ValueError(f"Lap joints along {axis} need ordered offsets clear of each other and the perimeter")
+        offsets_by_axis[axis] = offsets
+
+    perimeter = {"m6": [], "m3": []}
+    for radius_name, step, edge_clearance in (
+        ("m6", pitch, m6_radius + min_web),
+        ("m3", pitch / 2, m3_radius + min_web),
+    ):
+        locations = set()
+        for steps, tangent, normal, swap in ((width, edge_x, edge_y, False), (height, edge_y, edge_x, True)):
+            count = steps if radius_name == "m6" else 2 * steps - 1
+            for index in range(count):
+                along = -tangent + index * step
+                if abs(along) < seam_gap / 2 + edge_clearance or (radius_name == "m3" and index % 2 == 0):
+                    continue
+                for coordinate in (-normal, normal):
+                    locations.add((coordinate, along) if swap else (along, coordinate))
+        perimeter[radius_name] = [list(point) for point in sorted(locations)]
+
+    ddict_standoffs = []
+    for mount in board["mounts"]:
+        x = round(mount["x_from_left_mm"] - board["width_mm"] / 2, 4)
+        y = round(board["depth_mm"] / 2 - mount["y_from_rear_mm"], 4)
+        seam_keepout = seam_gap / 2 if style == "skeleton" else tongue_reach + joint_side_clearance
+        if min(abs(x), abs(y)) < seam_keepout + nut_radius + min_web:
+            raise ValueError(f'Motherboard mount {mount["label"]} needs a clear nut pocket away from the lap joints')
+        if min(half_x - abs(x), half_y - abs(y)) < nut_radius + min_web:
+            raise ValueError(f'Motherboard mount {mount["label"]} is too close to the plate edge')
+        if any(math.hypot(x - px, y - py) < nut_radius + radius + min_web
+               for key, radius in (("m6", m6_radius), ("m3", m3_radius)) for px, py in perimeter[key]):
+            raise ValueError(f'Motherboard mount {mount["label"]} is too close to a perimeter hole')
+        ddict_standoffs.append({"label": mount["label"], "x_mm": x, "y_mm": y})
+
+    ddict_joints = []
+    names = {signs: name for name, signs in QUADRANTS.items()}
+    for upper in ("north_west", "south_east"):
+        sx, sy = QUADRANTS[upper]
+        for axis, normal_sign, tangent_sign, lower in (
+            ("x", sx, sy, names[-sx, sy]), ("y", sy, sx, names[sx, -sy]),
+        ):
+            def oriented(normal, tangent):
+                return [normal, tangent] if axis == "x" else [tangent, normal]
+
+            for offset in offsets_by_axis["y" if axis == "x" else "x"]:
+                tangent = tangent_sign * offset
+                fastener_normal = -normal_sign * tongue_reach / 2
+                tab_normal = normal_sign * (tongue_root - tongue_reach) / 2
+                joint = {
+                    "upper": upper,
+                    "lower": lower,
+                    "centre": oriented(fastener_normal, tangent),
+                    "tongue_centre": oriented(tab_normal, tangent),
+                    "tongue_size": oriented(tongue_reach + tongue_root, tongue_width),
+                    "recess_size": oriented(tongue_reach + 2 * joint_side_clearance,
+                                            tongue_width + 2 * joint_side_clearance),
+                }
+                if style == "skeleton":
+                    # Expand the same rounded outline around the tongue centre.
+                    # This leaves a uniform fit allowance through each corner.
+                    joint["recess_centre"] = joint["tongue_centre"]
+                    joint["recess_size"] = [length + 2 * joint_side_clearance for length in joint["tongue_size"]]
+                    joint["tongue_radius_mm"] = joint_corner_radius
+                    joint["recess_radius_mm"] = joint_corner_radius + joint_side_clearance
+                ddict_joints.append(joint)
+    data = {
+        "half_x_mm": half_x,
+        "half_y_mm": half_y,
+        "depth_mm": depth,
+        "seam_gap_mm": seam_gap,
+        "tongue_reach_mm": tongue_reach,
+        "lip_z_mm": lip_z,
+        "shelf_z_mm": shelf_z,
+        "head_z_mm": head_z,
+        "joining_screw_length_mm": joining_screw_length,
+        "joint_nut_depth_mm": joint_nut_depth,
+        "standoff_nut_depth_mm": standoff_nut_depth,
+        "thread_reach_mm": round(engagement, 4),
+        "print_gap_mm": print_gap,
+        "bed_size_mm": bed_size,
+        "perimeter": perimeter,
+        "standoffs": ddict_standoffs,
+        "joints": ddict_joints,
+    }
+    if style == "skeleton":
+        if (perimeter_band < (pitch - edge_trim) / 2 + m6_radius + min_web
+                or rib_width < 2 * (nut_radius + min_web)
+                or perimeter_band + rib_width >= min(half_x, half_y) - seam_gap / 2):
+            raise ValueError("The frame needs room around the fasteners and an open area between its rails")
+        data["skeleton"] = {
+            "perimeter_band_mm": perimeter_band,
+            "rib_width_mm": rib_width,
+            "joint_corner_radius_mm": joint_corner_radius,
+            "quadrants": {name: skeleton_sections(data=data, quadrant=name, perimeter_band_mm=perimeter_band,
+                                                 rib_width_mm=rib_width, pocket_clearance_mm=nut_radius + min_web,
+                                                 min_web_mm=min_web)
+                          for name in QUADRANTS},
+        }
+    return data
+
+
+def skeleton_sections(**kwargs):
+    data = kwargs["data"]
+    quadrant = kwargs["quadrant"]
+    band = kwargs.get("perimeter_band_mm", 14.0)
+    rib_width = kwargs.get("rib_width_mm", 14.0)
+    pocket_clearance = kwargs.get("pocket_clearance_mm", 5.0)
+    min_web = kwargs.get("min_web_mm", 1.5)
+    sx, sy = QUADRANTS[quadrant]
+    hx, hy = data["half_x_mm"], data["half_y_mm"]
+    seam = data["seam_gap_mm"] / 2
+    half_rib = rib_width / 2
+    # Work in unsigned quadrant coordinates. The two perimeter bands and
+    # two seam rails meet at the corners to form a rigid frame.
+    sections = []
+    sections.append([hx - band, seam, hx, hy])
+    sections.append([seam, hy - band, hx, hy])
+    sections.append([seam, seam, seam + rib_width, hy])
+    sections.append([seam, seam, hx, seam + rib_width])
+    for joint in data["joints"]:
+        if joint["lower"] == quadrant:
+            x, y = joint["recess_centre"]
+            w, h = joint["recess_size"]
+            # Keep a solid back and sides around each recessed lap seat.
+            sections.append([sx * x - w / 2 - min_web, sy * y - h / 2 - min_web,
+                             sx * x + w / 2 + min_web, sy * y + h / 2 + min_web])
+
+    anchors = (seam + half_rib, hx - band / 2), (seam + half_rib, hy - band / 2)
+    spans = {}
+    for mount in data["standoffs"]:
+        x, y = sx * mount["x_mm"], sy * mount["y_mm"]
+        if min(x, y) <= 0:
+            continue
+        for joint in data["joints"]:
+            if joint["lower"] == quadrant:
+                jx, jy = joint["recess_centre"]
+                w, h = joint["recess_size"]
+            elif joint["upper"] == quadrant:
+                jx, jy = joint["tongue_centre"]
+                w, h = joint["tongue_size"]
+            else:
+                continue
+            if math.hypot(max(0, abs(x - sx * jx) - w / 2),
+                          max(0, abs(y - sy * jy) - h / 2)) < pocket_clearance:
+                raise ValueError(f'Motherboard mount {mount["label"]} overlaps a lap joint')
+        # Extend the mounting pad to the nearest frame rail. Each rib
+        # reaches the rail centreline so the two solids overlap.
+        _, axis, anchor = min((abs(coord - anchor), axis, anchor)
+                              for axis, coord in enumerate((x, y)) for anchor in anchors[axis])
+        coord, tangent = (x, y) if axis == 0 else (y, x)
+        key = axis, tangent
+        start, end = spans.get(key, (coord, coord))
+        spans[key] = min(start, coord, anchor), max(end, coord, anchor)
+
+    # Collinear mounts can share one beam, including mounts anchored to
+    # opposite rails. This keeps a continuous rib along that row or column.
+    for (axis, tangent), (start, end) in spans.items():
+        if axis == 0:
+            sections.append([start - half_rib, tangent - half_rib, end + half_rib, tangent + half_rib])
+        else:
+            sections.append([tangent - half_rib, start - half_rib, tangent + half_rib, end + half_rib])
+
+    return [[max(seam, x0), max(seam, y0), min(hx, x1), min(hy, y1)]
+            for x0, y0, x1, y1 in sections]
+
+
+def draw_quadrant(thing, **kwargs):
+    data = kwargs["data"]
+    quadrant = kwargs["quadrant"]
+    overhang = kwargs.get("overhang", True)
+    overlap = kwargs.get("cut_overlap_mm", 0.1)
+    hx = data["half_x_mm"]
+    hy = data["half_y_mm"]
+    depth = data["depth_mm"]
+    seam = data["seam_gap_mm"] / 2
+    sx, sy = QUADRANTS[quadrant]
+    skeleton = data.get("skeleton")
+    sections = skeleton["quadrants"][quadrant] if skeleton else [[seam, seam, hx, hy]]
+    for x0, y0, x1, y1 in sections:
+        oobb.append_full(thing, type="p", shape="oobb_cube", size=[x1 - x0, y1 - y0, depth],
+                         pos=[sx * (x0 + x1) / 2, sy * (y0 + y1) / 2, 0],
+                         zz="bottom", overhang=overhang)
+    for radius_name, centres in data["perimeter"].items():
+        for x, y in centres:
+            if sx * x > 0 and sy * y > 0:
+                oobb.append_full(thing, type="n", shape="oobb_hole", radius_name=radius_name,
+                                 depth=depth + 2 * overlap, pos=[x, y, -overlap], overhang=overhang)
+
+    def nut_mount(x, y, pocket, height):
+        oobb.append_full(thing, type="n", shape="oobb_hole", radius_name="m3",
+                         pos=[x, y, -overlap], depth=height + 2 * overlap, overhang=overhang)
+        oobb.append_full(thing, type="n", shape="oobb_nut", radius_name="m3", hole=False,
+                         pos=[x, y, -overlap], depth=pocket + overlap, overhang=overhang)
+
+    def lap(kind, centre, size, z, thickness, radius):
+        position = [*centre, z]
+        if radius:
+            pitch = oobb.gv("osp")
+            trim = oobb.gv("osp_minus")
+            oobb.append_full(thing, type=kind, shape="oobb_plate", width=(size[0] + trim) / pitch,
+                             height=(size[1] + trim) / pitch, depth=thickness, r=radius, holes=False,
+                             pos=position, zz="bottom", overhang=overhang)
+        else:
+            oobb.append_full(thing, type=kind, shape="oobb_cube", size=[*size, thickness],
+                             pos=position, zz="bottom", overhang=overhang)
+
+    for mount in data["standoffs"]:
+        x, y = mount["x_mm"], mount["y_mm"]
+        if sx * x > 0 and sy * y > 0:
+            nut_mount(x, y, data["standoff_nut_depth_mm"], depth)
+
+    lip_z = data["lip_z_mm"]
+    shelf_z = data["shelf_z_mm"]
+    head_z = data["head_z_mm"]
+    for joint in data["joints"]:
+        x, y = joint["centre"]
+        if quadrant == joint["upper"]:
+            lap("p", joint["tongue_centre"], joint["tongue_size"], lip_z, depth - lip_z,
+                joint.get("tongue_radius_mm"))
+            oobb.append_full(thing, type="n", shape="oobb_screw_countersunk", radius_name="m3",
+                             depth=head_z - lip_z + overlap, pos=[x, y, head_z],
+                             clearance="top", include_nut=False, overhang=overhang)
+        elif quadrant == joint["lower"]:
+            lap("n", joint.get("recess_centre", joint["centre"]), joint["recess_size"], shelf_z,
+                depth - shelf_z + overlap, joint.get("recess_radius_mm"))
+            nut_mount(x, y, data["joint_nut_depth_mm"], shelf_z)
+
+
+def draw(thing, **kwargs):
+    piece = kwargs.get("piece", "print_set")
+    pos = kwargs.get("pos", [0, 0, 0])
+    data = layout(**kwargs)
+    if piece not in ("print_set", "assembled", *QUADRANTS):
+        raise ValueError(f"Unknown motherboard plate view or quadrant: {piece}")
+    for quadrant, (sx, sy) in QUADRANTS.items():
+        if piece in QUADRANTS and piece != quadrant:
+            continue
+        local = oobb.get_default_thing(type=quadrant)
+        draw_quadrant(local, data=data, quadrant=quadrant, **kwargs)
+        top_tabs = sx != sy
+        if piece == "assembled":
+            rotation = [0, 0, 0]
+            translation = list(pos)
+        else:
+            hx = data["half_x_mm"]
+            hy = data["half_y_mm"]
+            reach = data["tongue_reach_mm"]
+            inner_edge = -reach if top_tabs else data["seam_gap_mm"] / 2
+            centre_x = sx * (hx + inner_edge) / 2
+            centre_y = sy * (hy + inner_edge) / 2
+            flip = -1 if top_tabs else 1
+            rotation = [180, 0, 0] if top_tabs else [0, 0, 0]
+            translation = [pos[0] - centre_x, pos[1] - flip * centre_y, pos[2] + (data["depth_mm"] if top_tabs else 0)]
+            if piece == "print_set":
+                translation[0] += sx * (hx + reach + data["print_gap_mm"]) / 2
+                translation[1] += sy * (hy + reach + data["print_gap_mm"]) / 2
+        thing["components"].append({
+            "type": "rotation", "typetype": "p", "pos": translation,
+            "rot": rotation, "objects": local["components"],
+        })
