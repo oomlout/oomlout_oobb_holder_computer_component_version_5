@@ -25,7 +25,8 @@ def layout(**kwargs):
     seam_gap = kwargs.get("seam_gap_mm", 0.4)
     tongue_reach = kwargs.get("tongue_reach_mm", 18.0)
     tongue_root = kwargs.get("tongue_root_mm", 2.0)
-    tongue_width = kwargs.get("tongue_width_mm", 22.0)
+    tongue_width = kwargs.get("tongue_width_mm", 14.0 if style == "skeleton" else 22.0)
+    joint_spacing_width = kwargs.get("joint_spacing_width_mm", 22.0)
     tongue_depth = kwargs.get("tongue_depth_mm", 2.8)
     joint_side_clearance = kwargs.get("joint_side_clearance_mm", 0.35)
     joint_vertical_clearance = kwargs.get("joint_vertical_clearance_mm", 0.1)
@@ -34,11 +35,13 @@ def layout(**kwargs):
     joint_head_recess = kwargs.get("joint_head_recess_mm", 0.4)
     joint_nut_depth = kwargs.get("joint_nut_depth_mm", depth - 4.0)
     standoff_nut_depth = kwargs.get("standoff_nut_depth_mm", depth - 2.0)
+    perimeter_nut_depth = kwargs.get("perimeter_nut_depth_mm", oobb.gv("nut_depth_m6", "3dpr"))
     min_nut_roof = kwargs.get("min_nut_roof_mm", 1.0)
     min_web = kwargs.get("min_web_mm", 1.5)
     print_gap = kwargs.get("print_gap_mm", 8.0)
     pitch = oobb.gv("osp")
     edge_trim = oobb.gv("osp_minus")
+    perimeter_edge_margin = (pitch - edge_trim) / 2
     m6_radius = oobb.gv("hole_radius_m6", "3dpr")
     m3_radius = oobb.gv("hole_radius_m3", "3dpr")
     nut_radius = oobb.gv("nut_radius_m3", "3dpr")
@@ -56,7 +59,7 @@ def layout(**kwargs):
     if min(seam_gap, tongue_reach, tongue_root, tongue_width, joint_side_clearance,
            joint_vertical_clearance, print_gap) <= 0:
         raise ValueError("Tab dimensions and print clearances must be positive")
-    if style == "skeleton" and not 0 < 2 * joint_corner_radius < min(tongue_reach + tongue_root, tongue_width):
+    if style == "skeleton" and not 0 < 2 * joint_corner_radius <= min(tongue_reach - seam_gap / 2, tongue_width):
         raise ValueError("The lap corner radius must fit the tongue")
     lip_z = depth - tongue_depth
     shelf_z = lip_z - joint_vertical_clearance
@@ -67,7 +70,9 @@ def layout(**kwargs):
             or min(shelf_z - joint_nut_depth, depth - standoff_nut_depth) < min_nut_roof
             or not 2.0 <= engagement <= joint_nut_depth):
         raise ValueError("Countersunk screws need a full seat, nut roof and at least 2 mm of thread reach")
-    joint_half_width = tongue_width / 2 + joint_side_clearance
+    # Size the joint spacing independently of narrow tabs so their screws
+    # stay in the same places when the tab profile changes.
+    joint_half_width = max(tongue_width, joint_spacing_width) / 2 + joint_side_clearance
     min_offset = tongue_reach + joint_side_clearance + joint_half_width
     offsets_by_axis = {}
     for axis, edge in (("x", edge_x), ("y", edge_y)):
@@ -144,8 +149,11 @@ def layout(**kwargs):
                                             tongue_width + 2 * joint_side_clearance),
                 }
                 if style == "skeleton":
-                    # Expand the same rounded outline around the tongue centre.
-                    # This leaves a uniform fit allowance through each corner.
+                    # The two halves have the same width and tip. Start the
+                    # lower half at its own seam edge to separate the bodies.
+                    joint["direction"] = oriented(-normal_sign, 0)
+                    joint["receiver_centre"] = oriented(-normal_sign * (tongue_reach + seam_gap / 2) / 2, tangent)
+                    joint["receiver_size"] = oriented(tongue_reach - seam_gap / 2, tongue_width)
                     joint["recess_centre"] = joint["tongue_centre"]
                     joint["recess_size"] = [length + 2 * joint_side_clearance for length in joint["tongue_size"]]
                     joint["tongue_radius_mm"] = joint_corner_radius
@@ -171,17 +179,38 @@ def layout(**kwargs):
         "joints": ddict_joints,
     }
     if style == "skeleton":
-        if (perimeter_band < (pitch - edge_trim) / 2 + m6_radius + min_web
+        if (perimeter_band < perimeter_edge_margin + m6_radius + min_web
                 or rib_width < 2 * (nut_radius + min_web)
                 or perimeter_band + rib_width >= min(half_x, half_y) - seam_gap / 2):
             raise ValueError("The frame needs room around the fasteners and an open area between its rails")
+        m6_nut_apothem = oobb.gv("nut_radius_m6", "3dpr") * math.cos(math.pi / 6)
+        if (not 0 < perimeter_nut_depth <= depth - min_nut_roof
+                or min(perimeter_edge_margin, perimeter_band - perimeter_edge_margin) <= m6_nut_apothem):
+            raise ValueError("The perimeter needs enough material around its M6 nut pockets")
+        xs = [index * pitch - edge_x for index in range(width)]
+        ys = [edge_y - index * pitch for index in range(height)]
+        # Traverse the outside once. The flats run along the current edge,
+        # and each corner belongs to the side that starts there.
+        perimeter_loop = [
+            *((x, edge_y, 0) for x in xs[:-1]),
+            *((edge_x, y, 90) for y in ys[:-1]),
+            *((x, -edge_y, 0) for x in reversed(xs[1:])),
+            *((-edge_x, y, 90) for y in reversed(ys[1:])),
+        ]
+        available = {tuple(point) for point in perimeter["m6"]}
+        perimeter_loop = [(x, y, angle) for x, y, angle in perimeter_loop if (x, y) in available]
+        ddict_perimeter_nuts = []
+        for x, y, angle in perimeter_loop[::2]:
+            ddict_perimeter_nuts.append({"centre": [x, y], "rotation_deg": angle})
         data["skeleton"] = {
             "perimeter_band_mm": perimeter_band,
             "rib_width_mm": rib_width,
             "joint_corner_radius_mm": joint_corner_radius,
+            "tongue_width_mm": tongue_width,
+            "perimeter_nut_depth_mm": perimeter_nut_depth,
+            "perimeter_nuts": ddict_perimeter_nuts,
             "quadrants": {name: skeleton_sections(data=data, quadrant=name, perimeter_band_mm=perimeter_band,
-                                                 rib_width_mm=rib_width, pocket_clearance_mm=nut_radius + min_web,
-                                                 min_web_mm=min_web)
+                                                 rib_width_mm=rib_width, pocket_clearance_mm=nut_radius + min_web)
                           for name in QUADRANTS},
         }
     return data
@@ -193,7 +222,6 @@ def skeleton_sections(**kwargs):
     band = kwargs.get("perimeter_band_mm", 14.0)
     rib_width = kwargs.get("rib_width_mm", 14.0)
     pocket_clearance = kwargs.get("pocket_clearance_mm", 5.0)
-    min_web = kwargs.get("min_web_mm", 1.5)
     sx, sy = QUADRANTS[quadrant]
     hx, hy = data["half_x_mm"], data["half_y_mm"]
     seam = data["seam_gap_mm"] / 2
@@ -205,14 +233,6 @@ def skeleton_sections(**kwargs):
     sections.append([seam, hy - band, hx, hy])
     sections.append([seam, seam, seam + rib_width, hy])
     sections.append([seam, seam, hx, seam + rib_width])
-    for joint in data["joints"]:
-        if joint["lower"] == quadrant:
-            x, y = joint["recess_centre"]
-            w, h = joint["recess_size"]
-            # Keep a solid back and sides around each recessed lap seat.
-            sections.append([sx * x - w / 2 - min_web, sy * y - h / 2 - min_web,
-                             sx * x + w / 2 + min_web, sy * y + h / 2 + min_web])
-
     anchors = (seam + half_rib, hx - band / 2), (seam + half_rib, hy - band / 2)
     spans = {}
     for mount in data["standoffs"]:
@@ -242,14 +262,17 @@ def skeleton_sections(**kwargs):
 
     # Collinear mounts can share one beam, including mounts anchored to
     # opposite rails. This keeps a continuous rib along that row or column.
+    ribs = []
     for (axis, tangent), (start, end) in spans.items():
         if axis == 0:
-            sections.append([start - half_rib, tangent - half_rib, end + half_rib, tangent + half_rib])
+            ribs.append([start - half_rib, tangent - half_rib, end + half_rib, tangent + half_rib])
         else:
-            sections.append([tangent - half_rib, start - half_rib, tangent + half_rib, end + half_rib])
+            ribs.append([tangent - half_rib, start - half_rib, tangent + half_rib, end + half_rib])
 
-    return [[max(seam, x0), max(seam, y0), min(hx, x1), min(hy, y1)]
-            for x0, y0, x1, y1 in sections]
+    return {
+        "frame": sections,
+        "ribs": [[max(seam, x0), max(seam, y0), min(hx, x1), min(hy, y1)] for x0, y0, x1, y1 in ribs],
+    }
 
 
 def draw_quadrant(thing, **kwargs):
@@ -263,24 +286,8 @@ def draw_quadrant(thing, **kwargs):
     seam = data["seam_gap_mm"] / 2
     sx, sy = QUADRANTS[quadrant]
     skeleton = data.get("skeleton")
-    sections = skeleton["quadrants"][quadrant] if skeleton else [[seam, seam, hx, hy]]
-    for x0, y0, x1, y1 in sections:
-        oobb.append_full(thing, type="p", shape="oobb_cube", size=[x1 - x0, y1 - y0, depth],
-                         pos=[sx * (x0 + x1) / 2, sy * (y0 + y1) / 2, 0],
-                         zz="bottom", overhang=overhang)
-    for radius_name, centres in data["perimeter"].items():
-        for x, y in centres:
-            if sx * x > 0 and sy * y > 0:
-                oobb.append_full(thing, type="n", shape="oobb_hole", radius_name=radius_name,
-                                 depth=depth + 2 * overlap, pos=[x, y, -overlap], overhang=overhang)
 
-    def nut_mount(x, y, pocket, height):
-        oobb.append_full(thing, type="n", shape="oobb_hole", radius_name="m3",
-                         pos=[x, y, -overlap], depth=height + 2 * overlap, overhang=overhang)
-        oobb.append_full(thing, type="n", shape="oobb_nut", radius_name="m3", hole=False,
-                         pos=[x, y, -overlap], depth=pocket + overlap, overhang=overhang)
-
-    def lap(kind, centre, size, z, thickness, radius):
+    def outline(kind, centre, size, z, thickness, radius=None, direction=None):
         position = [*centre, z]
         if radius:
             pitch = oobb.gv("osp")
@@ -288,9 +295,44 @@ def draw_quadrant(thing, **kwargs):
             oobb.append_full(thing, type=kind, shape="oobb_plate", width=(size[0] + trim) / pitch,
                              height=(size[1] + trim) / pitch, depth=thickness, r=radius, holes=False,
                              pos=position, zz="bottom", overhang=overhang)
-        else:
-            oobb.append_full(thing, type=kind, shape="oobb_cube", size=[*size, thickness],
-                             pos=position, zz="bottom", overhang=overhang)
+            if direction is None:
+                return
+            # Fill the two rounded root corners. The exposed tip keeps
+            # its radius, and the root joins its rail at full width.
+            axis = 0 if direction[0] else 1
+            position[axis] -= direction[axis] * (size[axis] - radius) / 2
+            size = list(size)
+            size[axis] = radius
+        oobb.append_full(thing, type=kind, shape="oobb_cube", size=[*size, thickness],
+                         pos=position, zz="bottom", overhang=overhang)
+
+    sections = skeleton["quadrants"][quadrant] if skeleton else {"frame": [[seam, seam, hx, hy]], "ribs": []}
+    for x0, y0, x1, y1 in sections["frame"]:
+        oobb.append_full(thing, type="p", shape="oobb_cube", size=[x1 - x0, y1 - y0, depth],
+                         pos=[sx * (x0 + x1) / 2, sy * (y0 + y1) / 2, 0],
+                         zz="bottom", overhang=overhang)
+    for x0, y0, x1, y1 in sections["ribs"]:
+        size = [x1 - x0, y1 - y0]
+        outline("p", [sx * (x0 + x1) / 2, sy * (y0 + y1) / 2], size, 0, depth,
+                radius=min(skeleton["rib_width_mm"] / 2, min(size) / 2))
+    for radius_name, centres in data["perimeter"].items():
+        for x, y in centres:
+            if sx * x > 0 and sy * y > 0:
+                oobb.append_full(thing, type="n", shape="oobb_hole", radius_name=radius_name,
+                                 depth=depth + 2 * overlap, pos=[x, y, -overlap], overhang=overhang)
+    if skeleton:
+        for pocket in skeleton["perimeter_nuts"]:
+            x, y = pocket["centre"]
+            if sx * x > 0 and sy * y > 0:
+                oobb.append_full(thing, type="n", shape="oobb_nut", radius_name="m6", hole=False,
+                                 pos=[x, y, -overlap], depth=skeleton["perimeter_nut_depth_mm"] + overlap,
+                                 rot=[0, 0, pocket["rotation_deg"]], overhang=overhang)
+
+    def nut_mount(x, y, pocket, height):
+        oobb.append_full(thing, type="n", shape="oobb_hole", radius_name="m3",
+                         pos=[x, y, -overlap], depth=height + 2 * overlap, overhang=overhang)
+        oobb.append_full(thing, type="n", shape="oobb_nut", radius_name="m3", hole=False,
+                         pos=[x, y, -overlap], depth=pocket + overlap, overhang=overhang)
 
     for mount in data["standoffs"]:
         x, y = mount["x_mm"], mount["y_mm"]
@@ -303,14 +345,17 @@ def draw_quadrant(thing, **kwargs):
     for joint in data["joints"]:
         x, y = joint["centre"]
         if quadrant == joint["upper"]:
-            lap("p", joint["tongue_centre"], joint["tongue_size"], lip_z, depth - lip_z,
-                joint.get("tongue_radius_mm"))
+            outline("p", joint["tongue_centre"], joint["tongue_size"], lip_z, depth - lip_z,
+                    joint.get("tongue_radius_mm"), joint.get("direction"))
             oobb.append_full(thing, type="n", shape="oobb_screw_countersunk", radius_name="m3",
                              depth=head_z - lip_z + overlap, pos=[x, y, head_z],
                              clearance="top", include_nut=False, overhang=overhang)
         elif quadrant == joint["lower"]:
-            lap("n", joint.get("recess_centre", joint["centre"]), joint["recess_size"], shelf_z,
-                depth - shelf_z + overlap, joint.get("recess_radius_mm"))
+            if skeleton:
+                outline("p", joint["receiver_centre"], joint["receiver_size"], 0, shelf_z,
+                        joint["tongue_radius_mm"], joint["direction"])
+            outline("n", joint.get("recess_centre", joint["centre"]), joint["recess_size"], shelf_z,
+                    depth - shelf_z + overlap, joint.get("recess_radius_mm"), joint.get("direction"))
             nut_mount(x, y, data["joint_nut_depth_mm"], shelf_z)
 
 

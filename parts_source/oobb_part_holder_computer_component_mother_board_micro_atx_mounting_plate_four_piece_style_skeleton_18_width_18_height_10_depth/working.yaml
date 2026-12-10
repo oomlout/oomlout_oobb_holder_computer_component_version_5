@@ -12,205 +12,313 @@ geometry:
   - centre:
     - 9.0
     - 34.95
+    direction:
+    - 1
+    - 0
     lower: north_east
+    receiver_centre:
+    - 9.1
+    - 34.95
+    receiver_size:
+    - 17.8
+    - 14.0
     recess_centre: &id001
     - 8.0
     - 34.95
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
-    - 22.7
+    - 14.7
     tongue_centre: *id001
     tongue_radius_mm: 7.0
     tongue_size:
     - 20.0
-    - 22.0
+    - 14.0
     upper: north_west
   - centre:
     - 9.0
     - 72.92500000000001
+    direction:
+    - 1
+    - 0
     lower: north_east
+    receiver_centre:
+    - 9.1
+    - 72.92500000000001
+    receiver_size:
+    - 17.8
+    - 14.0
     recess_centre: &id002
     - 8.0
     - 72.92500000000001
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
-    - 22.7
+    - 14.7
     tongue_centre: *id002
     tongue_radius_mm: 7.0
     tongue_size:
     - 20.0
-    - 22.0
+    - 14.0
     upper: north_west
   - centre:
     - 9.0
     - 110.9
+    direction:
+    - 1
+    - 0
     lower: north_east
+    receiver_centre:
+    - 9.1
+    - 110.9
+    receiver_size:
+    - 17.8
+    - 14.0
     recess_centre: &id003
     - 8.0
     - 110.9
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
-    - 22.7
+    - 14.7
     tongue_centre: *id003
     tongue_radius_mm: 7.0
     tongue_size:
     - 20.0
-    - 22.0
+    - 14.0
     upper: north_west
   - centre:
     - -34.95
     - -9.0
+    direction:
+    - 0
+    - -1
     lower: south_west
+    receiver_centre:
+    - -34.95
+    - -9.1
+    receiver_size:
+    - 14.0
+    - 17.8
     recess_centre: &id004
     - -34.95
     - -8.0
     recess_radius_mm: 7.35
     recess_size:
-    - 22.7
+    - 14.7
     - 20.7
     tongue_centre: *id004
     tongue_radius_mm: 7.0
     tongue_size:
-    - 22.0
+    - 14.0
     - 20.0
     upper: north_west
   - centre:
     - -72.92500000000001
     - -9.0
+    direction:
+    - 0
+    - -1
     lower: south_west
+    receiver_centre:
+    - -72.92500000000001
+    - -9.1
+    receiver_size:
+    - 14.0
+    - 17.8
     recess_centre: &id005
     - -72.92500000000001
     - -8.0
     recess_radius_mm: 7.35
     recess_size:
-    - 22.7
+    - 14.7
     - 20.7
     tongue_centre: *id005
     tongue_radius_mm: 7.0
     tongue_size:
-    - 22.0
+    - 14.0
     - 20.0
     upper: north_west
   - centre:
     - -110.9
     - -9.0
+    direction:
+    - 0
+    - -1
     lower: south_west
+    receiver_centre:
+    - -110.9
+    - -9.1
+    receiver_size:
+    - 14.0
+    - 17.8
     recess_centre: &id006
     - -110.9
     - -8.0
     recess_radius_mm: 7.35
     recess_size:
-    - 22.7
+    - 14.7
     - 20.7
     tongue_centre: *id006
     tongue_radius_mm: 7.0
     tongue_size:
-    - 22.0
+    - 14.0
     - 20.0
     upper: north_west
   - centre:
     - -9.0
     - -34.95
+    direction:
+    - -1
+    - 0
     lower: south_west
+    receiver_centre:
+    - -9.1
+    - -34.95
+    receiver_size:
+    - 17.8
+    - 14.0
     recess_centre: &id007
     - -8.0
     - -34.95
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
-    - 22.7
+    - 14.7
     tongue_centre: *id007
     tongue_radius_mm: 7.0
     tongue_size:
     - 20.0
-    - 22.0
+    - 14.0
     upper: south_east
   - centre:
     - -9.0
     - -72.92500000000001
+    direction:
+    - -1
+    - 0
     lower: south_west
+    receiver_centre:
+    - -9.1
+    - -72.92500000000001
+    receiver_size:
+    - 17.8
+    - 14.0
     recess_centre: &id008
     - -8.0
     - -72.92500000000001
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
-    - 22.7
+    - 14.7
     tongue_centre: *id008
     tongue_radius_mm: 7.0
     tongue_size:
     - 20.0
-    - 22.0
+    - 14.0
     upper: south_east
   - centre:
     - -9.0
     - -110.9
+    direction:
+    - -1
+    - 0
     lower: south_west
+    receiver_centre:
+    - -9.1
+    - -110.9
+    receiver_size:
+    - 17.8
+    - 14.0
     recess_centre: &id009
     - -8.0
     - -110.9
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
-    - 22.7
+    - 14.7
     tongue_centre: *id009
     tongue_radius_mm: 7.0
     tongue_size:
     - 20.0
-    - 22.0
+    - 14.0
     upper: south_east
   - centre:
     - 34.95
     - 9.0
+    direction:
+    - 0
+    - 1
     lower: north_east
+    receiver_centre:
+    - 34.95
+    - 9.1
+    receiver_size:
+    - 14.0
+    - 17.8
     recess_centre: &id010
     - 34.95
     - 8.0
     recess_radius_mm: 7.35
     recess_size:
-    - 22.7
+    - 14.7
     - 20.7
     tongue_centre: *id010
     tongue_radius_mm: 7.0
     tongue_size:
-    - 22.0
+    - 14.0
     - 20.0
     upper: south_east
   - centre:
     - 72.92500000000001
     - 9.0
+    direction:
+    - 0
+    - 1
     lower: north_east
+    receiver_centre:
+    - 72.92500000000001
+    - 9.1
+    receiver_size:
+    - 14.0
+    - 17.8
     recess_centre: &id011
     - 72.92500000000001
     - 8.0
     recess_radius_mm: 7.35
     recess_size:
-    - 22.7
+    - 14.7
     - 20.7
     tongue_centre: *id011
     tongue_radius_mm: 7.0
     tongue_size:
-    - 22.0
+    - 14.0
     - 20.0
     upper: south_east
   - centre:
     - 110.9
     - 9.0
+    direction:
+    - 0
+    - 1
     lower: north_east
+    receiver_centre:
+    - 110.9
+    - 9.1
+    receiver_size:
+    - 14.0
+    - 17.8
     recess_centre: &id012
     - 110.9
     - 8.0
     recess_radius_mm: 7.35
     recess_size:
-    - 22.7
+    - 14.7
     - 20.7
     tongue_centre: *id012
     tongue_radius_mm: 7.0
     tongue_size:
-    - 22.0
+    - 14.0
     - 20.0
     upper: south_east
   lip_z_mm: 7.2
@@ -487,156 +595,255 @@ geometry:
   skeleton:
     joint_corner_radius_mm: 7.0
     perimeter_band_mm: 14.0
+    perimeter_nut_depth_mm: 5.5
+    perimeter_nuts:
+    - centre:
+      - -127.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -97.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -67.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -37.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -7.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 22.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 52.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 82.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 112.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 127.5
+      - 112.5
+      rotation_deg: 90
+    - centre:
+      - 127.5
+      - 82.5
+      rotation_deg: 90
+    - centre:
+      - 127.5
+      - 52.5
+      rotation_deg: 90
+    - centre:
+      - 127.5
+      - 22.5
+      rotation_deg: 90
+    - centre:
+      - 127.5
+      - -7.5
+      rotation_deg: 90
+    - centre:
+      - 127.5
+      - -37.5
+      rotation_deg: 90
+    - centre:
+      - 127.5
+      - -67.5
+      rotation_deg: 90
+    - centre:
+      - 127.5
+      - -97.5
+      rotation_deg: 90
+    - centre:
+      - 127.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 97.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 67.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 37.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 7.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -22.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -52.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -82.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -112.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -127.5
+      - -112.5
+      rotation_deg: 90
+    - centre:
+      - -127.5
+      - -82.5
+      rotation_deg: 90
+    - centre:
+      - -127.5
+      - -52.5
+      rotation_deg: 90
+    - centre:
+      - -127.5
+      - -22.5
+      rotation_deg: 90
+    - centre:
+      - -127.5
+      - 7.5
+      rotation_deg: 90
+    - centre:
+      - -127.5
+      - 37.5
+      rotation_deg: 90
+    - centre:
+      - -127.5
+      - 67.5
+      rotation_deg: 90
+    - centre:
+      - -127.5
+      - 97.5
+      rotation_deg: 90
     quadrants:
       north_east:
-      - - 120.5
-        - 0.2
-        - 134.5
-        - 134.5
-      - - 0.2
-        - 120.5
-        - 134.5
-        - 134.5
-      - - 0.2
-        - 0.2
-        - 14.2
-        - 134.5
-      - - 0.2
-        - 0.2
-        - 134.5
-        - 14.2
-      - - 0.2
-        - 22.1
-        - 19.85
-        - 47.800000000000004
-      - - 0.2
-        - 60.07500000000001
-        - 19.85
-        - 85.775
-      - - 0.2
-        - 98.05000000000001
-        - 19.85
-        - 123.75
-      - - 22.1
-        - 0.2
-        - 47.800000000000004
-        - 19.85
-      - - 60.07500000000001
-        - 0.2
-        - 85.775
-        - 19.85
-      - - 98.05000000000001
-        - 0.2
-        - 123.75
-        - 19.85
-      - - 108.57
-        - 81.9
-        - 134.5
-        - 95.9
+        frame:
+        - - 120.5
+          - 0.2
+          - 134.5
+          - 134.5
+        - - 0.2
+          - 120.5
+          - 134.5
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 14.2
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 134.5
+          - 14.2
+        ribs:
+        - - 108.57
+          - 81.9
+          - 134.5
+          - 95.9
       north_west:
-      - - 120.5
-        - 0.2
-        - 134.5
-        - 134.5
-      - - 0.2
-        - 120.5
-        - 134.5
-        - 134.5
-      - - 0.2
-        - 0.2
-        - 14.2
-        - 134.5
-      - - 0.2
-        - 0.2
-        - 134.5
-        - 14.2
-      - - 80.63
-        - 104.76
-        - 94.63
-        - 134.5
-      - - 34.91
-        - 104.76
-        - 48.91
-        - 134.5
+        frame:
+        - - 120.5
+          - 0.2
+          - 134.5
+          - 134.5
+        - - 0.2
+          - 120.5
+          - 134.5
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 14.2
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 134.5
+          - 14.2
+        ribs:
+        - - 80.63
+          - 104.76
+          - 94.63
+          - 134.5
+        - - 34.91
+          - 104.76
+          - 48.91
+          - 134.5
       south_east:
-      - - 120.5
-        - 0.2
-        - 134.5
-        - 134.5
-      - - 0.2
-        - 120.5
-        - 134.5
-        - 134.5
-      - - 0.2
-        - 0.2
-        - 14.2
-        - 134.5
-      - - 0.2
-        - 0.2
-        - 134.5
-        - 14.2
-      - - 108.57
-        - 36.18
-        - 134.5
-        - 50.18
-      - - 108.57
-        - 108.57
-        - 134.5
-        - 122.57
+        frame:
+        - - 120.5
+          - 0.2
+          - 134.5
+          - 134.5
+        - - 0.2
+          - 120.5
+          - 134.5
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 14.2
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 134.5
+          - 14.2
+        ribs:
+        - - 108.57
+          - 36.18
+          - 134.5
+          - 50.18
+        - - 108.57
+          - 108.57
+          - 134.5
+          - 122.57
       south_west:
-      - - 120.5
-        - 0.2
-        - 134.5
-        - 134.5
-      - - 0.2
-        - 120.5
-        - 134.5
-        - 134.5
-      - - 0.2
-        - 0.2
-        - 14.2
-        - 134.5
-      - - 0.2
-        - 0.2
-        - 134.5
-        - 14.2
-      - - 22.1
-        - 0.2
-        - 47.800000000000004
-        - 19.85
-      - - 60.07500000000001
-        - 0.2
-        - 85.775
-        - 19.85
-      - - 98.05000000000001
-        - 0.2
-        - 123.75
-        - 19.85
-      - - 0.2
-        - 22.1
-        - 19.85
-        - 47.800000000000004
-      - - 0.2
-        - 60.07500000000001
-        - 19.85
-        - 85.775
-      - - 0.2
-        - 98.05000000000001
-        - 19.85
-        - 123.75
-      - - 0.20000000000000018
-        - 36.18
-        - 134.5
-        - 50.18
-      - - 34.91
-        - 108.57
-        - 48.91
-        - 134.5
-      - - 80.63
-        - 0.20000000000000018
-        - 94.63
-        - 50.18
+        frame:
+        - - 120.5
+          - 0.2
+          - 134.5
+          - 134.5
+        - - 0.2
+          - 120.5
+          - 134.5
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 14.2
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 134.5
+          - 14.2
+        ribs:
+        - - 0.20000000000000018
+          - 36.18
+          - 134.5
+          - 50.18
+        - - 34.91
+          - 108.57
+          - 48.91
+          - 134.5
+        - - 80.63
+          - 0.20000000000000018
+          - 94.63
+          - 50.18
     rib_width_mm: 14.0
+    tongue_width_mm: 14.0
   standoff_nut_depth_mm: 8.0
   standoffs:
   - label: B
@@ -716,6 +923,7 @@ oobb_details:
   run_scad: true
   run_solidcraft: false
   style: skeleton
+  tongue_width_mm: 14.0
   width: 18
 oobb_type: mother_board_plate
 taxonomy_1: oobb

@@ -695,10 +695,10 @@
       312.9723815917969,
       10.0
     ],
-    "volume_mm3": 284957.10429736314,
+    "volume_mm3": 261405.6517394478,
     "watertight": true,
     "body_count": 4,
-    "stl_sha256": "8e0c256ef83434888f1bbd6f3f1536490d3bb44929e7e1398d6800e8593ab8b8",
+    "stl_sha256": "ab1c8d40445988030ad830795c8252cc2ac5e71f5608580e140b4360fc14ac76",
     "exports": {
       "assembled": {
         "extent_mm": [
@@ -707,7 +707,7 @@
           10.0
         ],
         "body_count": 4,
-        "stl_sha256": "50b692d1341f00db0aab31685b7504d7bbcfd4b0761b4569d9ca62e2f1ff4f51"
+        "stl_sha256": "50512f369c21c37d7552a12a392cc439794858ae60fcb77ff8689cc7d643ec3f"
       },
       "north_west": {
         "extent_mm": [
@@ -716,7 +716,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "33493a45aa6f49d353c9d64b03da0b48825c2636d7d4420b84abab2f95ff4a71"
+        "stl_sha256": "a7edfc9d44dc9e11df19f3a6a171688b9e24367d48e8ae8875bd82f3fe91296e"
       },
       "north_east": {
         "extent_mm": [
@@ -725,7 +725,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "022b895c0179d15a21ac28ee1bd4d92b3f0f6cd9e1837626caabf5723701f01a"
+        "stl_sha256": "5c7c40db20169c29610e9a95985863db50ecd46e891e00d09e8a19a5f5f4734d"
       },
       "south_west": {
         "extent_mm": [
@@ -734,7 +734,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "bcb3ff97ced955295305978732b94ca43af7ee7d9d712e3df2e0461c97c989fa"
+        "stl_sha256": "bcf0bf8b96a30467c6b0f4e38d906bb2be1f71f914d428db221d85ae501fa133"
       },
       "south_east": {
         "extent_mm": [
@@ -743,7 +743,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "b60a7923c07272aaaef9c9bc43a54e0271e95cedd61c77c2e887c045f1861505"
+        "stl_sha256": "29078caca87416b0eb745ee382136188127f62d16fc33ee5c8e50d886db47d41"
       }
     }
   },
@@ -755,10 +755,10 @@
       312.9723815917969,
       10.0
     ],
-    "volume_mm3": 278478.75653818,
+    "volume_mm3": 254753.2652495938,
     "watertight": true,
     "body_count": 4,
-    "stl_sha256": "a76f2175f7b45c68793b0aa9e16a5b07188e7066c6c7479bd1946cfa920b6869",
+    "stl_sha256": "7adecf52253568acbce6870c03b68e954b28e80b2df82224547eb0d2770e75cd",
     "exports": {
       "assembled": {
         "extent_mm": [
@@ -767,7 +767,7 @@
           10.0
         ],
         "body_count": 4,
-        "stl_sha256": "e4aea9858b7d7036554711fe490e654dbffc63c5d9f4c0ff0a2237af45e21f78"
+        "stl_sha256": "3fe0780468dbbe014f5fb8612e674da966fbb4215443192c7005c29d3e75b389"
       },
       "north_west": {
         "extent_mm": [
@@ -776,7 +776,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "ee3fa9ef613c19bf46ffba2f8a6718c13919c2f5431d4e1eab037ca1b4b7d714"
+        "stl_sha256": "a14e08e3bf68638a4acb035d09a8b78ca687447d1b4fee504af136eed412503d"
       },
       "north_east": {
         "extent_mm": [
@@ -785,7 +785,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "88725ee889397308fd7d2bb8515364e354d4004c1c56c0d08b1d9dfcb4dfc046"
+        "stl_sha256": "e84be9ce130cdb1907f30da578a1cd6d346a22ff73ec52559354b1ff380af2b0"
       },
       "south_west": {
         "extent_mm": [
@@ -794,7 +794,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "a9fef1863dad4fb4351a68c40c91c4660278429c1ef2ba7a5456c62715f0492d"
+        "stl_sha256": "dc6e3c30fa915690b436b71b214b62deba9ebe175ee14b1075213923cd955ce9"
       },
       "south_east": {
         "extent_mm": [
@@ -803,7 +803,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "44dd11c874215922ddf92dc0463b9309e5bbddd7662223c5c8f941cb00e75617"
+        "stl_sha256": "aeff62c500b85d00693223044f46b56f754d56c00786df735ab30b27b5ec980a"
       }
     }
   },

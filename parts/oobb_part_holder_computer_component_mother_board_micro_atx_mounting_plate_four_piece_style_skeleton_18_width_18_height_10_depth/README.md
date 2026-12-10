@@ -4,7 +4,7 @@
 
 The 18 × 18 OOBB plate measures 269 × 269 × 10 mm assembled. It has 68 M6 and 64 M3 perimeter holes. The four individual pieces fit a 256 mm square print bed.
 
-The M3 and M6 hole rows sit in a 14 mm perimeter band. 14 mm ribs connect each standoff to the frame and tie the lap joints into it. The interlocking tabs have 7 mm corner radii and fit into rounded pockets. The open areas give access to the underside of the board.
+The M3 and M6 hole rows sit in a 14 mm perimeter band. Alternate M6 holes have underside hex nut pockets with flats parallel to the edge and `overhang=True`. The 14 mm standoff ribs meet the frame at right angles and have rounded free ends. Both halves of each lap are 14 mm wide, with square roots and R7 tips. The open areas give access to the underside of the board.
 
 ## Print files
 
@@ -29,4 +29,4 @@ The board follows the [generic computer catalogue record](https://github.com/oom
 
 Run `python action_make_all.py` to regenerate the assembly and the individual quadrants. To refresh the mounting pattern after a computer catalogue edit, rebuild the computer record and run `python working_populate_mother_board_plate.py` here before make-all.
 
-For another board size, pass its catalogue record and OOBB grid width and height to `make_part` in [working_populate_mother_board_plate.py](../../working_populate_mother_board_plate.py). Set the plate thickness, perimeter band and rib width in the same declaration.
+For another board size, pass its catalogue record and OOBB grid width and height to `make_part` in [working_populate_mother_board_plate.py](../../working_populate_mother_board_plate.py). Set the plate thickness, perimeter band, rib width and lap width in the same declaration.

@@ -59,6 +59,7 @@ class MotherBoardPlateTests(unittest.TestCase):
         self.assertIn("_style_skeleton_", folder.name)
         self.assertEqual(data["perimeter"], solid["geometry"]["perimeter"])
         self.assertEqual(data["standoffs"], solid["geometry"]["standoffs"])
+        self.assertEqual(len(data["skeleton"]["perimeter_nuts"]), 34)
         self.assertEqual(len(data["joints"]), 12)
         self.assertAlmostEqual(data["thread_reach_mm"], 2.4)
         np.testing.assert_allclose(assembled.extents, [269, 269, 10], atol=.03)
@@ -78,15 +79,36 @@ class MotherBoardPlateTests(unittest.TestCase):
         self.assertFalse(assembled.contains([[90, 120.4, 5], [120.4, 75, 5], [-64, -36.08, 5],
                                             [-64, -50.28, 5]]).any())
 
-        # Probe opposite sides of the R7 tab contour and its mating
-        # 0.35 mm clearance. Select the two bodies via their frame corners.
-        north_west = next(body for body in assembled.split() if body.contains([[-130, 130, 5]])[0])
-        north_east = next(body for body in assembled.split() if body.contains([[130, 130, 5]])[0])
+        # Horizontal and vertical pockets retain flats parallel to the rim.
+        self.assertFalse(assembled.contains([[-61.95, 127.5, 1], [127.5, 118.05, 1]]).any())
+        self.assertTrue(assembled.contains([[-67.5, 132.9, 1], [132.9, 112.5, 1], [-48, 127.5, 1]]).all())
+        # Check the printable bridge relief just above the 5.5 mm pocket.
+        np.testing.assert_array_equal(assembled.contains([[-67.5, 131.5, 5.62], [-67.5, 131.5, 6.2]]),
+                                      [False, True])
+
+        # Both lap ends follow an R7 tip. At the root, the full-width upper
+        # tab fits the receiving rail with 0.35 mm clearance per side.
+        bodies = assembled.split()
+        north_west = next(body for body in bodies if body.contains([[-133, 133, 8]])[0])
+        north_east = next(body for body in bodies if body.contains([[133, 133, 8]])[0])
         joint = next(j for j in data["joints"] if (j["upper"], j["lower"]) == ("north_west", "north_east"))
         corner = np.array(joint["tongue_centre"]) + np.array(joint["tongue_size"]) / 2 - 7
-        inside, clearance, outside = [[*(corner + radius / np.sqrt(2)), 9.5] for radius in (6.85, 7.17, 7.55)]
-        np.testing.assert_array_equal(north_west.contains([inside, clearance, outside]), [True, False, False])
-        np.testing.assert_array_equal(north_east.contains([inside, clearance, outside]), [False, False, True])
+        for body, z in ((north_west, 9.5), (north_east, 6.8)):
+            probes = [[*(corner + radius / np.sqrt(2)), z] for radius in (6.85, 7.17)]
+            np.testing.assert_array_equal(body.contains(probes), [True, False])
+        y = joint["centre"][1]
+        for sign in (-1, 1):
+            probes = [[.5, y + sign * offset, 9.5] for offset in (6.9, 7.18, 7.55)]
+            np.testing.assert_array_equal(north_west.contains(probes), [True, False, False])
+            np.testing.assert_array_equal(north_east.contains(probes), [False, False, True])
+
+        # The standoff arm meets the perimeter at its full 14 mm width.
+        # Its free end rounds around the standoff without narrowing the root.
+        x, y = -87.63, 111.76
+        self.assertTrue(north_west.contains([[x - 6.9, 120.4, 9], [x + 6.9, 120.4, 9]]).all())
+        self.assertFalse(north_west.contains([[x - 7.1, 120.4, 9], [x + 7.1, 120.4, 9]]).any())
+        probes = [[x + radius / np.sqrt(2), y - radius / np.sqrt(2), 9] for radius in (6.85, 7.17)]
+        np.testing.assert_array_equal(north_west.contains(probes), [True, False])
 
         for mount in data["standoffs"]:
             x, y = mount["x_mm"], mount["y_mm"]

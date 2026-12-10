@@ -18,6 +18,7 @@ def main(**kwargs):
     skeleton_depth = kwargs.get("mother_board_skeleton_depth_mm", 10.0)
     perimeter_band = kwargs.get("mother_board_perimeter_band_mm", 14.0)
     rib_width = kwargs.get("mother_board_rib_width_mm", 14.0)
+    tongue_width = kwargs.get("mother_board_tongue_width_mm", 14.0)
     joint_corner_radius = kwargs.get("mother_board_joint_corner_radius_mm", 7.0)
     board = yaml.safe_load(data_path.read_text(encoding="utf-8"))
     if board["id"] != MOTHER_BOARD_ID:
@@ -32,6 +33,7 @@ def main(**kwargs):
         style="skeleton",
         perimeter_band_mm=perimeter_band,
         rib_width_mm=rib_width,
+        tongue_width_mm=tongue_width,
         joint_corner_radius_mm=joint_corner_radius,
     ))
     return ddict_parts
@@ -46,6 +48,7 @@ def make_part(**kwargs):
     style = kwargs.get("style", "solid")
     perimeter_band = kwargs.get("perimeter_band_mm", 14.0)
     rib_width = kwargs.get("rib_width_mm", 14.0)
+    tongue_width = kwargs.get("tongue_width_mm", 14.0)
     joint_corner_radius = kwargs.get("joint_corner_radius_mm", 7.0)
     board_type = board["id"].removeprefix("computer_component_mother_board_")
     if not board_type or board_type == board["id"]:
@@ -65,7 +68,7 @@ def make_part(**kwargs):
     }
     if style != "solid":
         details.update(style=style, perimeter_band_mm=perimeter_band, rib_width_mm=rib_width,
-                       joint_corner_radius_mm=joint_corner_radius)
+                       tongue_width_mm=tongue_width, joint_corner_radius_mm=joint_corner_radius)
     if "joint_offsets_mm" in kwargs:
         details["joint_offsets_mm"] = kwargs["joint_offsets_mm"]
     geometry = working_mother_board_plate.layout(**details)

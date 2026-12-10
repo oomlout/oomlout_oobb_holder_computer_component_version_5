@@ -108,12 +108,14 @@ def mother_board_page(**kwargs):
     reuse_text = ""
     if skeleton:
         layout_text = (f'\n\nThe M3 and M6 hole rows sit in a {skeleton["perimeter_band_mm"]:g} mm perimeter band. '
-                       f'{skeleton["rib_width_mm"]:g} mm ribs connect each standoff to the frame and tie the lap joints into it. '
-                       f'The interlocking tabs have {skeleton["joint_corner_radius_mm"]:g} mm corner radii and fit into rounded pockets. '
+                       f'Alternate M6 holes have underside hex nut pockets with flats parallel to the edge and `overhang=True`. '
+                       f'The {skeleton["rib_width_mm"]:g} mm standoff ribs meet the frame at right angles and have rounded free ends. '
+                       f'Both halves of each lap are {skeleton["tongue_width_mm"]:g} mm wide, with square roots and '
+                       f'R{skeleton["joint_corner_radius_mm"]:g} tips. '
                        'The open areas give access to the underside of the board.')
         reuse_text = ('\n\nFor another board size, pass its catalogue record and OOBB grid width and height to '
                       '`make_part` in [working_populate_mother_board_plate.py](../../working_populate_mother_board_plate.py). '
-                      'Set the plate thickness, perimeter band and rib width in the same declaration.')
+                      'Set the plate thickness, perimeter band, rib width and lap width in the same declaration.')
     source_title, source_url = next(iter(part["mounting_sources"].items()))
     return f'''# {part["display_name"]}
 
