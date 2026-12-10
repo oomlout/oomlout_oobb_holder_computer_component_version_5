@@ -1,0 +1,134 @@
+depth: 12.0
+design_reference: oomlout_oobb_part_plate_captive_nut_version_5/plate_layout.py and
+  working_scad.py
+display_name: NZXT grid adapter plate, 3 x 3, M6 captive nuts
+geometry:
+  assembly_depth: 12.0
+  base_depth: 9.0
+  face_depth: 3.0
+  fasteners: []
+  grid_pitch_mm: 6.0
+  height: 3
+  height_mm: 44
+  joining: false
+  mount_span_x_mm: 30.0
+  mount_span_y_mm: 30.0
+  mounts:
+  - - -15.0
+    - -15.0
+  - - -15.0
+    - 15.0
+  - - 15.0
+    - -15.0
+  - - 15.0
+    - 15.0
+  nut_pitch_mm: 15.0
+  nuts:
+  - - -15.0
+    - 0.0
+  - - 0.0
+    - -15.0
+  - - 0.0
+    - 0.0
+  - - 0.0
+    - 15.0
+  - - 15.0
+    - 0.0
+  omitted_interfering_nuts: []
+  radius_name: m6
+  removed_corner_nuts:
+  - - -15.0
+    - -15.0
+  - - -15.0
+    - 15.0
+  - - 15.0
+    - -15.0
+  - - 15.0
+    - 15.0
+  width: 3
+  width_mm: 44
+height: 3
+oobb_details:
+  depth: 12.0
+  face_depth_mm: 3.0
+  grid_pitch_mm: 6.0
+  height: 3
+  oobb_type: nzxt_grid_adapter_plate
+  overhang: true
+  piece: assembled
+  radius_name: m6
+  run_scad: true
+  run_solidcraft: false
+  width: 3
+oobb_type: nzxt_grid_adapter_plate
+pattern_source: User-specified M4 screws on a 6 mm repeating NZXT grid; corner centres
+  snapped inward symmetrically. Not a manufacturer-verified case dimension.
+screw_together_geometry:
+  assembly_depth: 12.0
+  base_depth: 9.0
+  face_depth: 3.0
+  fasteners:
+  - - -7.5
+    - -7.5
+  - - -7.5
+    - 7.5
+  - - 7.5
+    - -7.5
+  - - 7.5
+    - 7.5
+  grid_pitch_mm: 6.0
+  height: 3
+  height_mm: 44
+  joining: true
+  mount_span_x_mm: 30.0
+  mount_span_y_mm: 30.0
+  mounts:
+  - - -15.0
+    - -15.0
+  - - -15.0
+    - 15.0
+  - - 15.0
+    - -15.0
+  - - 15.0
+    - 15.0
+  nut_pitch_mm: 15.0
+  nuts:
+  - - -15.0
+    - 0.0
+  - - 0.0
+    - -15.0
+  - - 0.0
+    - 0.0
+  - - 0.0
+    - 15.0
+  - - 15.0
+    - 0.0
+  omitted_interfering_nuts: []
+  radius_name: m6
+  removed_corner_nuts:
+  - - -15.0
+    - -15.0
+  - - -15.0
+    - 15.0
+  - - 15.0
+    - -15.0
+  - - 15.0
+    - 15.0
+  width: 3
+  width_mm: 44
+taxonomy_1: oobb
+taxonomy_10: captive_nut_m6
+taxonomy_11: 12_depth
+taxonomy_12: 6_mm_grid
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: adapter_plate
+taxonomy_7: nzxt_grid
+taxonomy_8: 3_width
+taxonomy_9: 3_height
+width: 3

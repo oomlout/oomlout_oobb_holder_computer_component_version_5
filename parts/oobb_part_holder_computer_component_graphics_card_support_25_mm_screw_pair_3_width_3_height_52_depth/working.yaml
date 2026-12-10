@@ -1,0 +1,394 @@
+bip_39_2_word_array:
+- wise
+- legend
+bip_39_2_word_no_space: wiselegend
+bip_39_2_word_space: wise legend
+bip_39_2_word_underscore: wise_legend
+bip_39_3_word_array:
+- wise
+- legend
+- devote
+bip_39_3_word_no_space: wiselegenddevote
+bip_39_3_word_space: wise legend devote
+bip_39_3_word_underscore: wise_legend_devote
+bip_39_full_array:
+- wise
+- legend
+- devote
+- veteran
+- nurse
+- angry
+- poverty
+- patrol
+- grant
+- float
+- proof
+- habit
+bip_39_full_no_space: wiselegenddevoteveterannurseangrypovertypatrolgrantfloatproofhabit
+bip_39_full_space: wise legend devote veteran nurse angry poverty patrol grant float
+  proof habit
+bip_39_full_underscore: wise_legend_devote_veteran_nurse_angry_poverty_patrol_grant_float_proof_habit
+depth: 52.0
+directory: parts/oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+display_name: Graphics-card support pair, M6 x 25 mm screw
+geometry:
+  inner:
+    bolt_head_max_height_mm: 4.15
+    bolt_head_min_height_mm: 3.85
+    bolt_socket_depth_mm: 4.0
+    bolt_socket_flats_mm: 10.25
+    floor_depth_mm: 3.0
+    inner_bore_mm: 14.0
+    inner_od_mm: 20.0
+    m3_locations:
+    - - -15.0
+      - -7.5
+    - - -15.0
+      - 7.5
+    - - -7.5
+      - -15.0
+    - - -7.5
+      - 15.0
+    - - 7.5
+      - -15.0
+    - - 7.5
+      - 15.0
+    - - 15.0
+      - -7.5
+    - - 15.0
+      - 7.5
+    m6_locations:
+    - - -15.0
+      - -15.0
+    - - -15.0
+      - 0.0
+    - - -15.0
+      - 15.0
+    - - 0.0
+      - -15.0
+    - - 0.0
+      - 15.0
+    - - 15.0
+      - -15.0
+    - - 15.0
+      - 0.0
+    - - 15.0
+      - 15.0
+    maximum_extension_mm: 25.85
+    maximum_height_mm: 77.85
+    minimum_engagement_mm: 6.0
+    minimum_extension_mm: 7.3500000000000005
+    minimum_height_mm: 59.35
+    minimum_overlap_mm: 26.15
+    nut_depth_mm: 5.5
+    nut_roof_mm: 3.0
+    outer_wall_mm: 3.0
+    part_height_mm: 52.0
+    piece: inner
+    plate_depth_mm: 3.0
+    screw_length_mm: 25
+    screw_thread: M6 x 1
+    sleeve_bore_mm: 20.4
+    sleeve_floor_mm: 7.0
+    sleeve_od_mm: 26.4
+    sliding_clearance_mm: 0.4
+    stem_length_mm: 49.0
+  outer:
+    bolt_head_max_height_mm: 4.15
+    bolt_head_min_height_mm: 3.85
+    bolt_socket_depth_mm: 4.0
+    bolt_socket_flats_mm: 10.25
+    floor_depth_mm: 3.0
+    inner_bore_mm: 14.0
+    inner_od_mm: 20.0
+    m3_locations:
+    - - -15.0
+      - -7.5
+    - - -15.0
+      - 7.5
+    - - -7.5
+      - -15.0
+    - - -7.5
+      - 15.0
+    - - 7.5
+      - -15.0
+    - - 7.5
+      - 15.0
+    - - 15.0
+      - -7.5
+    - - 15.0
+      - 7.5
+    m6_locations:
+    - - -15.0
+      - -15.0
+    - - -15.0
+      - 15.0
+    - - 15.0
+      - -15.0
+    - - 15.0
+      - 15.0
+    maximum_extension_mm: 25.85
+    maximum_height_mm: 77.85
+    minimum_engagement_mm: 6.0
+    minimum_extension_mm: 7.3500000000000005
+    minimum_height_mm: 59.35
+    minimum_overlap_mm: 26.15
+    nut_depth_mm: 5.5
+    nut_roof_mm: 3.0
+    outer_wall_mm: 3.0
+    part_height_mm: 52.0
+    piece: outer
+    plate_depth_mm: 3.0
+    screw_length_mm: 25
+    screw_thread: M6 x 1
+    sleeve_bore_mm: 20.4
+    sleeve_floor_mm: 7.0
+    sleeve_od_mm: 26.4
+    sliding_clearance_mm: 0.4
+    stem_length_mm: 49.0
+height: 3
+id: oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+id_no_class: oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+id_no_size: oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+id_no_type: oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+id_oobb: oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+kwargs:
+  bolt_socket_depth_mm: 4.0
+  bolt_socket_flats_mm: 10.25
+  depth: 52.0
+  filter: ''
+  height: 3
+  inner_bore_mm: 14.0
+  inner_wall_mm: 3.0
+  modes:
+  - 'true'
+  - 3dpr
+  navigation: false
+  oomp_mode: project
+  oomp_run: true
+  outer_wall_mm: 3.0
+  overhang: true
+  overwrite: true
+  piece: pair
+  plate_depth_mm: 3.0
+  print_gap_mm: 10.0
+  render_previews: false
+  screw_length_mm: 25
+  sliding_clearance_mm: 0.4
+  stem_length_mm: 49.0
+  typ: all
+  width: 3
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+md5: fc6ff0f379997811ea450965ab26b134
+md5_10: fc6ff0f379
+md5_10_upper: FC6FF0F379
+md5_5: fc6ff
+md5_5_upper: FC6FF
+md5_6: fc6ff0
+md5_6_alpha: 9ul80
+md5_6_alpha_upper: 9UL80
+md5_6_upper: FC6FF0
+name: Oobb Part Holder Computer Component Graphics Card Support 25 Mm Screw Pair 3
+  Width 3 Height 52 Depth
+name_no_class: Oobb Part Holder Computer Component Graphics Card Support 25 Mm Screw
+  Pair 3 Width 3 Height 52 Depth
+name_no_size: Oobb Part Holder Computer Component Graphics Card Support 25 Mm Screw
+  Pair 3 Width 3 Height 52 Depth
+name_no_type: Oobb Part Holder Computer Component Graphics Card Support 25 Mm Screw
+  Pair 3 Width 3 Height 52 Depth
+name_proper: Graphics-card support pair, M6 x 25 mm screw
+oobb_details:
+  bolt_socket_depth_mm: 4.0
+  bolt_socket_flats_mm: 10.25
+  depth: 52.0
+  height: 3
+  inner_bore_mm: 14.0
+  inner_wall_mm: 3.0
+  oobb_type: graphics_card_support
+  outer_wall_mm: 3.0
+  overhang: true
+  piece: pair
+  plate_depth_mm: 3.0
+  print_gap_mm: 10.0
+  run_scad: true
+  run_solidcraft: false
+  screw_length_mm: 25
+  sliding_clearance_mm: 0.4
+  stem_length_mm: 49.0
+  width: 3
+oobb_name: graphics_card_support
+oobb_type: graphics_card_support
+oomp_key: oomp_oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+project_name: C:\gh\oomlout_oobb_holder_computer_component_version_5
+taxonomy_1: oobb
+taxonomy_10: 3_height
+taxonomy_10_capital: 3 Height
+taxonomy_10_first_letter: '3'
+taxonomy_10_first_letter_upper: '3'
+taxonomy_10_length_1: '3'
+taxonomy_10_length_2: '3_'
+taxonomy_10_length_3: 3_h
+taxonomy_10_length_4: 3_he
+taxonomy_10_length_5: 3_hei
+taxonomy_10_upper: 3_HEIGHT
+taxonomy_10_upper_length_1: '3'
+taxonomy_10_upper_length_2: '3_'
+taxonomy_10_upper_length_3: 3_H
+taxonomy_10_upper_length_4: 3_HE
+taxonomy_10_upper_length_5: 3_HEI
+taxonomy_11: 52_depth
+taxonomy_11_capital: 52 Depth
+taxonomy_11_first_letter: '5'
+taxonomy_11_first_letter_upper: '5'
+taxonomy_11_length_1: '5'
+taxonomy_11_length_2: '52'
+taxonomy_11_length_3: '52_'
+taxonomy_11_length_4: 52_d
+taxonomy_11_length_5: 52_de
+taxonomy_11_upper: 52_DEPTH
+taxonomy_11_upper_length_1: '5'
+taxonomy_11_upper_length_2: '52'
+taxonomy_11_upper_length_3: '52_'
+taxonomy_11_upper_length_4: 52_D
+taxonomy_11_upper_length_5: 52_DE
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: holder
+taxonomy_3_capital: Holder
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ho
+taxonomy_3_length_3: hol
+taxonomy_3_length_4: hold
+taxonomy_3_length_5: holde
+taxonomy_3_upper: HOLDER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HO
+taxonomy_3_upper_length_3: HOL
+taxonomy_3_upper_length_4: HOLD
+taxonomy_3_upper_length_5: HOLDE
+taxonomy_4: computer
+taxonomy_4_capital: Computer
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: com
+taxonomy_4_length_4: comp
+taxonomy_4_length_5: compu
+taxonomy_4_upper: COMPUTER
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: COM
+taxonomy_4_upper_length_4: COMP
+taxonomy_4_upper_length_5: COMPU
+taxonomy_5: component
+taxonomy_5_capital: Component
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: co
+taxonomy_5_length_3: com
+taxonomy_5_length_4: comp
+taxonomy_5_length_5: compo
+taxonomy_5_upper: COMPONENT
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CO
+taxonomy_5_upper_length_3: COM
+taxonomy_5_upper_length_4: COMP
+taxonomy_5_upper_length_5: COMPO
+taxonomy_6: graphics_card_support
+taxonomy_6_capital: Graphics Card Support
+taxonomy_6_first_letter: g
+taxonomy_6_first_letter_upper: G
+taxonomy_6_length_1: g
+taxonomy_6_length_2: gr
+taxonomy_6_length_3: gra
+taxonomy_6_length_4: grap
+taxonomy_6_length_5: graph
+taxonomy_6_upper: GRAPHICS_CARD_SUPPORT
+taxonomy_6_upper_length_1: G
+taxonomy_6_upper_length_2: GR
+taxonomy_6_upper_length_3: GRA
+taxonomy_6_upper_length_4: GRAP
+taxonomy_6_upper_length_5: GRAPH
+taxonomy_7: 25_mm_screw
+taxonomy_7_capital: 25 mm Screw
+taxonomy_7_first_letter: '2'
+taxonomy_7_first_letter_upper: '2'
+taxonomy_7_length_1: '2'
+taxonomy_7_length_2: '25'
+taxonomy_7_length_3: '25_'
+taxonomy_7_length_4: 25_m
+taxonomy_7_length_5: 25_mm
+taxonomy_7_upper: 25_MM_SCREW
+taxonomy_7_upper_length_1: '2'
+taxonomy_7_upper_length_2: '25'
+taxonomy_7_upper_length_3: '25_'
+taxonomy_7_upper_length_4: 25_M
+taxonomy_7_upper_length_5: 25_MM
+taxonomy_8: pair
+taxonomy_8_capital: Pair
+taxonomy_8_first_letter: p
+taxonomy_8_first_letter_upper: P
+taxonomy_8_length_1: p
+taxonomy_8_length_2: pa
+taxonomy_8_length_3: pai
+taxonomy_8_length_4: pair
+taxonomy_8_length_5: pair
+taxonomy_8_upper: PAIR
+taxonomy_8_upper_length_1: P
+taxonomy_8_upper_length_2: PA
+taxonomy_8_upper_length_3: PAI
+taxonomy_8_upper_length_4: PAIR
+taxonomy_8_upper_length_5: PAIR
+taxonomy_9: 3_width
+taxonomy_9_capital: 3 Width
+taxonomy_9_first_letter: '3'
+taxonomy_9_first_letter_upper: '3'
+taxonomy_9_length_1: '3'
+taxonomy_9_length_2: '3_'
+taxonomy_9_length_3: 3_w
+taxonomy_9_length_4: 3_wi
+taxonomy_9_length_5: 3_wid
+taxonomy_9_upper: 3_WIDTH
+taxonomy_9_upper_length_1: '3'
+taxonomy_9_upper_length_2: '3_'
+taxonomy_9_upper_length_3: 3_W
+taxonomy_9_upper_length_4: 3_WI
+taxonomy_9_upper_length_5: 3_WID
+width: 3

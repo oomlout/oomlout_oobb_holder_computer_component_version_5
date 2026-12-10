@@ -1,0 +1,298 @@
+bip_39_2_word_array:
+- cram
+- entire
+bip_39_2_word_no_space: cramentire
+bip_39_2_word_space: cram entire
+bip_39_2_word_underscore: cram_entire
+bip_39_3_word_array:
+- cram
+- entire
+- battle
+bip_39_3_word_no_space: cramentirebattle
+bip_39_3_word_space: cram entire battle
+bip_39_3_word_underscore: cram_entire_battle
+bip_39_full_array:
+- cram
+- entire
+- battle
+- always
+- can
+- diet
+- antenna
+- stadium
+- erase
+- nut
+- group
+- panther
+bip_39_full_no_space: cramentirebattlealwayscandietantennastadiumerasenutgrouppanther
+bip_39_full_space: cram entire battle always can diet antenna stadium erase nut group
+  panther
+bip_39_full_underscore: cram_entire_battle_always_can_diet_antenna_stadium_erase_nut_group_panther
+depth: 21.0
+directory: parts/oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+display_name: 2.5-inch drive tray with OOBB side flanges
+drive: &id001
+  bottom_x_mm:
+  - -30.86
+  - 30.86
+  bottom_y_from_rear_mm:
+  - 14.0
+  - 90.6
+  height_mm: 7.0
+  length_max_mm: 100.55
+  length_mm: 100.35
+  oomp_id: computer_component_hard_drive_2_5_inch
+  pattern_source_url: https://www.seagate.com/support/disc/manuals/ata/2250pma.pdf#page=30
+  screw: m3
+  source_detail: 100807728 Rev H, section 3.4 and Figure 6, printed p.24 (PDF p.25).
+    61.72 mm cross spacing also tabulated in Marathon manual A29. Generic mounting
+    pattern; 7 mm reference envelope, not every 2.5-inch height.
+  source_url: https://www.seagate.com/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100807728h.pdf
+  target_engagement_mm: 2.5
+  thread: M3 x 0.5
+  width_max_mm: 70.1
+  width_mm: 69.85
+drive_oomp_id: computer_component_hard_drive_2_5_inch
+extra: 2_5_inch
+height: 7
+id: oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+id_no_class: oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+id_no_size: oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+id_no_type: oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+id_oobb: oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+kwargs:
+  base_depth_mm: 3.0
+  clearance_mm: 1.0
+  depth: 21.0
+  drive:
+    bottom_x_mm:
+    - -30.86
+    - 30.86
+    bottom_y_from_rear_mm:
+    - 14.0
+    - 90.6
+    height_mm: 7.0
+    length_max_mm: 100.55
+    length_mm: 100.35
+    oomp_id: computer_component_hard_drive_2_5_inch
+    pattern_source_url: https://www.seagate.com/support/disc/manuals/ata/2250pma.pdf#page=30
+    screw: m3
+    source_detail: 100807728 Rev H, section 3.4 and Figure 6, printed p.24 (PDF p.25).
+      61.72 mm cross spacing also tabulated in Marathon manual A29. Generic mounting
+      pattern; 7 mm reference envelope, not every 2.5-inch height.
+    source_url: https://www.seagate.com/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100807728h.pdf
+    target_engagement_mm: 2.5
+    thread: M3 x 0.5
+    width_max_mm: 70.1
+    width_mm: 69.85
+  filter: ''
+  height: 7
+  modes:
+  - 'true'
+  - 3dpr
+  navigation: false
+  oomp_mode: project
+  oomp_run: true
+  overhang: true
+  overwrite: true
+  pad_height_mm: 1.0
+  render_previews: false
+  stack_air_gap_mm: 10.0
+  typ: all
+  wall_mm: 3.0
+  width: 7
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+md5: 3229704d03c20e7b42769f4c72f59bcf
+md5_10: 3229704d03
+md5_10_upper: 3229704D03
+md5_5: '32297'
+md5_5_upper: '32297'
+md5_6: '322970'
+md5_6_alpha: 1ygkw
+md5_6_alpha_upper: 1YGKW
+md5_6_upper: '322970'
+name: Oobb Part Holder Computer Component Hard Drive 2 5 Inch 7 Width 7 Height 21
+  Depth
+name_no_class: Oobb Part Holder Computer Component Hard Drive 2 5 Inch 7 Width 7 Height
+  21 Depth
+name_no_size: Oobb Part Holder Computer Component Hard Drive 2 5 Inch 7 Width 7 Height
+  21 Depth
+name_no_type: Oobb Part Holder Computer Component Hard Drive 2 5 Inch 7 Width 7 Height
+  21 Depth
+name_proper: 2.5-inch drive tray with OOBB side flanges
+oobb_details:
+  base_depth_mm: 3.0
+  clearance_mm: 1.0
+  depth: 21.0
+  drive: *id001
+  height: 7
+  oobb_type: drive_tray
+  overhang: true
+  pad_height_mm: 1.0
+  run_scad: true
+  run_solidcraft: false
+  stack_air_gap_mm: 10.0
+  wall_mm: 3.0
+  width: 7
+oobb_name: drive_tray
+oobb_type: drive_tray
+oomp_key: oomp_oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+project_name: C:\gh\oomlout_oobb_holder_computer_component_version_5
+taxonomy_1: oobb
+taxonomy_10: 21_depth
+taxonomy_10_capital: 21 Depth
+taxonomy_10_first_letter: '2'
+taxonomy_10_first_letter_upper: '2'
+taxonomy_10_length_1: '2'
+taxonomy_10_length_2: '21'
+taxonomy_10_length_3: '21_'
+taxonomy_10_length_4: 21_d
+taxonomy_10_length_5: 21_de
+taxonomy_10_upper: 21_DEPTH
+taxonomy_10_upper_length_1: '2'
+taxonomy_10_upper_length_2: '21'
+taxonomy_10_upper_length_3: '21_'
+taxonomy_10_upper_length_4: 21_D
+taxonomy_10_upper_length_5: 21_DE
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: holder
+taxonomy_3_capital: Holder
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ho
+taxonomy_3_length_3: hol
+taxonomy_3_length_4: hold
+taxonomy_3_length_5: holde
+taxonomy_3_upper: HOLDER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HO
+taxonomy_3_upper_length_3: HOL
+taxonomy_3_upper_length_4: HOLD
+taxonomy_3_upper_length_5: HOLDE
+taxonomy_4: computer
+taxonomy_4_capital: Computer
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: com
+taxonomy_4_length_4: comp
+taxonomy_4_length_5: compu
+taxonomy_4_upper: COMPUTER
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: COM
+taxonomy_4_upper_length_4: COMP
+taxonomy_4_upper_length_5: COMPU
+taxonomy_5: component
+taxonomy_5_capital: Component
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: co
+taxonomy_5_length_3: com
+taxonomy_5_length_4: comp
+taxonomy_5_length_5: compo
+taxonomy_5_upper: COMPONENT
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CO
+taxonomy_5_upper_length_3: COM
+taxonomy_5_upper_length_4: COMP
+taxonomy_5_upper_length_5: COMPO
+taxonomy_6: hard_drive
+taxonomy_6_capital: Hard Drive
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: ha
+taxonomy_6_length_3: har
+taxonomy_6_length_4: hard
+taxonomy_6_length_5: hard_
+taxonomy_6_upper: HARD_DRIVE
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HA
+taxonomy_6_upper_length_3: HAR
+taxonomy_6_upper_length_4: HARD
+taxonomy_6_upper_length_5: HARD_
+taxonomy_7: 2_5_inch
+taxonomy_7_capital: 2.5 Inch
+taxonomy_7_first_letter: '2'
+taxonomy_7_first_letter_upper: '2'
+taxonomy_7_length_1: '2'
+taxonomy_7_length_2: '2_'
+taxonomy_7_length_3: '2_5'
+taxonomy_7_length_4: '2_5_'
+taxonomy_7_length_5: 2_5_i
+taxonomy_7_upper: 2_5_INCH
+taxonomy_7_upper_length_1: '2'
+taxonomy_7_upper_length_2: '2_'
+taxonomy_7_upper_length_3: '2_5'
+taxonomy_7_upper_length_4: '2_5_'
+taxonomy_7_upper_length_5: 2_5_I
+taxonomy_8: 7_width
+taxonomy_8_capital: 7 Width
+taxonomy_8_first_letter: '7'
+taxonomy_8_first_letter_upper: '7'
+taxonomy_8_length_1: '7'
+taxonomy_8_length_2: '7_'
+taxonomy_8_length_3: 7_w
+taxonomy_8_length_4: 7_wi
+taxonomy_8_length_5: 7_wid
+taxonomy_8_upper: 7_WIDTH
+taxonomy_8_upper_length_1: '7'
+taxonomy_8_upper_length_2: '7_'
+taxonomy_8_upper_length_3: 7_W
+taxonomy_8_upper_length_4: 7_WI
+taxonomy_8_upper_length_5: 7_WID
+taxonomy_9: 7_height
+taxonomy_9_capital: 7 Height
+taxonomy_9_first_letter: '7'
+taxonomy_9_first_letter_upper: '7'
+taxonomy_9_length_1: '7'
+taxonomy_9_length_2: '7_'
+taxonomy_9_length_3: 7_h
+taxonomy_9_length_4: 7_he
+taxonomy_9_length_5: 7_hei
+taxonomy_9_upper: 7_HEIGHT
+taxonomy_9_upper_length_1: '7'
+taxonomy_9_upper_length_2: '7_'
+taxonomy_9_upper_length_3: 7_H
+taxonomy_9_upper_length_4: 7_HE
+taxonomy_9_upper_length_5: 7_HEI
+width: 7

@@ -1,0 +1,61 @@
+depth: 40.11
+display_name: 3.5-inch drive tray with OOBB side flanges
+drive: &id001
+  bottom_x_mm:
+  - -47.625
+  - 47.625
+  bottom_y_from_rear_mm:
+  - 41.28
+  - 85.73
+  countersink_source_url: https://www.pencomsf.com/site/assets/product-catalogs/screws/screws-catalog.pdf#page=23
+  height_mm: 26.11
+  length_max_mm: 147.0
+  length_mm: 147.0
+  max_penetration_mm: 3.8
+  oomp_id: computer_component_hard_drive_3_5_inch
+  screw: unc_6_32
+  side_y_from_rear_mm:
+  - 28.5
+  - 70.11
+  - 130.1
+  side_z_mm: 6.35
+  source_detail: 100805921 Rev A, Figure 2, printed p.22 (PDF p.23). Four-hole legacy
+    bottom pattern; not a universal high-capacity-drive pattern.
+  source_url: https://www.seagate.com/www-content/product-content/video_3_5_pipeline-fam/pipeline-hd/video-3-5-hdd/en-us/docs/100805921a.pdf
+  thread: 6-32 UNC
+  width_max_mm: 101.85
+  width_mm: 101.6
+drive_oomp_id: computer_component_hard_drive_3_5_inch
+extra: 3_5_inch
+height: 10
+oobb_details:
+  base_depth_mm: 3.0
+  clearance_mm: 1.0
+  depth: 40.11
+  drive: *id001
+  height: 10
+  oobb_type: drive_tray
+  overhang: true
+  pad_height_mm: 1.0
+  run_scad: true
+  run_solidcraft: false
+  stack_air_gap_mm: 10.0
+  wall_mm: 3.0
+  width: 9
+oobb_type: drive_tray
+taxonomy_1: oobb
+taxonomy_10: 40_11_depth
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: hard_drive
+taxonomy_7: 3_5_inch
+taxonomy_8: 9_width
+taxonomy_9: 10_height
+width: 9

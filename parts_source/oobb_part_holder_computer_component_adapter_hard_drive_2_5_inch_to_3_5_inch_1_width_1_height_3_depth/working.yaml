@@ -1,0 +1,85 @@
+adapter_height_mm: 12.7
+depth: 3.0
+display_name: 2.5-inch to 3.5-inch drive adapter
+drive: &id001
+  bottom_x_mm:
+  - -30.86
+  - 30.86
+  bottom_y_from_rear_mm:
+  - 14.0
+  - 90.6
+  height_mm: 7.0
+  length_max_mm: 100.55
+  length_mm: 100.35
+  oomp_id: computer_component_hard_drive_2_5_inch
+  pattern_source_url: https://www.seagate.com/support/disc/manuals/ata/2250pma.pdf#page=30
+  screw: m3
+  source_detail: 100807728 Rev H, section 3.4 and Figure 6, printed p.24 (PDF p.25).
+    61.72 mm cross spacing also tabulated in Marathon manual A29. Generic mounting
+    pattern; 7 mm reference envelope, not every 2.5-inch height.
+  source_url: https://www.seagate.com/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100807728h.pdf
+  target_engagement_mm: 2.5
+  thread: M3 x 0.5
+  width_max_mm: 70.1
+  width_mm: 69.85
+drive_oomp_id: computer_component_hard_drive_2_5_inch
+extra: 2_5_inch_to_3_5_inch
+height: 1
+oobb_details:
+  adapter_height_mm: 12.7
+  base_depth_mm: 3.0
+  clearance_mm: 1.0
+  depth: 3.0
+  drive: *id001
+  height: 1
+  oobb_type: drive_adapter
+  overhang: true
+  pad_height_mm: 1.0
+  run_scad: true
+  run_solidcraft: false
+  target_drive: &id002
+    bottom_x_mm:
+    - -47.625
+    - 47.625
+    bottom_y_from_rear_mm:
+    - 41.28
+    - 85.73
+    countersink_source_url: https://www.pencomsf.com/site/assets/product-catalogs/screws/screws-catalog.pdf#page=23
+    height_mm: 26.11
+    length_max_mm: 147.0
+    length_mm: 147.0
+    max_penetration_mm: 3.8
+    oomp_id: computer_component_hard_drive_3_5_inch
+    screw: unc_6_32
+    side_y_from_rear_mm:
+    - 28.5
+    - 70.11
+    - 130.1
+    side_z_mm: 6.35
+    source_detail: 100805921 Rev A, Figure 2, printed p.22 (PDF p.23). Four-hole legacy
+      bottom pattern; not a universal high-capacity-drive pattern.
+    source_url: https://www.seagate.com/www-content/product-content/video_3_5_pipeline-fam/pipeline-hd/video-3-5-hdd/en-us/docs/100805921a.pdf
+    thread: 6-32 UNC
+    width_max_mm: 101.85
+    width_mm: 101.6
+  wall_mm: 3.0
+  width: 1
+oobb_type: drive_adapter
+target_drive: *id002
+target_oomp_id: computer_component_hard_drive_3_5_inch
+taxonomy_1: oobb
+taxonomy_10: 1_height
+taxonomy_11: 3_depth
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: adapter
+taxonomy_7: hard_drive
+taxonomy_8: 2_5_inch_to_3_5_inch
+taxonomy_9: 1_width
+width: 1

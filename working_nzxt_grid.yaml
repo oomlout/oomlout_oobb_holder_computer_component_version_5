@@ -1,0 +1,11 @@
+# Persistent declarations: add another width/height entry, then run make-all.
+# Four distinct M4 countersinks need at least 2 x 2 OOBB units.
+plates:
+  - width: 3
+    height: 3
+    radius_name: m6
+    grid_pitch_mm: 6.0
+  - width: 16
+    height: 6
+    radius_name: m6
+    grid_pitch_mm: 6.0

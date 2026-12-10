@@ -1,0 +1,210 @@
+[
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      101.5999984741211,
+      147.0,
+      12.699999809265137
+    ],
+    "volume_mm3": 70318.27751616166,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "f73ef0b8f1ecd0a770e1fd92aba84a12bc2d14a8123044abe49e8a7ec26022f1"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      101.5999984741211,
+      147.0,
+      12.699999809265137
+    ],
+    "volume_mm3": 70255.30320853776,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "6a41a950d4c58eec25ad56d1224380dc3af73370d75c32726ed378058869c21d"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid",
+    "mode": "true",
+    "extent_mm": [
+      239.0,
+      88.98027038574219,
+      12.0
+    ],
+    "volume_mm3": 195779.13422637872,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "75bc1fa33809995eb53807ef86827bc0fd6cf4eb03372d35fd09476775fda308"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid",
+    "mode": "3dpr",
+    "extent_mm": [
+      239.0,
+      88.98027038574219,
+      12.0
+    ],
+    "volume_mm3": 186258.4523662943,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "ebd6cb22ea9a878b42e0c3beae7bb0a49908c709084d056be84e771b6a633a71"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid",
+    "mode": "true",
+    "extent_mm": [
+      44.0,
+      43.98026657104492,
+      12.0
+    ],
+    "volume_mm3": 18838.250920411916,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "1e8624240409083194d1ab7e324996ac3a635c4d81b83bbc9093097d81a066b6"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid",
+    "mode": "3dpr",
+    "extent_mm": [
+      44.0,
+      43.98026657104492,
+      12.0
+    ],
+    "volume_mm3": 18225.558197929637,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "a426b0743ff60c59d971144e2bf3dbad2e7a4ccdc95b49fb28c2bf6bd5ac3121"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth",
+    "mode": "true",
+    "extent_mm": [
+      98.0,
+      43.972373962402344,
+      113.0
+    ],
+    "volume_mm3": 53000.31391836053,
+    "watertight": true,
+    "body_count": 2,
+    "stl_sha256": "3e0d45460718bdb2472c60a2dd845a6d6cb33ed87a78fcdac3210c0286c7b608"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      98.0,
+      43.972373962402344,
+      113.0
+    ],
+    "volume_mm3": 52600.56019535311,
+    "watertight": true,
+    "body_count": 2,
+    "stl_sha256": "a71ad1babec891d1c5d2004e01cf826e68d842d246378545e66ea00916fdbfac"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth",
+    "mode": "true",
+    "extent_mm": [
+      98.0,
+      43.972373962402344,
+      52.0
+    ],
+    "volume_mm3": 29834.97066779288,
+    "watertight": true,
+    "body_count": 2,
+    "stl_sha256": "e4d10ebd42f592fc5100732c22c7a5da44f90425c89effabb3ab97bde0fae1dc"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      98.0,
+      43.972373962402344,
+      52.0
+    ],
+    "volume_mm3": 29435.21712547785,
+    "watertight": true,
+    "body_count": 2,
+    "stl_sha256": "f1090119bd81092344f37adcde8439f82660b8661df759b835f6b426d8b521fa"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth",
+    "mode": "true",
+    "extent_mm": [
+      98.0,
+      43.972373962402344,
+      70.0
+    ],
+    "volume_mm3": 36670.64572533744,
+    "watertight": true,
+    "body_count": 2,
+    "stl_sha256": "ec0122f4e47ed9d68d8b0f68212d03c4df78c843684db05013bacb4d4939b2cd"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      98.0,
+      43.972373962402344,
+      70.0
+    ],
+    "volume_mm3": 36270.89200233001,
+    "watertight": true,
+    "body_count": 2,
+    "stl_sha256": "982ec0a40994dd5acd0b03ce3098c591ffc17d476590f2d4f0b832f682aa2a4d"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth",
+    "mode": "true",
+    "extent_mm": [
+      104.0,
+      104.0,
+      21.0
+    ],
+    "volume_mm3": 72398.47503587637,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "2d072d92eb8066c78c7565d66311aaeb646cce686b7617286d295795726bff7a"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      104.0,
+      104.0,
+      21.0
+    ],
+    "volume_mm3": 70114.42178681128,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "50704991cf8ea0cf71585fea9fce4e070d673d1d95d6b0cae8f228eeddf4b09c"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth",
+    "mode": "true",
+    "extent_mm": [
+      134.0,
+      149.0,
+      40.11000061035156
+    ],
+    "volume_mm3": 171360.7686330124,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "0be631fcec1cf71e303a037e141e9ecbc404ed4dd77fbb599e00a2cb8d372061"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      134.0,
+      149.0,
+      40.11000061035156
+    ],
+    "volume_mm3": 165145.12727796065,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "f75fee5927cd6029508d342b8614abbce15d2d2cc3a50a7a681ab69b6c54d2b9"
+  }
+]

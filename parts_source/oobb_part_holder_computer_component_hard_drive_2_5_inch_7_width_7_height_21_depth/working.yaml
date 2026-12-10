@@ -1,0 +1,57 @@
+depth: 21.0
+display_name: 2.5-inch drive tray with OOBB side flanges
+drive: &id001
+  bottom_x_mm:
+  - -30.86
+  - 30.86
+  bottom_y_from_rear_mm:
+  - 14.0
+  - 90.6
+  height_mm: 7.0
+  length_max_mm: 100.55
+  length_mm: 100.35
+  oomp_id: computer_component_hard_drive_2_5_inch
+  pattern_source_url: https://www.seagate.com/support/disc/manuals/ata/2250pma.pdf#page=30
+  screw: m3
+  source_detail: 100807728 Rev H, section 3.4 and Figure 6, printed p.24 (PDF p.25).
+    61.72 mm cross spacing also tabulated in Marathon manual A29. Generic mounting
+    pattern; 7 mm reference envelope, not every 2.5-inch height.
+  source_url: https://www.seagate.com/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100807728h.pdf
+  target_engagement_mm: 2.5
+  thread: M3 x 0.5
+  width_max_mm: 70.1
+  width_mm: 69.85
+drive_oomp_id: computer_component_hard_drive_2_5_inch
+extra: 2_5_inch
+height: 7
+oobb_details:
+  base_depth_mm: 3.0
+  clearance_mm: 1.0
+  depth: 21.0
+  drive: *id001
+  height: 7
+  oobb_type: drive_tray
+  overhang: true
+  pad_height_mm: 1.0
+  run_scad: true
+  run_solidcraft: false
+  stack_air_gap_mm: 10.0
+  wall_mm: 3.0
+  width: 7
+oobb_type: drive_tray
+taxonomy_1: oobb
+taxonomy_10: 21_depth
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: hard_drive
+taxonomy_7: 2_5_inch
+taxonomy_8: 7_width
+taxonomy_9: 7_height
+width: 7

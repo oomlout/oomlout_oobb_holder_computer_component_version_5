@@ -1,0 +1,306 @@
+bip_39_2_word_array:
+- stone
+- obvious
+bip_39_2_word_no_space: stoneobvious
+bip_39_2_word_space: stone obvious
+bip_39_2_word_underscore: stone_obvious
+bip_39_3_word_array:
+- stone
+- obvious
+- crouch
+bip_39_3_word_no_space: stoneobviouscrouch
+bip_39_3_word_space: stone obvious crouch
+bip_39_3_word_underscore: stone_obvious_crouch
+bip_39_full_array:
+- stone
+- obvious
+- crouch
+- spy
+- dismiss
+- pilot
+- license
+- march
+- uncle
+- clap
+- ostrich
+- reform
+bip_39_full_no_space: stoneobviouscrouchspydismisspilotlicensemarchuncleclapostrichreform
+bip_39_full_space: stone obvious crouch spy dismiss pilot license march uncle clap
+  ostrich reform
+bip_39_full_underscore: stone_obvious_crouch_spy_dismiss_pilot_license_march_uncle_clap_ostrich_reform
+depth: 40.11
+directory: parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+display_name: 3.5-inch drive tray with OOBB side flanges
+drive: &id001
+  bottom_x_mm:
+  - -47.625
+  - 47.625
+  bottom_y_from_rear_mm:
+  - 41.28
+  - 85.73
+  countersink_source_url: https://www.pencomsf.com/site/assets/product-catalogs/screws/screws-catalog.pdf#page=23
+  height_mm: 26.11
+  length_max_mm: 147.0
+  length_mm: 147.0
+  max_penetration_mm: 3.8
+  oomp_id: computer_component_hard_drive_3_5_inch
+  screw: unc_6_32
+  side_y_from_rear_mm:
+  - 28.5
+  - 70.11
+  - 130.1
+  side_z_mm: 6.35
+  source_detail: 100805921 Rev A, Figure 2, printed p.22 (PDF p.23). Four-hole legacy
+    bottom pattern; not a universal high-capacity-drive pattern.
+  source_url: https://www.seagate.com/www-content/product-content/video_3_5_pipeline-fam/pipeline-hd/video-3-5-hdd/en-us/docs/100805921a.pdf
+  thread: 6-32 UNC
+  width_max_mm: 101.85
+  width_mm: 101.6
+drive_oomp_id: computer_component_hard_drive_3_5_inch
+extra: 3_5_inch
+height: 10
+id: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+id_no_class: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+id_no_size: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+id_no_type: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+id_oobb: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+kwargs:
+  base_depth_mm: 3.0
+  clearance_mm: 1.0
+  depth: 40.11
+  drive:
+    bottom_x_mm:
+    - -47.625
+    - 47.625
+    bottom_y_from_rear_mm:
+    - 41.28
+    - 85.73
+    countersink_source_url: https://www.pencomsf.com/site/assets/product-catalogs/screws/screws-catalog.pdf#page=23
+    height_mm: 26.11
+    length_max_mm: 147.0
+    length_mm: 147.0
+    max_penetration_mm: 3.8
+    oomp_id: computer_component_hard_drive_3_5_inch
+    screw: unc_6_32
+    side_y_from_rear_mm:
+    - 28.5
+    - 70.11
+    - 130.1
+    side_z_mm: 6.35
+    source_detail: 100805921 Rev A, Figure 2, printed p.22 (PDF p.23). Four-hole legacy
+      bottom pattern; not a universal high-capacity-drive pattern.
+    source_url: https://www.seagate.com/www-content/product-content/video_3_5_pipeline-fam/pipeline-hd/video-3-5-hdd/en-us/docs/100805921a.pdf
+    thread: 6-32 UNC
+    width_max_mm: 101.85
+    width_mm: 101.6
+  filter: ''
+  height: 10
+  modes:
+  - 'true'
+  - 3dpr
+  navigation: false
+  oomp_mode: project
+  oomp_run: true
+  overhang: true
+  overwrite: true
+  pad_height_mm: 1.0
+  render_previews: false
+  stack_air_gap_mm: 10.0
+  typ: all
+  wall_mm: 3.0
+  width: 9
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+md5: d65314d0e9a3f549e04c3eec853a73da
+md5_10: d65314d0e9
+md5_10_upper: D65314D0E9
+md5_5: d6531
+md5_5_upper: D6531
+md5_6: d65314
+md5_6_alpha: 8d1xw
+md5_6_alpha_upper: 8D1XW
+md5_6_upper: D65314
+name: Oobb Part Holder Computer Component Hard Drive 3 5 Inch 9 Width 10 Height 40
+  11 Depth
+name_no_class: Oobb Part Holder Computer Component Hard Drive 3 5 Inch 9 Width 10
+  Height 40 11 Depth
+name_no_size: Oobb Part Holder Computer Component Hard Drive 3 5 Inch 9 Width 10 Height
+  40 11 Depth
+name_no_type: Oobb Part Holder Computer Component Hard Drive 3 5 Inch 9 Width 10 Height
+  40 11 Depth
+name_proper: 3.5-inch drive tray with OOBB side flanges
+oobb_details:
+  base_depth_mm: 3.0
+  clearance_mm: 1.0
+  depth: 40.11
+  drive: *id001
+  height: 10
+  oobb_type: drive_tray
+  overhang: true
+  pad_height_mm: 1.0
+  run_scad: true
+  run_solidcraft: false
+  stack_air_gap_mm: 10.0
+  wall_mm: 3.0
+  width: 9
+oobb_name: drive_tray
+oobb_type: drive_tray
+oomp_key: oomp_oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+project_name: C:\gh\oomlout_oobb_holder_computer_component_version_5
+taxonomy_1: oobb
+taxonomy_10: 40_11_depth
+taxonomy_10_capital: 40 11 Depth
+taxonomy_10_first_letter: '4'
+taxonomy_10_first_letter_upper: '4'
+taxonomy_10_length_1: '4'
+taxonomy_10_length_2: '40'
+taxonomy_10_length_3: '40_'
+taxonomy_10_length_4: '40_1'
+taxonomy_10_length_5: '40_11'
+taxonomy_10_upper: 40_11_DEPTH
+taxonomy_10_upper_length_1: '4'
+taxonomy_10_upper_length_2: '40'
+taxonomy_10_upper_length_3: '40_'
+taxonomy_10_upper_length_4: '40_1'
+taxonomy_10_upper_length_5: '40_11'
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: holder
+taxonomy_3_capital: Holder
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ho
+taxonomy_3_length_3: hol
+taxonomy_3_length_4: hold
+taxonomy_3_length_5: holde
+taxonomy_3_upper: HOLDER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HO
+taxonomy_3_upper_length_3: HOL
+taxonomy_3_upper_length_4: HOLD
+taxonomy_3_upper_length_5: HOLDE
+taxonomy_4: computer
+taxonomy_4_capital: Computer
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: com
+taxonomy_4_length_4: comp
+taxonomy_4_length_5: compu
+taxonomy_4_upper: COMPUTER
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: COM
+taxonomy_4_upper_length_4: COMP
+taxonomy_4_upper_length_5: COMPU
+taxonomy_5: component
+taxonomy_5_capital: Component
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: co
+taxonomy_5_length_3: com
+taxonomy_5_length_4: comp
+taxonomy_5_length_5: compo
+taxonomy_5_upper: COMPONENT
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CO
+taxonomy_5_upper_length_3: COM
+taxonomy_5_upper_length_4: COMP
+taxonomy_5_upper_length_5: COMPO
+taxonomy_6: hard_drive
+taxonomy_6_capital: Hard Drive
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: ha
+taxonomy_6_length_3: har
+taxonomy_6_length_4: hard
+taxonomy_6_length_5: hard_
+taxonomy_6_upper: HARD_DRIVE
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HA
+taxonomy_6_upper_length_3: HAR
+taxonomy_6_upper_length_4: HARD
+taxonomy_6_upper_length_5: HARD_
+taxonomy_7: 3_5_inch
+taxonomy_7_capital: 3.5 Inch
+taxonomy_7_first_letter: '3'
+taxonomy_7_first_letter_upper: '3'
+taxonomy_7_length_1: '3'
+taxonomy_7_length_2: '3_'
+taxonomy_7_length_3: '3_5'
+taxonomy_7_length_4: '3_5_'
+taxonomy_7_length_5: 3_5_i
+taxonomy_7_upper: 3_5_INCH
+taxonomy_7_upper_length_1: '3'
+taxonomy_7_upper_length_2: '3_'
+taxonomy_7_upper_length_3: '3_5'
+taxonomy_7_upper_length_4: '3_5_'
+taxonomy_7_upper_length_5: 3_5_I
+taxonomy_8: 9_width
+taxonomy_8_capital: 9 Width
+taxonomy_8_first_letter: '9'
+taxonomy_8_first_letter_upper: '9'
+taxonomy_8_length_1: '9'
+taxonomy_8_length_2: '9_'
+taxonomy_8_length_3: 9_w
+taxonomy_8_length_4: 9_wi
+taxonomy_8_length_5: 9_wid
+taxonomy_8_upper: 9_WIDTH
+taxonomy_8_upper_length_1: '9'
+taxonomy_8_upper_length_2: '9_'
+taxonomy_8_upper_length_3: 9_W
+taxonomy_8_upper_length_4: 9_WI
+taxonomy_8_upper_length_5: 9_WID
+taxonomy_9: 10_height
+taxonomy_9_capital: 10 Height
+taxonomy_9_first_letter: '1'
+taxonomy_9_first_letter_upper: '1'
+taxonomy_9_length_1: '1'
+taxonomy_9_length_2: '10'
+taxonomy_9_length_3: '10_'
+taxonomy_9_length_4: 10_h
+taxonomy_9_length_5: 10_he
+taxonomy_9_upper: 10_HEIGHT
+taxonomy_9_upper_length_1: '1'
+taxonomy_9_upper_length_2: '10'
+taxonomy_9_upper_length_3: '10_'
+taxonomy_9_upper_length_4: 10_H
+taxonomy_9_upper_length_5: 10_HE
+width: 9

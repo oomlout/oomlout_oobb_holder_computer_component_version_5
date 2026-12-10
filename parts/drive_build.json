@@ -1,0 +1,80 @@
+[
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      101.5999984741211,
+      147.0,
+      12.699999809265137
+    ],
+    "volume_mm3": 70318.27751616166,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "f73ef0b8f1ecd0a770e1fd92aba84a12bc2d14a8123044abe49e8a7ec26022f1"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      101.5999984741211,
+      147.0,
+      12.699999809265137
+    ],
+    "volume_mm3": 70255.30320853776,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "6a41a950d4c58eec25ad56d1224380dc3af73370d75c32726ed378058869c21d"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth",
+    "mode": "true",
+    "extent_mm": [
+      104.0,
+      104.0,
+      21.0
+    ],
+    "volume_mm3": 72398.47503587637,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "2d072d92eb8066c78c7565d66311aaeb646cce686b7617286d295795726bff7a"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      104.0,
+      104.0,
+      21.0
+    ],
+    "volume_mm3": 70114.42178681128,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "50704991cf8ea0cf71585fea9fce4e070d673d1d95d6b0cae8f228eeddf4b09c"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth",
+    "mode": "true",
+    "extent_mm": [
+      134.0,
+      149.0,
+      40.11000061035156
+    ],
+    "volume_mm3": 171360.7686330124,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "0be631fcec1cf71e303a037e141e9ecbc404ed4dd77fbb599e00a2cb8d372061"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      134.0,
+      149.0,
+      40.11000061035156
+    ],
+    "volume_mm3": 165145.12727796065,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "f75fee5927cd6029508d342b8614abbce15d2d2cc3a50a7a681ab69b6c54d2b9"
+  }
+]

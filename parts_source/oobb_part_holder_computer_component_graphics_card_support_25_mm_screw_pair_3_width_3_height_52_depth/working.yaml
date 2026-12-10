@@ -1,0 +1,154 @@
+depth: 52.0
+display_name: Graphics-card support pair, M6 x 25 mm screw
+geometry:
+  inner:
+    bolt_head_max_height_mm: 4.15
+    bolt_head_min_height_mm: 3.85
+    bolt_socket_depth_mm: 4.0
+    bolt_socket_flats_mm: 10.25
+    floor_depth_mm: 3.0
+    inner_bore_mm: 14.0
+    inner_od_mm: 20.0
+    m3_locations:
+    - - -15.0
+      - -7.5
+    - - -15.0
+      - 7.5
+    - - -7.5
+      - -15.0
+    - - -7.5
+      - 15.0
+    - - 7.5
+      - -15.0
+    - - 7.5
+      - 15.0
+    - - 15.0
+      - -7.5
+    - - 15.0
+      - 7.5
+    m6_locations:
+    - - -15.0
+      - -15.0
+    - - -15.0
+      - 0.0
+    - - -15.0
+      - 15.0
+    - - 0.0
+      - -15.0
+    - - 0.0
+      - 15.0
+    - - 15.0
+      - -15.0
+    - - 15.0
+      - 0.0
+    - - 15.0
+      - 15.0
+    maximum_extension_mm: 25.85
+    maximum_height_mm: 77.85
+    minimum_engagement_mm: 6.0
+    minimum_extension_mm: 7.3500000000000005
+    minimum_height_mm: 59.35
+    minimum_overlap_mm: 26.15
+    nut_depth_mm: 5.5
+    nut_roof_mm: 3.0
+    outer_wall_mm: 3.0
+    part_height_mm: 52.0
+    piece: inner
+    plate_depth_mm: 3.0
+    screw_length_mm: 25
+    screw_thread: M6 x 1
+    sleeve_bore_mm: 20.4
+    sleeve_floor_mm: 7.0
+    sleeve_od_mm: 26.4
+    sliding_clearance_mm: 0.4
+    stem_length_mm: 49.0
+  outer:
+    bolt_head_max_height_mm: 4.15
+    bolt_head_min_height_mm: 3.85
+    bolt_socket_depth_mm: 4.0
+    bolt_socket_flats_mm: 10.25
+    floor_depth_mm: 3.0
+    inner_bore_mm: 14.0
+    inner_od_mm: 20.0
+    m3_locations:
+    - - -15.0
+      - -7.5
+    - - -15.0
+      - 7.5
+    - - -7.5
+      - -15.0
+    - - -7.5
+      - 15.0
+    - - 7.5
+      - -15.0
+    - - 7.5
+      - 15.0
+    - - 15.0
+      - -7.5
+    - - 15.0
+      - 7.5
+    m6_locations:
+    - - -15.0
+      - -15.0
+    - - -15.0
+      - 15.0
+    - - 15.0
+      - -15.0
+    - - 15.0
+      - 15.0
+    maximum_extension_mm: 25.85
+    maximum_height_mm: 77.85
+    minimum_engagement_mm: 6.0
+    minimum_extension_mm: 7.3500000000000005
+    minimum_height_mm: 59.35
+    minimum_overlap_mm: 26.15
+    nut_depth_mm: 5.5
+    nut_roof_mm: 3.0
+    outer_wall_mm: 3.0
+    part_height_mm: 52.0
+    piece: outer
+    plate_depth_mm: 3.0
+    screw_length_mm: 25
+    screw_thread: M6 x 1
+    sleeve_bore_mm: 20.4
+    sleeve_floor_mm: 7.0
+    sleeve_od_mm: 26.4
+    sliding_clearance_mm: 0.4
+    stem_length_mm: 49.0
+height: 3
+oobb_details:
+  bolt_socket_depth_mm: 4.0
+  bolt_socket_flats_mm: 10.25
+  depth: 52.0
+  height: 3
+  inner_bore_mm: 14.0
+  inner_wall_mm: 3.0
+  oobb_type: graphics_card_support
+  outer_wall_mm: 3.0
+  overhang: true
+  piece: pair
+  plate_depth_mm: 3.0
+  print_gap_mm: 10.0
+  run_scad: true
+  run_solidcraft: false
+  screw_length_mm: 25
+  sliding_clearance_mm: 0.4
+  stem_length_mm: 49.0
+  width: 3
+oobb_type: graphics_card_support
+taxonomy_1: oobb
+taxonomy_10: 3_height
+taxonomy_11: 52_depth
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: graphics_card_support
+taxonomy_7: 25_mm_screw
+taxonomy_8: pair
+taxonomy_9: 3_width
+width: 3
