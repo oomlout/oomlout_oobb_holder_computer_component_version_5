@@ -19,6 +19,11 @@ def get_nzxt_grid_adapter_plate(thing, **kwargs):
     return working_nzxt_grid.component().draw(thing, oobb, **kwargs)
 
 
+def get_fan_plate(thing, **kwargs):
+    import working_fan_plate
+    working_fan_plate.draw(thing, **kwargs)
+
+
 def drive_component(thing, **kwargs):
     """Fresh component settings avoid inherited transforms and CAD metadata."""
     overhang = kwargs.get("overhang", True)
@@ -190,6 +195,7 @@ def make_scad(**kwargs):
 
     scad_help.make_parts(**kwargs)
     make_nzxt_pair_files(**kwargs)
+    make_fan_mounting_adapter_files(**kwargs)
 
     if kwargs["navigation"]:
         oobb_style = False  
@@ -200,7 +206,7 @@ def make_scad(**kwargs):
 def make_nzxt_pair_files(**kwargs):
     parts = kwargs.get("parts", [])
     modes = kwargs.get("modes", ["true", "3dpr"])
-    part_filter = kwargs.get("filter", "")
+    part_filter = kwargs.get("part_filter", kwargs.get("filter", ""))
     for part in parts:
         if part.get("oobb_type") != "nzxt_grid_adapter_plate" or part_filter not in part["id"]:
             continue
@@ -214,8 +220,26 @@ def make_nzxt_pair_files(**kwargs):
                 oobb.opsc_make_object(f'parts/{part["id"]}/{mode}_{piece}.scad', thing["components"],
                                      mode=mode, save_type="none", overwrite=True)
 
+
+def make_fan_mounting_adapter_files(**kwargs):
+    parts = kwargs.get("parts", [])
+    modes = kwargs.get("modes", ["true", "3dpr"])
+    part_filter = kwargs.get("filter", "")
+    import working_fan_plate
+
+    for part in parts:
+        if part.get("oobb_type") != "fan_plate" or part_filter not in part["id"]:
+            continue
+        thing = oobb.get_default_thing(type="fan_mounting_adapters")
+        working_fan_plate.draw_mounting_adapters(thing, **part["kwargs"])
+        for mode in modes:
+            oobb.opsc_make_object(f'parts/{part["id"]}/{mode}_mounting_adapters.scad', thing["components"],
+                                 mode=mode, save_type="none", overwrite=True)
+
+
 def get_parts(kwargs, oomp_mode):
     import working_cad
+    part_filter = kwargs.get("part_filter", "")
     parts = []    
 
     #load parts from parts/folder/working.yaml
@@ -224,6 +248,8 @@ def get_parts(kwargs, oomp_mode):
         return parts
 
     for folder in os.listdir(parts_directory):
+        if part_filter not in folder:
+            continue
         folder_path = os.path.join(parts_directory, folder)
         if not os.path.isdir(folder_path):
             continue

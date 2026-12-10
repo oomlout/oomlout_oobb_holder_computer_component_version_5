@@ -1,0 +1,37 @@
+# Dimensions from oomp_computer_version_5. Refresh with python working_populate_fan_plate.py.
+computer_component_fan_120_mm:
+  hole_diameter_mm: 4.3
+  hole_pitch_mm: 105
+  opening_diameter_mm: 114
+  size_mm: 120
+  thickness_mm: 25
+computer_component_fan_140_mm:
+  hole_diameter_mm: 4.3
+  hole_pitch_mm: 124.5
+  opening_diameter_mm: 134
+  size_mm: 140
+  thickness_mm: 25
+computer_component_fan_40_mm:
+  hole_diameter_mm: 4.3
+  hole_pitch_mm: 32
+  opening_diameter_mm: 36
+  size_mm: 40
+  thickness_mm: 10
+computer_component_fan_60_mm:
+  hole_diameter_mm: 4.3
+  hole_pitch_mm: 50
+  opening_diameter_mm: 55
+  size_mm: 60
+  thickness_mm: 25
+computer_component_fan_80_mm:
+  hole_diameter_mm: 4.3
+  hole_pitch_mm: 71.5
+  opening_diameter_mm: 74
+  size_mm: 80
+  thickness_mm: 25
+computer_component_fan_92_mm:
+  hole_diameter_mm: 4.3
+  hole_pitch_mm: 82.5
+  opening_diameter_mm: 86
+  size_mm: 92
+  thickness_mm: 25

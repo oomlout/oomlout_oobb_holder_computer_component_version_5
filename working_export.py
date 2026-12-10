@@ -26,7 +26,9 @@ def main(**kwargs):
     for path in sorted(parts_root.glob("*/working.yaml")):
         part = yaml.safe_load(path.read_text(encoding="utf-8"))
         part_type = part.get("oobb_type")
-        if part_filter not in path.parent.name or part_type not in ("drive_tray", "drive_adapter", "nzxt_grid_adapter_plate", "graphics_card_support"):
+        if part_filter not in path.parent.name or part_type not in (
+            "drive_tray", "drive_adapter", "nzxt_grid_adapter_plate", "graphics_card_support", "fan_plate"
+        ):
             continue
         gpu_pair = part_type == "graphics_card_support" and part["oobb_details"].get("piece") == "pair"
         expected_bodies = 2 if gpu_pair else 1
@@ -55,6 +57,20 @@ def main(**kwargs):
             }
             ddict_records.append(record)
             print(f"Exported and checked {stl}", flush=True)
+            if part_type == "fan_plate":
+                kit_scad = path.parent / f"{mode}_mounting_adapters.scad"
+                kit_stl = kit_scad.with_suffix(".stl")
+                result = subprocess.run([openscad, "--export-format", "binstl", "-o", str(kit_stl), str(kit_scad)],
+                                        capture_output=True, text=True, timeout=300)
+                if result.returncode or not kit_stl.is_file():
+                    raise RuntimeError(f"OpenSCAD failed for {kit_scad}: {result.stderr}")
+                kit_mesh = trimesh.load_mesh(kit_stl)
+                kit_bodies = kit_mesh.split()
+                if not kit_mesh.is_watertight or len(kit_bodies) != 8 or any(body.volume <= 0 for body in kit_bodies):
+                    raise ValueError(f"Expected four countersunk and four nut adapters in {kit_stl}")
+                record["mounting_adapters_body_count"] = len(kit_bodies)
+                record["mounting_adapters_stl_sha256"] = hashlib.sha256(kit_stl.read_bytes()).hexdigest()
+                print(f"Exported and checked {kit_stl}", flush=True)
             if part_type == "nzxt_grid_adapter_plate":
                 for piece in ("pair", "base", "face"):
                     extra_scad = path.parent / f"{mode}_{piece}.scad"
@@ -101,6 +117,11 @@ def main(**kwargs):
             draw.text((35, 845), "OOBB teal PLA | AI-generated CAD illustration. Errors possible.", font=font, fill="#616966")
             sheet.save(parts_root / job["key"] / "3dpr.png")
     report = parts_root / "build.json"
+    if part_filter and report.is_file():
+        records = {(record["part_id"], record["mode"]): record
+                   for record in json.loads(report.read_text(encoding="utf-8"))}
+        records.update({(record["part_id"], record["mode"]): record for record in ddict_records})
+        ddict_records = list(records.values())
     report.write_text(json.dumps(ddict_records, indent=2) + "\n", encoding="utf-8")
     drive_records = [record for record in ddict_records if "hard_drive" in record["part_id"]]
     (parts_root / "drive_build.json").write_text(json.dumps(drive_records, indent=2) + "\n", encoding="utf-8")

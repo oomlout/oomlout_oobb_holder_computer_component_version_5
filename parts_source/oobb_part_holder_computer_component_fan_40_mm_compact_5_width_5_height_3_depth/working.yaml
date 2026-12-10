@@ -1,0 +1,40 @@
+depth: 3.0
+display_name: 40 mm fan plate, compact, 5 × 5 OOBB
+fan_oomp_id: computer_component_fan_40_mm
+fan_screw_reference: https://media.startech.com/cms/pdfs/fanscrew_datasheet.pdf
+height: 5
+oobb_details:
+  depth: 3.0
+  fan:
+    hole_diameter_mm: 4.3
+    hole_pitch_mm: 32
+    opening_diameter_mm: 36
+    size_mm: 40
+    thickness_mm: 10
+  fan_screw_hole_diameter_mm: 5.5
+  height: 5
+  m6_head_clearance_mm: 6.5
+  min_web_mm: 1.6
+  oobb_type: fan_plate
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  variant: compact
+  width: 5
+oobb_type: fan_plate
+taxonomy_1: oobb
+taxonomy_10: 5_height
+taxonomy_11: 3_depth
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: fan
+taxonomy_7: 40_mm
+taxonomy_8: compact
+taxonomy_9: 5_width
+width: 5

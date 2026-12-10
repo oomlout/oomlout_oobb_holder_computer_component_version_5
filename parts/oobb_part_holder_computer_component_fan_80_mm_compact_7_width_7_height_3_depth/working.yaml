@@ -1,0 +1,280 @@
+bip_39_2_word_array:
+- page
+- flee
+bip_39_2_word_no_space: pageflee
+bip_39_2_word_space: page flee
+bip_39_2_word_underscore: page_flee
+bip_39_3_word_array:
+- page
+- flee
+- hover
+bip_39_3_word_no_space: pagefleehover
+bip_39_3_word_space: page flee hover
+bip_39_3_word_underscore: page_flee_hover
+bip_39_full_array:
+- page
+- flee
+- hover
+- cute
+- thunder
+- option
+- elite
+- frog
+- giant
+- season
+- balance
+- salmon
+bip_39_full_no_space: pagefleehovercutethunderoptionelitefroggiantseasonbalancesalmon
+bip_39_full_space: page flee hover cute thunder option elite frog giant season balance
+  salmon
+bip_39_full_underscore: page_flee_hover_cute_thunder_option_elite_frog_giant_season_balance_salmon
+depth: 3.0
+directory: parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+display_name: "80 mm fan plate, compact, 7 \xD7 7 OOBB"
+fan_oomp_id: computer_component_fan_80_mm
+fan_screw_reference: https://media.startech.com/cms/pdfs/fanscrew_datasheet.pdf
+height: 7
+id: oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+id_no_class: oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+id_no_size: oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+id_no_type: oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+id_oobb: oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+kwargs:
+  depth: 3.0
+  fan:
+    hole_diameter_mm: 4.3
+    hole_pitch_mm: 71.5
+    opening_diameter_mm: 74
+    size_mm: 80
+    thickness_mm: 25
+  fan_screw_hole_diameter_mm: 5.5
+  filter: ''
+  height: 7
+  m6_head_clearance_mm: 6.5
+  min_web_mm: 1.6
+  modes:
+  - 'true'
+  - 3dpr
+  navigation: false
+  oomp_mode: project
+  oomp_run: true
+  overhang: true
+  overwrite: true
+  part_filter: _component_fan_
+  render_previews: false
+  typ: all
+  variant: compact
+  width: 7
+  write_documentation: false
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+md5: 9eeb19b99b5e19375202e961b84446df
+md5_10: 9eeb19b99b
+md5_10_upper: 9EEB19B99B
+md5_5: 9eeb1
+md5_5_upper: 9EEB1
+md5_6: 9eeb19
+md5_6_alpha: '67861'
+md5_6_alpha_upper: '67861'
+md5_6_upper: 9EEB19
+name: Oobb Part Holder Computer Component Fan 80 Mm Compact 7 Width 7 Height 3 Depth
+name_no_class: Oobb Part Holder Computer Component Fan 80 Mm Compact 7 Width 7 Height
+  3 Depth
+name_no_size: Oobb Part Holder Computer Component Fan 80 Mm Compact 7 Width 7 Height
+  3 Depth
+name_no_type: Oobb Part Holder Computer Component Fan 80 Mm Compact 7 Width 7 Height
+  3 Depth
+name_proper: "80 mm fan plate, compact, 7 \xD7 7 OOBB"
+oobb_details:
+  depth: 3.0
+  fan:
+    hole_diameter_mm: 4.3
+    hole_pitch_mm: 71.5
+    opening_diameter_mm: 74
+    size_mm: 80
+    thickness_mm: 25
+  fan_screw_hole_diameter_mm: 5.5
+  height: 7
+  m6_head_clearance_mm: 6.5
+  min_web_mm: 1.6
+  oobb_type: fan_plate
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  variant: compact
+  width: 7
+oobb_name: fan_plate
+oobb_type: fan_plate
+oomp_key: oomp_oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+project_name: C:\gh\oomlout_oobb_holder_computer_component_version_5
+taxonomy_1: oobb
+taxonomy_10: 7_height
+taxonomy_10_capital: 7 Height
+taxonomy_10_first_letter: '7'
+taxonomy_10_first_letter_upper: '7'
+taxonomy_10_length_1: '7'
+taxonomy_10_length_2: '7_'
+taxonomy_10_length_3: 7_h
+taxonomy_10_length_4: 7_he
+taxonomy_10_length_5: 7_hei
+taxonomy_10_upper: 7_HEIGHT
+taxonomy_10_upper_length_1: '7'
+taxonomy_10_upper_length_2: '7_'
+taxonomy_10_upper_length_3: 7_H
+taxonomy_10_upper_length_4: 7_HE
+taxonomy_10_upper_length_5: 7_HEI
+taxonomy_11: 3_depth
+taxonomy_11_capital: 3 Depth
+taxonomy_11_first_letter: '3'
+taxonomy_11_first_letter_upper: '3'
+taxonomy_11_length_1: '3'
+taxonomy_11_length_2: '3_'
+taxonomy_11_length_3: 3_d
+taxonomy_11_length_4: 3_de
+taxonomy_11_length_5: 3_dep
+taxonomy_11_upper: 3_DEPTH
+taxonomy_11_upper_length_1: '3'
+taxonomy_11_upper_length_2: '3_'
+taxonomy_11_upper_length_3: 3_D
+taxonomy_11_upper_length_4: 3_DE
+taxonomy_11_upper_length_5: 3_DEP
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: holder
+taxonomy_3_capital: Holder
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ho
+taxonomy_3_length_3: hol
+taxonomy_3_length_4: hold
+taxonomy_3_length_5: holde
+taxonomy_3_upper: HOLDER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HO
+taxonomy_3_upper_length_3: HOL
+taxonomy_3_upper_length_4: HOLD
+taxonomy_3_upper_length_5: HOLDE
+taxonomy_4: computer
+taxonomy_4_capital: Computer
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: com
+taxonomy_4_length_4: comp
+taxonomy_4_length_5: compu
+taxonomy_4_upper: COMPUTER
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: COM
+taxonomy_4_upper_length_4: COMP
+taxonomy_4_upper_length_5: COMPU
+taxonomy_5: component
+taxonomy_5_capital: Component
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: co
+taxonomy_5_length_3: com
+taxonomy_5_length_4: comp
+taxonomy_5_length_5: compo
+taxonomy_5_upper: COMPONENT
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CO
+taxonomy_5_upper_length_3: COM
+taxonomy_5_upper_length_4: COMP
+taxonomy_5_upper_length_5: COMPO
+taxonomy_6: fan
+taxonomy_6_capital: Fan
+taxonomy_6_first_letter: f
+taxonomy_6_first_letter_upper: F
+taxonomy_6_length_1: f
+taxonomy_6_length_2: fa
+taxonomy_6_length_3: fan
+taxonomy_6_length_4: fan
+taxonomy_6_length_5: fan
+taxonomy_6_upper: FAN
+taxonomy_6_upper_length_1: F
+taxonomy_6_upper_length_2: FA
+taxonomy_6_upper_length_3: FAN
+taxonomy_6_upper_length_4: FAN
+taxonomy_6_upper_length_5: FAN
+taxonomy_7: 80_mm
+taxonomy_7_capital: 80 mm
+taxonomy_7_first_letter: '8'
+taxonomy_7_first_letter_upper: '8'
+taxonomy_7_length_1: '8'
+taxonomy_7_length_2: '80'
+taxonomy_7_length_3: '80_'
+taxonomy_7_length_4: 80_m
+taxonomy_7_length_5: 80_mm
+taxonomy_7_upper: 80_MM
+taxonomy_7_upper_length_1: '8'
+taxonomy_7_upper_length_2: '80'
+taxonomy_7_upper_length_3: '80_'
+taxonomy_7_upper_length_4: 80_M
+taxonomy_7_upper_length_5: 80_MM
+taxonomy_8: compact
+taxonomy_8_capital: Compact
+taxonomy_8_first_letter: c
+taxonomy_8_first_letter_upper: C
+taxonomy_8_length_1: c
+taxonomy_8_length_2: co
+taxonomy_8_length_3: com
+taxonomy_8_length_4: comp
+taxonomy_8_length_5: compa
+taxonomy_8_upper: COMPACT
+taxonomy_8_upper_length_1: C
+taxonomy_8_upper_length_2: CO
+taxonomy_8_upper_length_3: COM
+taxonomy_8_upper_length_4: COMP
+taxonomy_8_upper_length_5: COMPA
+taxonomy_9: 7_width
+taxonomy_9_capital: 7 Width
+taxonomy_9_first_letter: '7'
+taxonomy_9_first_letter_upper: '7'
+taxonomy_9_length_1: '7'
+taxonomy_9_length_2: '7_'
+taxonomy_9_length_3: 7_w
+taxonomy_9_length_4: 7_wi
+taxonomy_9_length_5: 7_wid
+taxonomy_9_upper: 7_WIDTH
+taxonomy_9_upper_length_1: '7'
+taxonomy_9_upper_length_2: '7_'
+taxonomy_9_upper_length_3: 7_W
+taxonomy_9_upper_length_4: 7_WI
+taxonomy_9_upper_length_5: 7_WID
+width: 7
