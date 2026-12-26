@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth
+index: 1
+role: plate
+name: Fan plate
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/bx0fbx_1
+  bip: https://oom.lt/bip/anchor_ten_tag_cheese_1
+  md5: https://oom.lt/md5/087bdf_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth_1

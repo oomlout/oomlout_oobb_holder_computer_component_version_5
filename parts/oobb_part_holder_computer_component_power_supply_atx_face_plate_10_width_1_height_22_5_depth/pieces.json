@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth",
+    "index": 1,
+    "role": "power_supply_face_plate",
+    "name": "Power supply face plate",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6cwabs_1",
+      "bip": "https://oom.lt/bip/pepper_phone_suggest_front_1",
+      "md5": "https://oom.lt/md5/a2f473_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth_1"
+    }
+  }
+]

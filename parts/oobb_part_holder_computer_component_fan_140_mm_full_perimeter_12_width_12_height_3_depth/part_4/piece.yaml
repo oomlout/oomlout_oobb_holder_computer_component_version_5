@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth
+index: 4
+role: countersunk_3
+name: Countersunk insert 3
+folder: part_4
+plate: 1
+links:
+  a: https://oom.lt/a/60g1yq_4
+  bip: https://oom.lt/bip/old_riot_nerve_grant_4
+  md5: https://oom.lt/md5/9a1746_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_4

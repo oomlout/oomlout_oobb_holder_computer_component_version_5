@@ -1,0 +1,129 @@
+oobb_type: drive_tray
+width: 9
+height: 10
+depth: 40.11
+extra: 3_5_inch
+drive_oomp_id: computer_component_hard_drive_3_5_inch
+display_name: 3.5-inch drive tray with OOBB side flanges
+drive: &id001
+  oomp_id: computer_component_hard_drive_3_5_inch
+  width_mm: 101.6
+  length_mm: 147.0
+  height_mm: 26.11
+  width_max_mm: 101.85
+  length_max_mm: 147.0
+  bottom_x_mm:
+  - -47.625
+  - 47.625
+  bottom_y_from_rear_mm:
+  - 41.28
+  - 85.73
+  side_y_from_rear_mm:
+  - 28.5
+  - 70.11
+  - 130.1
+  side_z_mm: 6.35
+  screw: unc_6_32
+  thread: 6-32 UNC
+  countersink_source_url: https://www.pencomsf.com/site/assets/product-catalogs/screws/screws-catalog.pdf#page=23
+  max_penetration_mm: 3.8
+  source_url: https://www.seagate.com/www-content/product-content/video_3_5_pipeline-fam/pipeline-hd/video-3-5-hdd/en-us/docs/100805921a.pdf
+  source_detail: 100805921 Rev A, Figure 2, printed p.22 (PDF p.23). Four-hole legacy
+    bottom pattern; not a universal high-capacity-drive pattern.
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: hard_drive
+taxonomy_7: 3_5_inch
+taxonomy_8: 9_width
+taxonomy_9: 10_height
+taxonomy_10: 40_11_depth
+oobb_details:
+  oobb_type: drive_tray
+  width: 9
+  height: 10
+  depth: 40.11
+  base_depth_mm: 3.0
+  drive: *id001
+  clearance_mm: 1.0
+  pad_height_mm: 1.0
+  wall_mm: 3.0
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  stack_air_gap_mm: 10.0
+  printed_pieces:
+  - index: 1
+    role: drive_tray
+    name: Drive tray
+    source: 3dpr
+    plate: 1
+cut_stock: false
+assembly_required: true
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+guide:
+  hardware:
+    drive:
+      name: 3.5 inch drive
+      id: computer_component_hard_drive_3_5_inch
+      repo: oomp_computer_version_5
+      quantity: 1
+      extension: .stl
+      material: black
+    screw:
+      name: '#6-32 × 6 mm flat head'
+      id: hardware_computer_screw_flat_head_philips_metal_number_6_32_unc_6_mm_length
+      repo: oomp_hardware_screw_version_5
+      quantity: 4
+      extension: .glb
+      material: steel
+  steps:
+  - title: Prepare the holder
+    action: Clear the four countersinks and check the support pads. Keep the cable
+      end open.
+    add:
+    - drive_tray
+    move: {}
+  - title: Align the drive
+    action: Seat the drive on the four raised pads. Match the underside pattern before
+      inserting screws. The black block shows the reference envelope.
+    add:
+    - drive
+    move:
+      drive:
+      - 0
+      - 0
+      - 32
+  - title: Fit the drive screws
+    action: 'Insert four #6-32 × 6 mm flat head screws from below. Confirm the actual
+      thread depth and check the cable opening before tightening.'
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    move:
+      screw_1:
+      - 0
+      - 0
+      - -20
+      screw_2:
+      - 0
+      - 0
+      - -20
+      screw_3:
+      - 0
+      - 0
+      - -20
+      screw_4:
+      - 0
+      - 0
+      - -20
+    eye:
+    - 1.1
+    - -1.55
+    - -2
+  title: 3.5-inch drive tray
+  subtitle: Four underside fasteners / SATA edge at the rear

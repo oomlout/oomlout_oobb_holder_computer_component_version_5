@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth
+index: 1
+role: plate
+name: Fan plate
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/60g1yq_1
+  bip: https://oom.lt/bip/old_riot_nerve_grant_1
+  md5: https://oom.lt/md5/9a1746_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_1

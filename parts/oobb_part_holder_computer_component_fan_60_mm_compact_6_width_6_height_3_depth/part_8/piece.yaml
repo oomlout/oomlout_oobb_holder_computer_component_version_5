@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth
+index: 8
+role: socket_3
+name: Socket insert 3
+folder: part_8
+plate: 1
+links:
+  a: https://oom.lt/a/6681fq_8
+  bip: https://oom.lt/bip/owner_pave_taste_south_8
+  md5: https://oom.lt/md5/9e3433_8
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth_8

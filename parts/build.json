@@ -1,5 +1,31 @@
 [
   {
+    "part_id": "oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff",
+    "mode": "true",
+    "extent_mm": [
+      119.0,
+      21.080001831054688,
+      119.5199966430664
+    ],
+    "volume_mm3": 33945.71945160849,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "ac129c9e9b1490fdb855faf0f2d15173230acf404ed0ae3342530d9b596588a6"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff",
+    "mode": "3dpr",
+    "extent_mm": [
+      119.0,
+      119.5199966430664,
+      21.079999923706055
+    ],
+    "volume_mm3": 33769.47124077409,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "c3e72b25f923ed93076e18de008580ff28f1d23782031fd33a4192c2dda3f67c"
+  },
+  {
     "part_id": "oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth",
     "mode": "true",
     "extent_mm": [
@@ -76,6 +102,366 @@
     "watertight": true,
     "body_count": 1,
     "stl_sha256": "a426b0743ff60c59d971144e2bf3dbad2e7a4ccdc95b49fb28c2bf6bd5ac3121"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      149.0,
+      148.97238159179688,
+      3.0
+    ],
+    "volume_mm3": 31832.49362622792,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "62fe9f77ae94575710d5ddd9613c7cbbbd215430642d89f3734eef2a08a5baf3",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      149.0,
+      186.7775115966797,
+      6.0
+    ],
+    "volume_mm3": 32715.434039355092,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "c7c91cd4047fe43fe5450384469277a0b4544396226bb6d5c1310d4c7aafd4a5",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      164.0,
+      163.97238159179688,
+      3.0
+    ],
+    "volume_mm3": 43970.45292653801,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "dd493d836f4a36598a8bb575824efbd2488b4f004f35f18f35e64914bf4e81e8",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      164.0,
+      201.7775115966797,
+      6.0
+    ],
+    "volume_mm3": 44087.38819274533,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "737efb78b2f25c547c6e490982d75a2f0ea04ceaf515fd4a1a18395f5d4d3910",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      164.0,
+      163.97238159179688,
+      3.0
+    ],
+    "volume_mm3": 33837.259979679286,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "ea59706abd843c9175d9020b3761d0ab86eaf3b7e8ec8e2eb96b8d9120173ac8",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      164.0,
+      201.7775115966797,
+      6.0
+    ],
+    "volume_mm3": 34624.2264869631,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "6a3e3f8ee643e10ed18719b8a30dcd37dfc395aaa81f3698273ec04d35924b78",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      179.0,
+      178.97238159179688,
+      3.0
+    ],
+    "volume_mm3": 47156.01966821323,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "1a199cc0a9f872b545c46c9b30d3159ee80f16a52c03300cddaf17dcaeed974c",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      179.0,
+      216.7775115966797,
+      6.0
+    ],
+    "volume_mm3": 47102.53300888109,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "054be638165ed1646a48f254f72fd6b0a8cb2b53d1cf0ccb9d14279b63f54aa5",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      74.0,
+      73.97237396240234,
+      3.0
+    ],
+    "volume_mm3": 10766.081303368142,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "be338f8e60b12a3caa3ac70a90da116c912f375820f07690ae59ad841907b008",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      74.0,
+      111.77750778198242,
+      6.0
+    ],
+    "volume_mm3": 11905.548140529978,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "d0cb58bf327b796ecc3a5a634a5e4ce89444dc89f3b231415fe6ad30a512dc66",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      89.0,
+      88.97237396240234,
+      3.0
+    ],
+    "volume_mm3": 17000.039149305037,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "9e8de56a27a0cbfb1057fcb2dd116077de59a3392f61d891ea9ad121329af140",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      89.0,
+      126.77750778198242,
+      6.0
+    ],
+    "volume_mm3": 17745.73971289907,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "dface362b5995bded34fa479d3819b56577d1c49bcdb5c7c1db304c839471f23",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      89.0,
+      88.97237396240234,
+      3.0
+    ],
+    "volume_mm3": 14121.291450825169,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "3e580afc9c89d700ba2a4334be3301ef43979baef11e09fcb5b1c83776358740",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      89.0,
+      126.77750778198242,
+      6.0
+    ],
+    "volume_mm3": 15388.128017178271,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "c690acc9a51ce53505965f12c939d9dc4850b971f8d1f671c989cb5a816b62f2",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      104.0,
+      103.97237396240234,
+      3.0
+    ],
+    "volume_mm3": 21536.04973214364,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "3112ccaabe7f418a2572917640da5767f15106c5e3e5f3116ee09f9247f9fe0c",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      104.0,
+      141.77750778198242,
+      6.0
+    ],
+    "volume_mm3": 22334.67212444464,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "a135261038b2ac97ffff0ffac04b7e010726327721d2fed68564523d8841a8f4",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      104.0,
+      103.97237396240234,
+      3.0
+    ],
+    "volume_mm3": 16622.203226923004,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "9d8d52d4fe1acd5ddeb4fb56c62db6f58a290170dabdc083158b40a5a0a34794",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      104.0,
+      141.77750778198242,
+      6.0
+    ],
+    "volume_mm3": 17793.065885738164,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "98211e6c6da4bbd921c415065d3ef2f3eb2617160158c6de3d30b211a2b6c95e",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      119.0,
+      118.97237396240234,
+      3.0
+    ],
+    "volume_mm3": 25217.761693619115,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "0ef221248caef70f6f5510a68de07fca09b0161c6539f0fb0ac435f66c8cd800",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      119.0,
+      156.77750778198242,
+      6.0
+    ],
+    "volume_mm3": 25845.961715562207,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "dddc4e9c4013dffe053335974d35f0368cac1e5c1df1d831df16d5d129f03700",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      119.0,
+      118.97237396240234,
+      3.0
+    ],
+    "volume_mm3": 21720.96443818769,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "6a5b391cb60cd4a0a32b2de0e2e62032b7a18c3d7c7b22b45608477f0d6c9ef6",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      119.0,
+      156.77750778198242,
+      6.0
+    ],
+    "volume_mm3": 22795.852835110578,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "b904d2e49d65908655b7b361f3740bb29e21878a1311a10ab78bbc386fefce68",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth",
+    "mode": "true",
+    "extent_mm": [
+      134.0,
+      133.97238159179688,
+      3.0
+    ],
+    "volume_mm3": 31497.325985859305,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "94ea87f0d9614c95ed5d0344f24e6c0deb23c2ef8be6e4ebaa9054c380060656",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "50d4a8df264a3c749bf86e60761a4e62bbe46660da808017d5671b56ca19a768"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      134.0,
+      171.7775115966797,
+      6.0
+    ],
+    "volume_mm3": 31955.103819361917,
+    "watertight": true,
+    "body_count": 13,
+    "stl_sha256": "69942948120b686f4d27ecb38bf834820ebb9a5b3cb1c815ea4b9268b4d5a6f1",
+    "mounting_adapters_body_count": 12,
+    "mounting_adapters_stl_sha256": "a76f4817086a21d59b0a78e5ce1eae44e98d49f63135c154e55b2f7e752adc8e"
   },
   {
     "part_id": "oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth",
@@ -208,364 +594,124 @@
     "stl_sha256": "f75fee5927cd6029508d342b8614abbce15d2d2cc3a50a7a681ab69b6c54d2b9"
   },
   {
-    "part_id": "oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth",
+    "part_id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth",
     "mode": "true",
     "extent_mm": [
-      149.0,
-      148.97238159179688,
-      3.0
+      373.0,
+      312.9723815917969,
+      10.0
     ],
-    "volume_mm3": 31832.49362622792,
+    "volume_mm3": 298040.64231493796,
     "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "62fe9f77ae94575710d5ddd9613c7cbbbd215430642d89f3734eef2a08a5baf3",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
+    "body_count": 4,
+    "stl_sha256": "f234e985ffbf249cbb35f42b3f1802453b8435e96f4dfb94a7e21d74b7352d0b",
+    "exports": {
+      "assembled": {
+        "extent_mm": [
+          329.0,
+          269.0,
+          10.0
+        ],
+        "body_count": 4,
+        "stl_sha256": "b06b57fb262d861d22288d9a9b9f6c8dbd67c0ea04a85184d377ca67074c2de3"
+      },
+      "north_west": {
+        "extent_mm": [
+          182.5,
+          152.48619079589844,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "7d496b6f80e952bf9ff701db4c2b8a000c78794aa994ddce7fa30e0fd368a03e"
+      },
+      "north_east": {
+        "extent_mm": [
+          164.3000030517578,
+          134.3000030517578,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "96b0bdf699b32c562646ef7586422c4d6ec78fc01ab71946dd3c98613ea62fe7"
+      },
+      "south_west": {
+        "extent_mm": [
+          164.3000030517578,
+          134.3000030517578,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "1e0f0de80e1b66f9cbe62f3ada175bffe7f91a5851360de41e6fdc6d5935baad"
+      },
+      "south_east": {
+        "extent_mm": [
+          182.5,
+          152.48619079589844,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "94aa865a37a705027d9e5e47d06ea57cbf343c41dc5a39ffdf26ee8e676d9513"
+      }
+    }
   },
   {
-    "part_id": "oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth",
+    "part_id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth",
     "mode": "3dpr",
     "extent_mm": [
-      149.0,
-      174.7775115966797,
-      6.0
+      373.0,
+      312.9723815917969,
+      10.0
     ],
-    "volume_mm3": 32360.80758758866,
+    "volume_mm3": 290576.8831360335,
     "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "d0f74a30701c2517a7fdce4fcf82d1e080c5b9a914cdd582bd213b195f7770da",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      164.0,
-      163.97238159179688,
-      3.0
-    ],
-    "volume_mm3": 43970.45292653801,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "dd493d836f4a36598a8bb575824efbd2488b4f004f35f18f35e64914bf4e81e8",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      164.0,
-      189.7775115966797,
-      6.0
-    ],
-    "volume_mm3": 43732.761740978916,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "35a2d26ea5d2f5b7fe814e94438688b5305618d1873b678c5f4b41d992d63a6d",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      164.0,
-      163.97238159179688,
-      3.0
-    ],
-    "volume_mm3": 33837.259979679286,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "ea59706abd843c9175d9020b3761d0ab86eaf3b7e8ec8e2eb96b8d9120173ac8",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      164.0,
-      189.7775115966797,
-      6.0
-    ],
-    "volume_mm3": 34269.60003519667,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "055d77fe4254e53bc3c912289f7bb9400f9acc4f143e3d99aba25bff45c83ed9",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      179.0,
-      178.97238159179688,
-      3.0
-    ],
-    "volume_mm3": 47156.01966821323,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "1a199cc0a9f872b545c46c9b30d3159ee80f16a52c03300cddaf17dcaeed974c",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      179.0,
-      204.7775115966797,
-      6.0
-    ],
-    "volume_mm3": 46747.90655711465,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "b6e571f2fb9654218b32f32ecfc496c9fcfcbfec7337b65425c7f4dc12eb9936",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      74.0,
-      73.97237396240234,
-      3.0
-    ],
-    "volume_mm3": 10766.081303368142,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "be338f8e60b12a3caa3ac70a90da116c912f375820f07690ae59ad841907b008",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      74.0,
-      99.77750396728516,
-      6.0
-    ],
-    "volume_mm3": 11550.92200077576,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "a83a253ff9032804cc5af27c6196326e0889716421129330417cfcc6b07762a2",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      89.0,
-      88.97237396240234,
-      3.0
-    ],
-    "volume_mm3": 17000.039149305037,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "9e8de56a27a0cbfb1057fcb2dd116077de59a3392f61d891ea9ad121329af140",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      89.0,
-      114.77750778198242,
-      6.0
-    ],
-    "volume_mm3": 17391.113706835178,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "c52fadf83743b91d3a7a13ab39395e1e9c439f7f2adff838d78c8e4f80d7a940",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      89.0,
-      88.97237396240234,
-      3.0
-    ],
-    "volume_mm3": 14121.291450825169,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "3e580afc9c89d700ba2a4334be3301ef43979baef11e09fcb5b1c83776358740",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      89.0,
-      114.77750778198242,
-      6.0
-    ],
-    "volume_mm3": 15033.502011114375,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "880c7d2cdfed383b4d8e0e7bebcfe0e7adcce3a2e48a9555a33f79b3cba110ad",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      104.0,
-      103.97237396240234,
-      3.0
-    ],
-    "volume_mm3": 21536.04973214364,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "3112ccaabe7f418a2572917640da5767f15106c5e3e5f3116ee09f9247f9fe0c",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      104.0,
-      129.77750778198242,
-      6.0
-    ],
-    "volume_mm3": 21980.045672678218,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "91781bb2a8464de6d4daa7e7705602d2785e9c7cf00dbeb32997682208b2a816",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      104.0,
-      103.97237396240234,
-      3.0
-    ],
-    "volume_mm3": 16622.203226923004,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "9d8d52d4fe1acd5ddeb4fb56c62db6f58a290170dabdc083158b40a5a0a34794",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      104.0,
-      129.77750778198242,
-      6.0
-    ],
-    "volume_mm3": 17438.439433971736,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "569a1c5aee0eea46bbac84707f317f5ff3d5ff8876bb7088518e1441cc9bfcce",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      119.0,
-      118.97237396240234,
-      3.0
-    ],
-    "volume_mm3": 25217.761693619115,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "0ef221248caef70f6f5510a68de07fca09b0161c6539f0fb0ac435f66c8cd800",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      119.0,
-      144.77750778198242,
-      6.0
-    ],
-    "volume_mm3": 25491.335263795772,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "a57aafef8d83eadd7fc449e75c618c2a0fe36ad3385b0376e3abf13fc67d0222",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      119.0,
-      118.97237396240234,
-      3.0
-    ],
-    "volume_mm3": 21720.96443818769,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "6a5b391cb60cd4a0a32b2de0e2e62032b7a18c3d7c7b22b45608477f0d6c9ef6",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      119.0,
-      144.77750778198242,
-      6.0
-    ],
-    "volume_mm3": 22441.22638334415,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "44f2029ba64bb7669b0dcf003ab5b38f49b8bf4e5901c9134536f0db2258fec2",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth",
-    "mode": "true",
-    "extent_mm": [
-      134.0,
-      133.97238159179688,
-      3.0
-    ],
-    "volume_mm3": 31497.325985859305,
-    "watertight": true,
-    "body_count": 1,
-    "stl_sha256": "94ea87f0d9614c95ed5d0344f24e6c0deb23c2ef8be6e4ebaa9054c380060656",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "2665b0ff8bdb3573265b34cec3f3762638b6288ca5379419f76f7836ec2c1086"
-  },
-  {
-    "part_id": "oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth",
-    "mode": "3dpr",
-    "extent_mm": [
-      134.0,
-      159.7775115966797,
-      6.0
-    ],
-    "volume_mm3": 31600.47736759549,
-    "watertight": true,
-    "body_count": 9,
-    "stl_sha256": "fc2b8a2f881211ff53cf51a58f46b159bb5e395d05a107a0e10f6b1c9c0ed5c8",
-    "mounting_adapters_body_count": 8,
-    "mounting_adapters_stl_sha256": "9cc9a37e0bc35b18b4b3a0e028639cff0fc61a8e12092155fb19af682da5c623"
+    "body_count": 4,
+    "stl_sha256": "156d16e0108b5649395081661099ba62fcf74b20d64a0eebf7867d04903ab4a2",
+    "exports": {
+      "assembled": {
+        "extent_mm": [
+          329.0,
+          269.0,
+          10.0
+        ],
+        "body_count": 4,
+        "stl_sha256": "651f9b513c14969888a75ce62b19578a807fda955591cd469f27bf1003368fca"
+      },
+      "north_west": {
+        "extent_mm": [
+          182.5,
+          152.48619079589844,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "9fd21e96322270dffb8df4681639edc27b1788be033334b74db936ef4def7570"
+      },
+      "north_east": {
+        "extent_mm": [
+          164.3000030517578,
+          134.3000030517578,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "8d5fd12410d4d648a9a2faf5e5e174408827dac011cd6abaad3ce5eedf9c9a3b"
+      },
+      "south_west": {
+        "extent_mm": [
+          164.3000030517578,
+          134.3000030517578,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "a387ac311dd1249f2a6f931387b753d8f1c9ab5141206f3af92893387d9d6115"
+      },
+      "south_east": {
+        "extent_mm": [
+          182.5,
+          152.48619079589844,
+          10.0
+        ],
+        "body_count": 1,
+        "stl_sha256": "b5101bb67b2196cd519c2e80d53f782e707b6bda8f0172322bcc0c482d830d5e"
+      }
+    }
   },
   {
     "part_id": "oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth",
@@ -695,10 +841,10 @@
       312.9723815917969,
       10.0
     ],
-    "volume_mm3": 261405.6517394478,
+    "volume_mm3": 261405.65104948,
     "watertight": true,
     "body_count": 4,
-    "stl_sha256": "ab1c8d40445988030ad830795c8252cc2ac5e71f5608580e140b4360fc14ac76",
+    "stl_sha256": "57dff45218bbd3f54600f3edd6cd729aa5dce5051980145e422a07b3bf2cf57f",
     "exports": {
       "assembled": {
         "extent_mm": [
@@ -707,7 +853,7 @@
           10.0
         ],
         "body_count": 4,
-        "stl_sha256": "50512f369c21c37d7552a12a392cc439794858ae60fcb77ff8689cc7d643ec3f"
+        "stl_sha256": "24a7e1bd34bc1a825993616b355fccc4fdff018c25b09864d6716a8471eae340"
       },
       "north_west": {
         "extent_mm": [
@@ -716,7 +862,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "a7edfc9d44dc9e11df19f3a6a171688b9e24367d48e8ae8875bd82f3fe91296e"
+        "stl_sha256": "1ed076805e8cec5a817a27a5d2be0fcdb1aac2c4f1833946971ef622ca6f4d2d"
       },
       "north_east": {
         "extent_mm": [
@@ -725,7 +871,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "5c7c40db20169c29610e9a95985863db50ecd46e891e00d09e8a19a5f5f4734d"
+        "stl_sha256": "7cbf1ea60d3ee16d8fba794302675224926bded4fd3860f227484711cca49cf8"
       },
       "south_west": {
         "extent_mm": [
@@ -734,7 +880,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "bcf0bf8b96a30467c6b0f4e38d906bb2be1f71f914d428db221d85ae501fa133"
+        "stl_sha256": "ab439ec0be1f5249f5763518b1195ae2edcc84628b2ff6b33e7b3d1185e57cfa"
       },
       "south_east": {
         "extent_mm": [
@@ -743,7 +889,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "29078caca87416b0eb745ee382136188127f62d16fc33ee5c8e50d886db47d41"
+        "stl_sha256": "9b85aadfced9a9cd5a4817595d1a79e10314f1884b1f193e9d339b5ff845691b"
       }
     }
   },
@@ -755,10 +901,10 @@
       312.9723815917969,
       10.0
     ],
-    "volume_mm3": 254753.2652495938,
+    "volume_mm3": 254753.26453698205,
     "watertight": true,
     "body_count": 4,
-    "stl_sha256": "7adecf52253568acbce6870c03b68e954b28e80b2df82224547eb0d2770e75cd",
+    "stl_sha256": "84d749a2528f71c0b87d5918cf65e89c247a61ff2345b4aca4c2f198d2c53793",
     "exports": {
       "assembled": {
         "extent_mm": [
@@ -767,7 +913,7 @@
           10.0
         ],
         "body_count": 4,
-        "stl_sha256": "3fe0780468dbbe014f5fb8612e674da966fbb4215443192c7005c29d3e75b389"
+        "stl_sha256": "a227c83bea8ecc378c0215dc135c9a4568a5841a92e1a7714e01f7e54a766ba6"
       },
       "north_west": {
         "extent_mm": [
@@ -776,7 +922,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "a14e08e3bf68638a4acb035d09a8b78ca687447d1b4fee504af136eed412503d"
+        "stl_sha256": "a06b2c4591c5b2f1ef14ec2dbf3dca783f15390b7ed01910f2b4419e589ac4b2"
       },
       "north_east": {
         "extent_mm": [
@@ -785,7 +931,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "e84be9ce130cdb1907f30da578a1cd6d346a22ff73ec52559354b1ff380af2b0"
+        "stl_sha256": "2603d0ed0462fcea66651cd5cdf4d76c8d22241ceb71c0b4fb2e5f740f518628"
       },
       "south_west": {
         "extent_mm": [
@@ -794,7 +940,7 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "dc6e3c30fa915690b436b71b214b62deba9ebe175ee14b1075213923cd955ce9"
+        "stl_sha256": "3eb919ec24070408a5894d22417fb45327df1463e1f739daec4faea339cd7542"
       },
       "south_east": {
         "extent_mm": [
@@ -803,34 +949,60 @@
           10.0
         ],
         "body_count": 1,
-        "stl_sha256": "aeff62c500b85d00693223044f46b56f754d56c00786df735ab30b27b5ec980a"
+        "stl_sha256": "669bc3efb3032ed98b9976c57644ce4a7753e5b0a555057d2872126de3fbe927"
       }
     }
   },
   {
-    "part_id": "oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff",
+    "part_id": "oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth",
     "mode": "true",
     "extent_mm": [
-      119.0,
-      21.080001831054688,
-      119.5199966430664
+      150.0,
+      22.5,
+      101.0
     ],
-    "volume_mm3": 33945.71945160849,
+    "volume_mm3": 44074.43053716937,
     "watertight": true,
     "body_count": 1,
-    "stl_sha256": "ac129c9e9b1490fdb855faf0f2d15173230acf404ed0ae3342530d9b596588a6"
+    "stl_sha256": "c2474491693b06fed8528bf4f4cb4ed99e6b3d487c02a0d514b9104c9f0fe226"
   },
   {
-    "part_id": "oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff",
+    "part_id": "oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth",
     "mode": "3dpr",
     "extent_mm": [
-      119.0,
-      119.5199966430664,
-      21.079999923706055
+      150.0,
+      101.0,
+      22.5
     ],
-    "volume_mm3": 33769.47124077409,
+    "volume_mm3": 42284.60843842336,
     "watertight": true,
     "body_count": 1,
-    "stl_sha256": "c3e72b25f923ed93076e18de008580ff28f1d23782031fd33a4192c2dda3f67c"
+    "stl_sha256": "4b47d6b6efa84c600d6ab2f8192e1a9400e5f1f88bf358b19517c8fc3c06412e"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_power_supply_atx_face_plate_12_width_6_height_22_5_depth",
+    "mode": "true",
+    "extent_mm": [
+      180.0,
+      22.5,
+      101.0
+    ],
+    "volume_mm3": 93360.84719746474,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "9c4aa32eb240e62d8b995ee55188c6a08963b606a71801d3dc5f79f25e3dd1ad"
+  },
+  {
+    "part_id": "oobb_part_holder_computer_component_power_supply_atx_face_plate_12_width_6_height_22_5_depth",
+    "mode": "3dpr",
+    "extent_mm": [
+      180.0,
+      101.0,
+      22.5
+    ],
+    "volume_mm3": 89387.74023626407,
+    "watertight": true,
+    "body_count": 1,
+    "stl_sha256": "43529e24b42305c6e6968a661558e540de2ab56159030ad4feb0d17675459648"
   }
 ]

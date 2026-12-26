@@ -91,7 +91,7 @@ def draw(thing, **kwargs):
             oobb.append_full(thing, type="n", shape="oobb_hole", radius_name=size,
                              depth=cut_depth, pos=[pos[0] + x, pos[1] + y, cut_z], overhang=overhang)
 
-    # Keep the original plate centred and place the two adapter rows beyond
+    # Keep the original plate centred and place the three adapter rows beyond
     # its edge. Isolate their cuts and include the group only in the print file.
     if not math.isfinite(adapter_print_gap) or adapter_print_gap <= 0:
         raise ValueError("The plate and adapters need a positive print gap")
@@ -115,6 +115,8 @@ def draw_mounting_adapters(thing, **kwargs):
     fan_screw_hole_diameter = kwargs.get("fan_screw_hole_diameter_mm", 5.5)
     cap_diameter = kwargs.get("adapter_cap_diameter_mm", 8.8)
     front_cap_depth = kwargs.get("front_cap_depth_mm", 3.2)
+    socket_cap_diameter = kwargs.get("socket_cap_diameter_mm", 8.0)
+    socket_cap_depth = kwargs.get("socket_cap_depth_mm", 1.5)
     rear_cap_depth = kwargs.get("rear_cap_depth_mm", 4.8)
     front_pilot_clearance = kwargs.get("front_pilot_clearance_mm", 0.35)
     front_pilot_end_gap = kwargs.get("front_pilot_end_gap_mm", 0.3)
@@ -133,22 +135,30 @@ def draw_mounting_adapters(thing, **kwargs):
             or rear_pilot_radius <= rear_shaft_diameter / 2 or rear_cap_depth <= nut_pocket_depth
             or cap_radius <= max(oobb.gv("nut_radius_m3", "3dpr"),
                                  oobb.gv("screw_countersunk_radius_m3", "3dpr"))
-            or print_spacing <= cap_diameter):
+            or socket_cap_diameter <= fan_screw_hole_diameter or socket_cap_depth <= cut_overlap
+            or print_spacing <= max(cap_diameter, socket_cap_diameter)):
         raise ValueError("Fan mounting adapters need space around the screw and nut")
 
-    front_y = -print_spacing / 2
-    rear_y = print_spacing / 2
+    front_y = -print_spacing
+    socket_y = 0
+    rear_y = print_spacing
     for index in range(4):
         x = (index - 1.5) * print_spacing
-        # Print with the screw-head face on the bed and the pilot upwards.
-        oobb.append_full(thing, type="p", shape="oobb_cylinder", radius=cap_radius,
-                         depth=front_cap_depth, pos=[x, front_y, 0], zz="bottom", overhang=overhang)
-        oobb.append_full(thing, type="p", shape="oobb_cylinder", radius=front_pilot_radius,
-                         depth=front_pilot_depth + cut_overlap,
-                         pos=[x, front_y, front_cap_depth - cut_overlap], zz="bottom", overhang=overhang)
+        # Both front inserts print face down and locate in the same plate hole.
+        for y, radius, thickness in ((front_y, cap_radius, front_cap_depth),
+                                     (socket_y, socket_cap_diameter / 2, socket_cap_depth)):
+            oobb.append_full(thing, type="p", shape="oobb_cylinder", radius=radius,
+                             depth=thickness, pos=[x, y, 0], zz="bottom", overhang=overhang)
+            oobb.append_full(thing, type="p", shape="oobb_cylinder", radius=front_pilot_radius,
+                             depth=front_pilot_depth + cut_overlap,
+                             pos=[x, y, thickness - cut_overlap], zz="bottom", overhang=overhang)
         oobb.append_full(thing, type="n", shape="oobb_screw_countersunk", radius_name="m3",
                          depth=front_cap_depth + front_pilot_depth + cut_overlap,
                          pos=[x, front_y, 0], rot=[180, 0, 0], include_nut=False, overhang=overhang)
+        # The socket head bears directly on the flat flange.
+        oobb.append_full(thing, type="n", shape="oobb_hole", radius_name="m3",
+                         depth=socket_cap_depth + front_pilot_depth + 2 * cut_overlap,
+                         pos=[x, socket_y, -cut_overlap], overhang=overhang)
 
         # At the rear of the fan the small pilot locates the nut carrier.
         # Load the nut from the flat face after printing, opposite the pilot.
@@ -163,4 +173,4 @@ def draw_mounting_adapters(thing, **kwargs):
         oobb.append_full(thing, type="n", shape="oobb_hole", radius=rear_shaft_diameter / 2,
                          depth=rear_cap_depth + rear_pilot_depth + 2 * cut_overlap,
                          pos=[x, rear_y, -cut_overlap], overhang=overhang)
-    return print_spacing + cap_diameter
+    return 2 * print_spacing + cap_diameter

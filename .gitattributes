@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.3mf binary
+*.pdf binary
+*.glb binary
+*.stl binary

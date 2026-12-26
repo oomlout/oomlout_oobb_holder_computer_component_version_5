@@ -1,5 +1,9 @@
 # 2.5-inch drive tray with OOBB side flanges
 
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_computer_component_version_5/parts/oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf)
+
+[Print project](working.3mf) · [Production STL](3dpr.stl) · [OpenSCAD](3dpr.scad) · [Design definition](../../config/part_details/oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth/working.yaml) · [Build notes](README_AI.md)
+
 AI-generated CAD and instructions. Physical fit has not been tested.
 
 ## Summary
@@ -9,6 +13,28 @@ AI-generated CAD and instructions. Physical fit has not been tested.
 OOBB grid 7 x 7; outside footprint 104 x 104 mm. Clearance is 1 mm per side beyond the maximum-width envelope. Front and rear remain open.
 
 ## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | 2.5-inch drive tray with OOBB side flanges | 1 | Print one copy in its supplied orientation. |
+
+[Plate details (YAML)](plates.yaml)
+
+### Individual pieces
+
+Select a picture or name for the piece files. The printed codes depend on the external oom.lt directory. If a code does not resolve, use the name instead.
+
+| Preview | Piece | Plate | Downloads | Code |
+| --- | --- | ---: | --- | --- |
+| [<img src="part_1/3dpr.png" width="96" alt="Piece 1">](part_1/) | [1. Drive tray](part_1/) | 1 | [STL](part_1/3dpr.stl) · [SCAD](part_1/3dpr.scad) | [1ygkwn_1](https://oom.lt/a/1ygkwn_1) |
+
+### Components and fit
 
 Drive OOMP ID: [`computer_component_hard_drive_2_5_inch`](https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_hard_drive_2_5_inch/).
 
@@ -37,4 +63,32 @@ Bottom-hole X centres: [-30.86, 30.86] mm about the drive centreline. Y centres 
 
 [Mounting drawing](https://www.seagate.com/www-content/product-content/seagate-laptop-fam/barracuda_25/en-us/docs/100807728h.pdf). 100807728 Rev H, section 3.4 and Figure 6, printed p.24 (PDF p.25). 61.72 mm cross spacing also tabulated in Marathon manual A29. Generic mounting pattern; 7 mm reference envelope, not every 2.5-inch height.
 
-Regenerate from the project root with `python action_make_all.py`. Editable declarations are in `working_populate_drive.py`; sourced drive datums are in `working_drive_dimensions.py`; geometry is in `working_scad.py`. Individual nominal and print-adjusted SCAD/STL files live here. Native CAD/STEP export is disabled for these parts because the configured helper rejects the underside countersink Booleans.
+Regenerate from the project root with `python action_make_all.py`. Editable declarations are in the linked design definition; sourced drive datums are in `working_drive_dimensions.py`; geometry is in `working_scad.py`. Individual nominal and print-adjusted SCAD/STL files live here. Native CAD/STEP export is disabled for these parts because the configured helper rejects the underside countersink Booleans.
+
+## Illustrated assembly
+
+Check the [inventory](assembly/parts.csv) and clear the printed holes and pockets before fitting the hardware.
+
+### 1. Prepare the holder
+
+Clear the four countersinks and check the support pads. Keep the cable end open.
+
+[Drive tray](part_1/) ([1ygkwn_1](https://oom.lt/a/1ygkwn_1))
+
+[<img src="assembly/cards/step_01.png" width="520" alt="Step 1">](assembly/cards/step_01.png)
+
+### 2. Align the drive
+
+Seat the drive on the four raised pads. Match the underside pattern before inserting screws. The black block shows the reference envelope.
+
+[2.5 inch drive](https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_hard_drive_2_5_inch) ([tsbpmu](https://oom.lt/a/tsbpmu))
+
+[<img src="assembly/cards/step_02.png" width="520" alt="Step 2">](assembly/cards/step_02.png)
+
+### 3. Fit the drive screws
+
+Insert four M3 × 6 mm countersunk screws from below. Confirm the actual thread depth and check the cable opening before tightening.
+
+[4 × M3 × 6 mm countersunk](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length) ([61zh8r](https://oom.lt/a/61zh8r))
+
+[<img src="assembly/cards/step_03.png" width="520" alt="Step 3">](assembly/cards/step_03.png)

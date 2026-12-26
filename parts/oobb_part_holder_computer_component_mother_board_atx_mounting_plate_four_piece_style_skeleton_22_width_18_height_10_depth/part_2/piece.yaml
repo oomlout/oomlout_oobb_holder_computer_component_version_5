@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+index: 2
+role: north_east
+name: North east quadrant
+folder: part_2
+plate: 2
+links:
+  a: https://oom.lt/a/35xktz_2
+  bip: https://oom.lt/bip/extra_tiger_enforce_pass_2
+  md5: https://oom.lt/md5/511c3d_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_2

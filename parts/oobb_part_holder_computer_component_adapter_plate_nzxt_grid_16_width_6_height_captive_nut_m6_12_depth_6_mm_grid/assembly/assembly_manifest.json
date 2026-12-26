@@ -1,0 +1,2719 @@
+{
+  "configuration_title": "NZXT captive nut plate",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "NZXT captive nut plate",
+    "cover_subtitle": "16 \u00d7 6 / screw-together option",
+    "project_name": "oomlout_oobb_holder_computer_component_version_5",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Print plates 2 and 3. Fit M3 nuts into the underside pockets in the base. Keep the four M4 corners clear.",
+      "Set one M6 nut into each working pocket from above. Check all nuts sit below the top surface.",
+      "Align the four corner holes and lower the cover onto the base.",
+      "Insert the M3 countersunk screws from the cover side. Tighten evenly, then check the M4 mounting pattern against the case.",
+      "The single-body pause print is a separate option. Follow the part README if using plate 1.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "base": {
+      "key": "base",
+      "id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_2",
+      "name": "Screw-together base",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "6ebxtm_2",
+      "short_url": "https://oom.lt/a/6ebxtm_2",
+      "short_label": "oom.lt/a/6ebxtm_2",
+      "links": {
+        "a": "https://oom.lt/a/6ebxtm_2",
+        "bip": "https://oom.lt/bip/physical_sort_install_feel_2",
+        "md5": "https://oom.lt/md5/a3f9f1_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_2"
+    },
+    "face": {
+      "key": "face",
+      "id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_3",
+      "name": "Retaining cover",
+      "quantity": 1,
+      "index": 3,
+      "md5_6_alpha": "6ebxtm_3",
+      "short_url": "https://oom.lt/a/6ebxtm_3",
+      "short_label": "oom.lt/a/6ebxtm_3",
+      "links": {
+        "a": "https://oom.lt/a/6ebxtm_3",
+        "bip": "https://oom.lt/bip/physical_sort_install_feel_3",
+        "md5": "https://oom.lt/md5/a3f9f1_3",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_3"
+    },
+    "join": {
+      "extension": ".glb",
+      "id": "hardware_nut_m3",
+      "material": "steel",
+      "name": "M3 hex nut",
+      "quantity": 8,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "join",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    },
+    "nut": {
+      "extension": ".glb",
+      "id": "hardware_nut_m6",
+      "material": "steel",
+      "name": "M6 hex nut",
+      "quantity": 92,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "nut",
+      "md5": "0c5aa07f0758332d210758db9c5a2270",
+      "md5_6_alpha": "hcpsye",
+      "short_url": "https://oom.lt/a/hcpsye",
+      "short_label": "oom.lt/a/hcpsye",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6"
+    },
+    "screw": {
+      "extension": ".glb",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+      "material": "steel",
+      "name": "M3 \u00d7 12 mm countersunk",
+      "quantity": 8,
+      "repo": "oomp_hardware_screw_version_5",
+      "key": "screw",
+      "md5": "2c6fb230ab08b4e2319686abe673d7e1",
+      "md5_6_alpha": "1qf1ul",
+      "short_url": "https://oom.lt/a/1qf1ul",
+      "short_label": "oom.lt/a/1qf1ul",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length"
+    }
+  },
+  "steps": [
+    {
+      "action": "Print plates 2 and 3. Fit M3 nuts into the underside pockets in the base. Keep the four M4 corners clear.",
+      "add": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4",
+        "join_5",
+        "join_6",
+        "join_7",
+        "join_8"
+      ],
+      "eye": [
+        1.15,
+        -1.55,
+        -2.2
+      ],
+      "move": {
+        "join_1": [
+          0,
+          0,
+          -14
+        ],
+        "join_2": [
+          0,
+          0,
+          -14
+        ],
+        "join_3": [
+          0,
+          0,
+          -14
+        ],
+        "join_4": [
+          0,
+          0,
+          -14
+        ],
+        "join_5": [
+          0,
+          0,
+          -14
+        ],
+        "join_6": [
+          0,
+          0,
+          -14
+        ],
+        "join_7": [
+          0,
+          0,
+          -14
+        ],
+        "join_8": [
+          0,
+          0,
+          -14
+        ]
+      },
+      "title": "Load the joining nuts",
+      "key": "step_01",
+      "loose_parts": {
+        "base": 1,
+        "join": 8
+      },
+      "cumulative": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4",
+        "join_5",
+        "join_6",
+        "join_7",
+        "join_8"
+      ]
+    },
+    {
+      "action": "Set one M6 nut into each working pocket from above. Check all nuts sit below the top surface.",
+      "add": [
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "nut_6",
+        "nut_7",
+        "nut_8",
+        "nut_9",
+        "nut_10",
+        "nut_11",
+        "nut_12",
+        "nut_13",
+        "nut_14",
+        "nut_15",
+        "nut_16",
+        "nut_17",
+        "nut_18",
+        "nut_19",
+        "nut_20",
+        "nut_21",
+        "nut_22",
+        "nut_23",
+        "nut_24",
+        "nut_25",
+        "nut_26",
+        "nut_27",
+        "nut_28",
+        "nut_29",
+        "nut_30",
+        "nut_31",
+        "nut_32",
+        "nut_33",
+        "nut_34",
+        "nut_35",
+        "nut_36",
+        "nut_37",
+        "nut_38",
+        "nut_39",
+        "nut_40",
+        "nut_41",
+        "nut_42",
+        "nut_43",
+        "nut_44",
+        "nut_45",
+        "nut_46",
+        "nut_47",
+        "nut_48",
+        "nut_49",
+        "nut_50",
+        "nut_51",
+        "nut_52",
+        "nut_53",
+        "nut_54",
+        "nut_55",
+        "nut_56",
+        "nut_57",
+        "nut_58",
+        "nut_59",
+        "nut_60",
+        "nut_61",
+        "nut_62",
+        "nut_63",
+        "nut_64",
+        "nut_65",
+        "nut_66",
+        "nut_67",
+        "nut_68",
+        "nut_69",
+        "nut_70",
+        "nut_71",
+        "nut_72",
+        "nut_73",
+        "nut_74",
+        "nut_75",
+        "nut_76",
+        "nut_77",
+        "nut_78",
+        "nut_79",
+        "nut_80",
+        "nut_81",
+        "nut_82",
+        "nut_83",
+        "nut_84",
+        "nut_85",
+        "nut_86",
+        "nut_87",
+        "nut_88",
+        "nut_89",
+        "nut_90",
+        "nut_91",
+        "nut_92"
+      ],
+      "move": {
+        "nut_1": [
+          0,
+          0,
+          16
+        ],
+        "nut_10": [
+          0,
+          0,
+          16
+        ],
+        "nut_11": [
+          0,
+          0,
+          16
+        ],
+        "nut_12": [
+          0,
+          0,
+          16
+        ],
+        "nut_13": [
+          0,
+          0,
+          16
+        ],
+        "nut_14": [
+          0,
+          0,
+          16
+        ],
+        "nut_15": [
+          0,
+          0,
+          16
+        ],
+        "nut_16": [
+          0,
+          0,
+          16
+        ],
+        "nut_17": [
+          0,
+          0,
+          16
+        ],
+        "nut_18": [
+          0,
+          0,
+          16
+        ],
+        "nut_19": [
+          0,
+          0,
+          16
+        ],
+        "nut_2": [
+          0,
+          0,
+          16
+        ],
+        "nut_20": [
+          0,
+          0,
+          16
+        ],
+        "nut_21": [
+          0,
+          0,
+          16
+        ],
+        "nut_22": [
+          0,
+          0,
+          16
+        ],
+        "nut_23": [
+          0,
+          0,
+          16
+        ],
+        "nut_24": [
+          0,
+          0,
+          16
+        ],
+        "nut_25": [
+          0,
+          0,
+          16
+        ],
+        "nut_26": [
+          0,
+          0,
+          16
+        ],
+        "nut_27": [
+          0,
+          0,
+          16
+        ],
+        "nut_28": [
+          0,
+          0,
+          16
+        ],
+        "nut_29": [
+          0,
+          0,
+          16
+        ],
+        "nut_3": [
+          0,
+          0,
+          16
+        ],
+        "nut_30": [
+          0,
+          0,
+          16
+        ],
+        "nut_31": [
+          0,
+          0,
+          16
+        ],
+        "nut_32": [
+          0,
+          0,
+          16
+        ],
+        "nut_33": [
+          0,
+          0,
+          16
+        ],
+        "nut_34": [
+          0,
+          0,
+          16
+        ],
+        "nut_35": [
+          0,
+          0,
+          16
+        ],
+        "nut_36": [
+          0,
+          0,
+          16
+        ],
+        "nut_37": [
+          0,
+          0,
+          16
+        ],
+        "nut_38": [
+          0,
+          0,
+          16
+        ],
+        "nut_39": [
+          0,
+          0,
+          16
+        ],
+        "nut_4": [
+          0,
+          0,
+          16
+        ],
+        "nut_40": [
+          0,
+          0,
+          16
+        ],
+        "nut_41": [
+          0,
+          0,
+          16
+        ],
+        "nut_42": [
+          0,
+          0,
+          16
+        ],
+        "nut_43": [
+          0,
+          0,
+          16
+        ],
+        "nut_44": [
+          0,
+          0,
+          16
+        ],
+        "nut_45": [
+          0,
+          0,
+          16
+        ],
+        "nut_46": [
+          0,
+          0,
+          16
+        ],
+        "nut_47": [
+          0,
+          0,
+          16
+        ],
+        "nut_48": [
+          0,
+          0,
+          16
+        ],
+        "nut_49": [
+          0,
+          0,
+          16
+        ],
+        "nut_5": [
+          0,
+          0,
+          16
+        ],
+        "nut_50": [
+          0,
+          0,
+          16
+        ],
+        "nut_51": [
+          0,
+          0,
+          16
+        ],
+        "nut_52": [
+          0,
+          0,
+          16
+        ],
+        "nut_53": [
+          0,
+          0,
+          16
+        ],
+        "nut_54": [
+          0,
+          0,
+          16
+        ],
+        "nut_55": [
+          0,
+          0,
+          16
+        ],
+        "nut_56": [
+          0,
+          0,
+          16
+        ],
+        "nut_57": [
+          0,
+          0,
+          16
+        ],
+        "nut_58": [
+          0,
+          0,
+          16
+        ],
+        "nut_59": [
+          0,
+          0,
+          16
+        ],
+        "nut_6": [
+          0,
+          0,
+          16
+        ],
+        "nut_60": [
+          0,
+          0,
+          16
+        ],
+        "nut_61": [
+          0,
+          0,
+          16
+        ],
+        "nut_62": [
+          0,
+          0,
+          16
+        ],
+        "nut_63": [
+          0,
+          0,
+          16
+        ],
+        "nut_64": [
+          0,
+          0,
+          16
+        ],
+        "nut_65": [
+          0,
+          0,
+          16
+        ],
+        "nut_66": [
+          0,
+          0,
+          16
+        ],
+        "nut_67": [
+          0,
+          0,
+          16
+        ],
+        "nut_68": [
+          0,
+          0,
+          16
+        ],
+        "nut_69": [
+          0,
+          0,
+          16
+        ],
+        "nut_7": [
+          0,
+          0,
+          16
+        ],
+        "nut_70": [
+          0,
+          0,
+          16
+        ],
+        "nut_71": [
+          0,
+          0,
+          16
+        ],
+        "nut_72": [
+          0,
+          0,
+          16
+        ],
+        "nut_73": [
+          0,
+          0,
+          16
+        ],
+        "nut_74": [
+          0,
+          0,
+          16
+        ],
+        "nut_75": [
+          0,
+          0,
+          16
+        ],
+        "nut_76": [
+          0,
+          0,
+          16
+        ],
+        "nut_77": [
+          0,
+          0,
+          16
+        ],
+        "nut_78": [
+          0,
+          0,
+          16
+        ],
+        "nut_79": [
+          0,
+          0,
+          16
+        ],
+        "nut_8": [
+          0,
+          0,
+          16
+        ],
+        "nut_80": [
+          0,
+          0,
+          16
+        ],
+        "nut_81": [
+          0,
+          0,
+          16
+        ],
+        "nut_82": [
+          0,
+          0,
+          16
+        ],
+        "nut_83": [
+          0,
+          0,
+          16
+        ],
+        "nut_84": [
+          0,
+          0,
+          16
+        ],
+        "nut_85": [
+          0,
+          0,
+          16
+        ],
+        "nut_86": [
+          0,
+          0,
+          16
+        ],
+        "nut_87": [
+          0,
+          0,
+          16
+        ],
+        "nut_88": [
+          0,
+          0,
+          16
+        ],
+        "nut_89": [
+          0,
+          0,
+          16
+        ],
+        "nut_9": [
+          0,
+          0,
+          16
+        ],
+        "nut_90": [
+          0,
+          0,
+          16
+        ],
+        "nut_91": [
+          0,
+          0,
+          16
+        ],
+        "nut_92": [
+          0,
+          0,
+          16
+        ]
+      },
+      "title": "Fill the working pockets",
+      "key": "step_02",
+      "loose_parts": {
+        "nut": 92
+      },
+      "cumulative": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4",
+        "join_5",
+        "join_6",
+        "join_7",
+        "join_8",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "nut_6",
+        "nut_7",
+        "nut_8",
+        "nut_9",
+        "nut_10",
+        "nut_11",
+        "nut_12",
+        "nut_13",
+        "nut_14",
+        "nut_15",
+        "nut_16",
+        "nut_17",
+        "nut_18",
+        "nut_19",
+        "nut_20",
+        "nut_21",
+        "nut_22",
+        "nut_23",
+        "nut_24",
+        "nut_25",
+        "nut_26",
+        "nut_27",
+        "nut_28",
+        "nut_29",
+        "nut_30",
+        "nut_31",
+        "nut_32",
+        "nut_33",
+        "nut_34",
+        "nut_35",
+        "nut_36",
+        "nut_37",
+        "nut_38",
+        "nut_39",
+        "nut_40",
+        "nut_41",
+        "nut_42",
+        "nut_43",
+        "nut_44",
+        "nut_45",
+        "nut_46",
+        "nut_47",
+        "nut_48",
+        "nut_49",
+        "nut_50",
+        "nut_51",
+        "nut_52",
+        "nut_53",
+        "nut_54",
+        "nut_55",
+        "nut_56",
+        "nut_57",
+        "nut_58",
+        "nut_59",
+        "nut_60",
+        "nut_61",
+        "nut_62",
+        "nut_63",
+        "nut_64",
+        "nut_65",
+        "nut_66",
+        "nut_67",
+        "nut_68",
+        "nut_69",
+        "nut_70",
+        "nut_71",
+        "nut_72",
+        "nut_73",
+        "nut_74",
+        "nut_75",
+        "nut_76",
+        "nut_77",
+        "nut_78",
+        "nut_79",
+        "nut_80",
+        "nut_81",
+        "nut_82",
+        "nut_83",
+        "nut_84",
+        "nut_85",
+        "nut_86",
+        "nut_87",
+        "nut_88",
+        "nut_89",
+        "nut_90",
+        "nut_91",
+        "nut_92"
+      ]
+    },
+    {
+      "action": "Align the four corner holes and lower the cover onto the base.",
+      "add": [
+        "face"
+      ],
+      "move": {
+        "face": [
+          0,
+          0,
+          24
+        ]
+      },
+      "title": "Fit the face",
+      "key": "step_03",
+      "loose_parts": {
+        "face": 1
+      },
+      "cumulative": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4",
+        "join_5",
+        "join_6",
+        "join_7",
+        "join_8",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "nut_6",
+        "nut_7",
+        "nut_8",
+        "nut_9",
+        "nut_10",
+        "nut_11",
+        "nut_12",
+        "nut_13",
+        "nut_14",
+        "nut_15",
+        "nut_16",
+        "nut_17",
+        "nut_18",
+        "nut_19",
+        "nut_20",
+        "nut_21",
+        "nut_22",
+        "nut_23",
+        "nut_24",
+        "nut_25",
+        "nut_26",
+        "nut_27",
+        "nut_28",
+        "nut_29",
+        "nut_30",
+        "nut_31",
+        "nut_32",
+        "nut_33",
+        "nut_34",
+        "nut_35",
+        "nut_36",
+        "nut_37",
+        "nut_38",
+        "nut_39",
+        "nut_40",
+        "nut_41",
+        "nut_42",
+        "nut_43",
+        "nut_44",
+        "nut_45",
+        "nut_46",
+        "nut_47",
+        "nut_48",
+        "nut_49",
+        "nut_50",
+        "nut_51",
+        "nut_52",
+        "nut_53",
+        "nut_54",
+        "nut_55",
+        "nut_56",
+        "nut_57",
+        "nut_58",
+        "nut_59",
+        "nut_60",
+        "nut_61",
+        "nut_62",
+        "nut_63",
+        "nut_64",
+        "nut_65",
+        "nut_66",
+        "nut_67",
+        "nut_68",
+        "nut_69",
+        "nut_70",
+        "nut_71",
+        "nut_72",
+        "nut_73",
+        "nut_74",
+        "nut_75",
+        "nut_76",
+        "nut_77",
+        "nut_78",
+        "nut_79",
+        "nut_80",
+        "nut_81",
+        "nut_82",
+        "nut_83",
+        "nut_84",
+        "nut_85",
+        "nut_86",
+        "nut_87",
+        "nut_88",
+        "nut_89",
+        "nut_90",
+        "nut_91",
+        "nut_92",
+        "face"
+      ]
+    },
+    {
+      "action": "Insert the M3 countersunk screws from the cover side. Tighten evenly, then check the M4 mounting pattern against the case.",
+      "add": [
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4",
+        "screw_5",
+        "screw_6",
+        "screw_7",
+        "screw_8"
+      ],
+      "move": {
+        "screw_1": [
+          0,
+          0,
+          24
+        ],
+        "screw_2": [
+          0,
+          0,
+          24
+        ],
+        "screw_3": [
+          0,
+          0,
+          24
+        ],
+        "screw_4": [
+          0,
+          0,
+          24
+        ],
+        "screw_5": [
+          0,
+          0,
+          24
+        ],
+        "screw_6": [
+          0,
+          0,
+          24
+        ],
+        "screw_7": [
+          0,
+          0,
+          24
+        ],
+        "screw_8": [
+          0,
+          0,
+          24
+        ]
+      },
+      "title": "Secure the cover",
+      "key": "step_04",
+      "loose_parts": {
+        "screw": 8
+      },
+      "cumulative": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4",
+        "join_5",
+        "join_6",
+        "join_7",
+        "join_8",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "nut_6",
+        "nut_7",
+        "nut_8",
+        "nut_9",
+        "nut_10",
+        "nut_11",
+        "nut_12",
+        "nut_13",
+        "nut_14",
+        "nut_15",
+        "nut_16",
+        "nut_17",
+        "nut_18",
+        "nut_19",
+        "nut_20",
+        "nut_21",
+        "nut_22",
+        "nut_23",
+        "nut_24",
+        "nut_25",
+        "nut_26",
+        "nut_27",
+        "nut_28",
+        "nut_29",
+        "nut_30",
+        "nut_31",
+        "nut_32",
+        "nut_33",
+        "nut_34",
+        "nut_35",
+        "nut_36",
+        "nut_37",
+        "nut_38",
+        "nut_39",
+        "nut_40",
+        "nut_41",
+        "nut_42",
+        "nut_43",
+        "nut_44",
+        "nut_45",
+        "nut_46",
+        "nut_47",
+        "nut_48",
+        "nut_49",
+        "nut_50",
+        "nut_51",
+        "nut_52",
+        "nut_53",
+        "nut_54",
+        "nut_55",
+        "nut_56",
+        "nut_57",
+        "nut_58",
+        "nut_59",
+        "nut_60",
+        "nut_61",
+        "nut_62",
+        "nut_63",
+        "nut_64",
+        "nut_65",
+        "nut_66",
+        "nut_67",
+        "nut_68",
+        "nut_69",
+        "nut_70",
+        "nut_71",
+        "nut_72",
+        "nut_73",
+        "nut_74",
+        "nut_75",
+        "nut_76",
+        "nut_77",
+        "nut_78",
+        "nut_79",
+        "nut_80",
+        "nut_81",
+        "nut_82",
+        "nut_83",
+        "nut_84",
+        "nut_85",
+        "nut_86",
+        "nut_87",
+        "nut_88",
+        "nut_89",
+        "nut_90",
+        "nut_91",
+        "nut_92",
+        "face",
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4",
+        "screw_5",
+        "screw_6",
+        "screw_7",
+        "screw_8"
+      ]
+    }
+  ],
+  "placements": {
+    "base": [
+      "base",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "face": [
+      "face",
+      [
+        0,
+        0,
+        9.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_1": [
+      "nut",
+      [
+        -112.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_2": [
+      "nut",
+      [
+        -112.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_3": [
+      "nut",
+      [
+        -112.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_4": [
+      "nut",
+      [
+        -112.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_5": [
+      "nut",
+      [
+        -97.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_6": [
+      "nut",
+      [
+        -97.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_7": [
+      "nut",
+      [
+        -97.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_8": [
+      "nut",
+      [
+        -97.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_9": [
+      "nut",
+      [
+        -97.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_10": [
+      "nut",
+      [
+        -97.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_11": [
+      "nut",
+      [
+        -82.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_12": [
+      "nut",
+      [
+        -82.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_13": [
+      "nut",
+      [
+        -82.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_14": [
+      "nut",
+      [
+        -82.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_15": [
+      "nut",
+      [
+        -82.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_16": [
+      "nut",
+      [
+        -82.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_17": [
+      "nut",
+      [
+        -67.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_18": [
+      "nut",
+      [
+        -67.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_19": [
+      "nut",
+      [
+        -67.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_20": [
+      "nut",
+      [
+        -67.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_21": [
+      "nut",
+      [
+        -67.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_22": [
+      "nut",
+      [
+        -67.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_23": [
+      "nut",
+      [
+        -52.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_24": [
+      "nut",
+      [
+        -52.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_25": [
+      "nut",
+      [
+        -52.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_26": [
+      "nut",
+      [
+        -52.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_27": [
+      "nut",
+      [
+        -52.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_28": [
+      "nut",
+      [
+        -52.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_29": [
+      "nut",
+      [
+        -37.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_30": [
+      "nut",
+      [
+        -37.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_31": [
+      "nut",
+      [
+        -37.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_32": [
+      "nut",
+      [
+        -37.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_33": [
+      "nut",
+      [
+        -37.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_34": [
+      "nut",
+      [
+        -37.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_35": [
+      "nut",
+      [
+        -22.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_36": [
+      "nut",
+      [
+        -22.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_37": [
+      "nut",
+      [
+        -22.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_38": [
+      "nut",
+      [
+        -22.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_39": [
+      "nut",
+      [
+        -22.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_40": [
+      "nut",
+      [
+        -22.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_41": [
+      "nut",
+      [
+        -7.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_42": [
+      "nut",
+      [
+        -7.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_43": [
+      "nut",
+      [
+        -7.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_44": [
+      "nut",
+      [
+        -7.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_45": [
+      "nut",
+      [
+        -7.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_46": [
+      "nut",
+      [
+        -7.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_47": [
+      "nut",
+      [
+        7.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_48": [
+      "nut",
+      [
+        7.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_49": [
+      "nut",
+      [
+        7.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_50": [
+      "nut",
+      [
+        7.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_51": [
+      "nut",
+      [
+        7.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_52": [
+      "nut",
+      [
+        7.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_53": [
+      "nut",
+      [
+        22.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_54": [
+      "nut",
+      [
+        22.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_55": [
+      "nut",
+      [
+        22.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_56": [
+      "nut",
+      [
+        22.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_57": [
+      "nut",
+      [
+        22.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_58": [
+      "nut",
+      [
+        22.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_59": [
+      "nut",
+      [
+        37.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_60": [
+      "nut",
+      [
+        37.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_61": [
+      "nut",
+      [
+        37.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_62": [
+      "nut",
+      [
+        37.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_63": [
+      "nut",
+      [
+        37.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_64": [
+      "nut",
+      [
+        37.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_65": [
+      "nut",
+      [
+        52.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_66": [
+      "nut",
+      [
+        52.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_67": [
+      "nut",
+      [
+        52.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_68": [
+      "nut",
+      [
+        52.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_69": [
+      "nut",
+      [
+        52.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_70": [
+      "nut",
+      [
+        52.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_71": [
+      "nut",
+      [
+        67.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_72": [
+      "nut",
+      [
+        67.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_73": [
+      "nut",
+      [
+        67.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_74": [
+      "nut",
+      [
+        67.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_75": [
+      "nut",
+      [
+        67.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_76": [
+      "nut",
+      [
+        67.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_77": [
+      "nut",
+      [
+        82.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_78": [
+      "nut",
+      [
+        82.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_79": [
+      "nut",
+      [
+        82.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_80": [
+      "nut",
+      [
+        82.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_81": [
+      "nut",
+      [
+        82.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_82": [
+      "nut",
+      [
+        82.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_83": [
+      "nut",
+      [
+        97.5,
+        -37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_84": [
+      "nut",
+      [
+        97.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_85": [
+      "nut",
+      [
+        97.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_86": [
+      "nut",
+      [
+        97.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_87": [
+      "nut",
+      [
+        97.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_88": [
+      "nut",
+      [
+        97.5,
+        37.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_89": [
+      "nut",
+      [
+        112.5,
+        -22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_90": [
+      "nut",
+      [
+        112.5,
+        -7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_91": [
+      "nut",
+      [
+        112.5,
+        7.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_92": [
+      "nut",
+      [
+        112.5,
+        22.5,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_1": [
+      "join",
+      [
+        -90.0,
+        -30.0,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_1": [
+      "screw",
+      [
+        -90.0,
+        -30.0,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_2": [
+      "join",
+      [
+        -90.0,
+        30.0,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_2": [
+      "screw",
+      [
+        -90.0,
+        30.0,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_3": [
+      "join",
+      [
+        -30.0,
+        -30.0,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_3": [
+      "screw",
+      [
+        -30.0,
+        -30.0,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_4": [
+      "join",
+      [
+        -30.0,
+        30.0,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_4": [
+      "screw",
+      [
+        -30.0,
+        30.0,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_5": [
+      "join",
+      [
+        30.0,
+        -30.0,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_5": [
+      "screw",
+      [
+        30.0,
+        -30.0,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_6": [
+      "join",
+      [
+        30.0,
+        30.0,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_6": [
+      "screw",
+      [
+        30.0,
+        30.0,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_7": [
+      "join",
+      [
+        90.0,
+        -30.0,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_7": [
+      "screw",
+      [
+        90.0,
+        -30.0,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_8": [
+      "join",
+      [
+        90.0,
+        30.0,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_8": [
+      "screw",
+      [
+        90.0,
+        30.0,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "base",
+    "face"
+  ],
+  "physical_item_count": 110,
+  "print_layout_sha256": "ebd6cb22ea9a878b42e0c3beae7bb0a49908c709084d056be84e771b6a633a71",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "base",
+        "id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_2",
+        "name": "Screw-together base",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "6ebxtm_2",
+        "short_url": "https://oom.lt/a/6ebxtm_2",
+        "short_label": "oom.lt/a/6ebxtm_2",
+        "links": {
+          "a": "https://oom.lt/a/6ebxtm_2",
+          "bip": "https://oom.lt/bip/physical_sort_install_feel_2",
+          "md5": "https://oom.lt/md5/a3f9f1_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_2"
+      },
+      {
+        "key": "face",
+        "id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_3",
+        "name": "Retaining cover",
+        "quantity": 1,
+        "index": 3,
+        "md5_6_alpha": "6ebxtm_3",
+        "short_url": "https://oom.lt/a/6ebxtm_3",
+        "short_label": "oom.lt/a/6ebxtm_3",
+        "links": {
+          "a": "https://oom.lt/a/6ebxtm_3",
+          "bip": "https://oom.lt/bip/physical_sort_install_feel_3",
+          "md5": "https://oom.lt/md5/a3f9f1_3",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_3"
+      }
+    ],
+    "hardware": [
+      {
+        "extension": ".glb",
+        "id": "hardware_nut_m3",
+        "material": "steel",
+        "name": "M3 hex nut",
+        "quantity": 8,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "join",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_nut_m6",
+        "material": "steel",
+        "name": "M6 hex nut",
+        "quantity": 92,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "nut",
+        "md5": "0c5aa07f0758332d210758db9c5a2270",
+        "md5_6_alpha": "hcpsye",
+        "short_url": "https://oom.lt/a/hcpsye",
+        "short_label": "oom.lt/a/hcpsye",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+        "material": "steel",
+        "name": "M3 \u00d7 12 mm countersunk",
+        "quantity": 8,
+        "repo": "oomp_hardware_screw_version_5",
+        "key": "screw",
+        "md5": "2c6fb230ab08b4e2319686abe673d7e1",
+        "md5_6_alpha": "1qf1ul",
+        "short_url": "https://oom.lt/a/1qf1ul",
+        "short_label": "oom.lt/a/1qf1ul",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth
+index: 1
+role: plate
+name: Fan plate
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7zc8ys_1
+  bip: https://oom.lt/bip/smart_lawn_pistol_globe_1
+  md5: https://oom.lt/md5/cc8fc2_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth_1

@@ -1,0 +1,116 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: graphics_card_support
+taxonomy_7: 50_mm_screw
+taxonomy_8: pair
+taxonomy_9: 3_width
+taxonomy_10: 3_height
+taxonomy_11: 70_depth
+oobb_type: graphics_card_support
+display_name: Graphics-card support pair, M6 x 50 mm screw
+width: 3
+height: 3
+depth: 70.0
+oobb_details:
+  screw_length_mm: 50
+  stem_length_mm: 67.0
+  inner_bore_mm: 14.0
+  inner_wall_mm: 3.0
+  outer_wall_mm: 3.0
+  sliding_clearance_mm: 0.4
+  plate_depth_mm: 3.0
+  print_gap_mm: 10.0
+  bolt_socket_diameter_mm: 20.0
+  bolt_socket_depth_mm: 4.35
+  bridge_layer_mm: 0.3
+  cap_web_mm: 2.2
+  retaining_nut_depth_mm: 5.2
+  oobb_type: graphics_card_support
+  piece: pair
+  width: 3
+  height: 3
+  depth: 70.0
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  printed_pieces:
+  - index: 1
+    role: inner
+    name: Threaded inner post
+    source: 3dpr_inner
+    plate: 1
+  - index: 2
+    role: outer
+    name: Outer sleeve and foot
+    source: 3dpr_outer
+    plate: 1
+cut_stock: false
+assembly_required: true
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+guide:
+  title: Graphics card support
+  subtitle: M6 × 50 mm bolt / 3 × 3 mounting plates
+  hardware:
+    nut:
+      id: hardware_nut_m6
+      name: M6 hex nut
+      quantity: 2
+      repo: oomp_hardware_bolt_version_5
+    bolt:
+      id: hardware_set_screw_m6_50_mm_length
+      name: M6 × 50 mm hex bolt
+      quantity: 1
+      repo: oomp_hardware_bolt_version_5
+  steps:
+  - title: Seat the sleeve nut
+    action: Clear the sleeve recess. Lower one M6 nut into the hexagonal pocket inside
+      the wide sleeve.
+    add:
+    - outer
+    - retainer
+    move:
+      retainer:
+      - 0
+      - 0
+      - 80
+  - title: Lock the bolt
+    action: Insert the M6 × 50 mm bolt from below. Tighten with a 10 mm socket so
+      the bolt stays fixed as the post turns.
+    add:
+    - bolt
+    move:
+      bolt:
+      - 0
+      - 0
+      - -54
+  - title: Fit the adjustment nut
+    action: Seat the second M6 nut in the open end of the inner post. Keep the nut
+      captive as you turn the post upright.
+    add:
+    - inner
+    - adjuster
+    move:
+      inner:
+      - 0
+      - 0
+      - 105
+      adjuster:
+      - 0
+      - 0
+      - 80
+  - title: Engage the thread
+    action: Slide the post into the sleeve and turn it by hand onto the fixed bolt.
+      Set the height with the graphics card lifted clear.
+    add: []
+    move:
+      inner:
+      - 0
+      - 0
+      - 39.0
+      adjuster:
+      - 0
+      - 0
+      - 39.0

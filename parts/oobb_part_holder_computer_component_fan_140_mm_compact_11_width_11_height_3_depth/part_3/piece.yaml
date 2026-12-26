@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth
+index: 3
+role: countersunk_2
+name: Countersunk insert 2
+folder: part_3
+plate: 1
+links:
+  a: https://oom.lt/a/3bpc6t_3
+  bip: https://oom.lt/bip/festival_scan_pledge_attack_3
+  md5: https://oom.lt/md5/553806_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_3

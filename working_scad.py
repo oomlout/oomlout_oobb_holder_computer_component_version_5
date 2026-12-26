@@ -24,6 +24,11 @@ def get_fan_plate(thing, **kwargs):
     working_fan_plate.draw(thing, **kwargs)
 
 
+def get_power_supply_face_plate(thing, **kwargs):
+    import working_power_supply
+    working_power_supply.draw(thing, **kwargs)
+
+
 def get_mother_board_plate(thing, **kwargs):
     import working_mother_board_plate
     working_mother_board_plate.draw(thing, **kwargs)

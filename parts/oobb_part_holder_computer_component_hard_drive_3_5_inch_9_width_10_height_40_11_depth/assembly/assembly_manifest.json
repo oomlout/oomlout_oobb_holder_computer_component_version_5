@@ -1,0 +1,350 @@
+{
+  "configuration_title": "3.5-inch drive tray",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "3.5-inch drive tray",
+    "cover_subtitle": "Four underside fasteners / SATA edge at the rear",
+    "project_name": "oomlout_oobb_holder_computer_component_version_5",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Clear the four countersinks and check the support pads. Keep the cable end open.",
+      "Seat the drive on the four raised pads. Match the underside pattern before inserting screws. The black block shows the reference envelope.",
+      "Insert four #6-32 \u00d7 6 mm flat head screws from below. Confirm the actual thread depth and check the cable opening before tightening.",
+      "The device model is a dimensional envelope. Verify the connector position against the actual drive.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "drive_tray": {
+      "key": "drive_tray",
+      "id": "oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth/part_1",
+      "name": "Drive tray",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "8d1xwm_1",
+      "short_url": "https://oom.lt/a/8d1xwm_1",
+      "short_label": "oom.lt/a/8d1xwm_1",
+      "links": {
+        "a": "https://oom.lt/a/8d1xwm_1",
+        "bip": "https://oom.lt/bip/stone_obvious_crouch_spy_1",
+        "md5": "https://oom.lt/md5/d65314_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth/part_1"
+    },
+    "drive": {
+      "extension": ".stl",
+      "id": "computer_component_hard_drive_3_5_inch",
+      "material": "black",
+      "name": "3.5 inch drive",
+      "quantity": 1,
+      "repo": "oomp_computer_version_5",
+      "key": "drive",
+      "md5": "1368a5b0fa5ae72a605a600215c9104e",
+      "md5_6_alpha": "r9glal",
+      "short_url": "https://oom.lt/a/r9glal",
+      "short_label": "oom.lt/a/r9glal",
+      "identity_source": "https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_hard_drive_3_5_inch"
+    },
+    "screw": {
+      "extension": ".glb",
+      "id": "hardware_computer_screw_flat_head_philips_metal_number_6_32_unc_6_mm_length",
+      "material": "steel",
+      "name": "#6-32 \u00d7 6 mm flat head",
+      "quantity": 4,
+      "repo": "oomp_hardware_screw_version_5",
+      "key": "screw",
+      "md5": "0ee43f6ce53c8d45ce59c62aedcc7080",
+      "md5_6_alpha": "kx1bsp",
+      "short_url": "https://oom.lt/a/kx1bsp",
+      "short_label": "oom.lt/a/kx1bsp",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_computer_screw_flat_head_philips_metal_number_6_32_unc_6_mm_length"
+    }
+  },
+  "steps": [
+    {
+      "action": "Clear the four countersinks and check the support pads. Keep the cable end open.",
+      "add": [
+        "drive_tray"
+      ],
+      "move": {},
+      "title": "Prepare the holder",
+      "key": "step_01",
+      "loose_parts": {
+        "drive_tray": 1
+      },
+      "cumulative": [
+        "drive_tray"
+      ]
+    },
+    {
+      "action": "Seat the drive on the four raised pads. Match the underside pattern before inserting screws. The black block shows the reference envelope.",
+      "add": [
+        "drive"
+      ],
+      "move": {
+        "drive": [
+          0,
+          0,
+          32
+        ]
+      },
+      "title": "Align the drive",
+      "key": "step_02",
+      "loose_parts": {
+        "drive": 1
+      },
+      "cumulative": [
+        "drive_tray",
+        "drive"
+      ]
+    },
+    {
+      "action": "Insert four #6-32 \u00d7 6 mm flat head screws from below. Confirm the actual thread depth and check the cable opening before tightening.",
+      "add": [
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ],
+      "eye": [
+        1.1,
+        -1.55,
+        -2
+      ],
+      "move": {
+        "screw_1": [
+          0,
+          0,
+          -20
+        ],
+        "screw_2": [
+          0,
+          0,
+          -20
+        ],
+        "screw_3": [
+          0,
+          0,
+          -20
+        ],
+        "screw_4": [
+          0,
+          0,
+          -20
+        ]
+      },
+      "title": "Fit the drive screws",
+      "key": "step_03",
+      "loose_parts": {
+        "screw": 4
+      },
+      "cumulative": [
+        "drive_tray",
+        "drive",
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ]
+    }
+  ],
+  "placements": {
+    "drive_tray": [
+      "drive_tray",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "drive": [
+      "drive",
+      [
+        0,
+        0.0,
+        17.055
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_1": [
+      "screw",
+      [
+        -47.625,
+        -32.22,
+        6
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "screw_2": [
+      "screw",
+      [
+        -47.625,
+        12.230000000000004,
+        6
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "screw_3": [
+      "screw",
+      [
+        47.625,
+        -32.22,
+        6
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "screw_4": [
+      "screw",
+      [
+        47.625,
+        12.230000000000004,
+        6
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "drive_tray"
+  ],
+  "physical_item_count": 6,
+  "print_layout_sha256": "f75fee5927cd6029508d342b8614abbce15d2d2cc3a50a7a681ab69b6c54d2b9",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "drive_tray",
+        "id": "oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth/part_1",
+        "name": "Drive tray",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "8d1xwm_1",
+        "short_url": "https://oom.lt/a/8d1xwm_1",
+        "short_label": "oom.lt/a/8d1xwm_1",
+        "links": {
+          "a": "https://oom.lt/a/8d1xwm_1",
+          "bip": "https://oom.lt/bip/stone_obvious_crouch_spy_1",
+          "md5": "https://oom.lt/md5/d65314_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth/part_1"
+      }
+    ],
+    "hardware": [
+      {
+        "extension": ".stl",
+        "id": "computer_component_hard_drive_3_5_inch",
+        "material": "black",
+        "name": "3.5 inch drive",
+        "quantity": 1,
+        "repo": "oomp_computer_version_5",
+        "key": "drive",
+        "md5": "1368a5b0fa5ae72a605a600215c9104e",
+        "md5_6_alpha": "r9glal",
+        "short_url": "https://oom.lt/a/r9glal",
+        "short_label": "oom.lt/a/r9glal",
+        "identity_source": "https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_hard_drive_3_5_inch"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_computer_screw_flat_head_philips_metal_number_6_32_unc_6_mm_length",
+        "material": "steel",
+        "name": "#6-32 \u00d7 6 mm flat head",
+        "quantity": 4,
+        "repo": "oomp_hardware_screw_version_5",
+        "key": "screw",
+        "md5": "0ee43f6ce53c8d45ce59c62aedcc7080",
+        "md5_6_alpha": "kx1bsp",
+        "short_url": "https://oom.lt/a/kx1bsp",
+        "short_label": "oom.lt/a/kx1bsp",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_computer_screw_flat_head_philips_metal_number_6_32_unc_6_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 4
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 1
+}

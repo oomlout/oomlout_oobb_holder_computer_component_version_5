@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth
+index: 12
+role: carrier_3
+name: Rear nut carrier 3
+folder: part_12
+plate: 1
+links:
+  a: https://oom.lt/a/3a66uk_12
+  bip: https://oom.lt/bip/feature_allow_range_fox_12
+  md5: https://oom.lt/md5/5420d6_12
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth_12

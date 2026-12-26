@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+index: 5
+role: countersunk_4
+name: Countersunk insert 4
+folder: part_5
+plate: 1
+links:
+  a: https://oom.lt/a/67861j_5
+  bip: https://oom.lt/bip/page_flee_hover_cute_5
+  md5: https://oom.lt/md5/9eeb19_5
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth_5

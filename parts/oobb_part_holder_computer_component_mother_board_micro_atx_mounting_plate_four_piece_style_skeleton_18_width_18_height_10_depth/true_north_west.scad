@@ -69,7 +69,7 @@ difference() {
 						translate(v = [-2.0, 27.950000000000003, 7.2]) {
 							cube(size = [7.0, 14.0, 2.8]);
 						}
-						translate(v = [8.0, 72.92500000000001, 7.2]) {
+						translate(v = [8.0, 70.55000000000001, 7.2]) {
 							hull() {
 								translate(v = [-3.0, 0.0, 0]) {
 									cylinder(h = 2.8, r = 7.0);
@@ -85,10 +85,10 @@ difference() {
 								}
 							}
 						}
-						translate(v = [-2.0, 65.92500000000001, 7.2]) {
+						translate(v = [-2.0, 63.55000000000001, 7.2]) {
 							cube(size = [7.0, 14.0, 2.8]);
 						}
-						translate(v = [8.0, 110.9, 7.2]) {
+						translate(v = [8.0, 106.15, 7.2]) {
 							hull() {
 								translate(v = [-3.0, 0.0, 0]) {
 									cylinder(h = 2.8, r = 7.0);
@@ -104,7 +104,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [-2.0, 103.9, 7.2]) {
+						translate(v = [-2.0, 99.15, 7.2]) {
 							cube(size = [7.0, 14.0, 2.8]);
 						}
 						translate(v = [-34.95, -8.0, 7.2]) {
@@ -126,7 +126,7 @@ difference() {
 						translate(v = [-41.95, -5.0, 7.2]) {
 							cube(size = [14.0, 7.0, 2.8]);
 						}
-						translate(v = [-72.92500000000001, -8.0, 7.2]) {
+						translate(v = [-70.55000000000001, -8.0, 7.2]) {
 							hull() {
 								translate(v = [-0.0, 3.0, 0]) {
 									cylinder(h = 2.8, r = 7.0);
@@ -142,10 +142,10 @@ difference() {
 								}
 							}
 						}
-						translate(v = [-79.92500000000001, -5.0, 7.2]) {
+						translate(v = [-77.55000000000001, -5.0, 7.2]) {
 							cube(size = [14.0, 7.0, 2.8]);
 						}
-						translate(v = [-110.9, -8.0, 7.2]) {
+						translate(v = [-106.15, -8.0, 7.2]) {
 							hull() {
 								translate(v = [-0.0, 3.0, 0]) {
 									cylinder(h = 2.8, r = 7.0);
@@ -161,7 +161,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [-117.9, -5.0, 7.2]) {
+						translate(v = [-113.15, -5.0, 7.2]) {
 							cube(size = [14.0, 7.0, 2.8]);
 						}
 					}
@@ -320,7 +320,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [9.0, 72.92500000000001, 9.6]) {
+						translate(v = [9.0, 70.55000000000001, 9.6]) {
 							rotate(a = [0, 0, 0]) {
 								difference() {
 									union() {
@@ -342,7 +342,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [9.0, 110.9, 9.6]) {
+						translate(v = [9.0, 106.15, 9.6]) {
 							rotate(a = [0, 0, 0]) {
 								difference() {
 									union() {
@@ -386,7 +386,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [-72.92500000000001, -9.0, 9.6]) {
+						translate(v = [-70.55000000000001, -9.0, 9.6]) {
 							rotate(a = [0, 0, 0]) {
 								difference() {
 									union() {
@@ -408,7 +408,7 @@ difference() {
 								}
 							}
 						}
-						translate(v = [-110.9, -9.0, 9.6]) {
+						translate(v = [-106.15, -9.0, 9.6]) {
 							rotate(a = [0, 0, 0]) {
 								difference() {
 									union() {

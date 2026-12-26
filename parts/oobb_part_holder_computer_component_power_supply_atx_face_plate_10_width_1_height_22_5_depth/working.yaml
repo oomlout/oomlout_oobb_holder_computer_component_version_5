@@ -1,0 +1,492 @@
+assembly_required: true
+bip_39_2_word_array:
+- pepper
+- phone
+bip_39_2_word_no_space: pepperphone
+bip_39_2_word_space: pepper phone
+bip_39_2_word_underscore: pepper_phone
+bip_39_3_word_array:
+- pepper
+- phone
+- suggest
+bip_39_3_word_no_space: pepperphonesuggest
+bip_39_3_word_space: pepper phone suggest
+bip_39_3_word_underscore: pepper_phone_suggest
+bip_39_4_word_array:
+- pepper
+- phone
+- suggest
+- front
+bip_39_4_word_no_space: pepperphonesuggestfront
+bip_39_4_word_space: pepper phone suggest front
+bip_39_4_word_underscore: pepper_phone_suggest_front
+bip_39_full_array:
+- pepper
+- phone
+- suggest
+- front
+- firm
+- panel
+- trade
+- anxiety
+- bench
+- bring
+- hat
+- bacon
+bip_39_full_no_space: pepperphonesuggestfrontfirmpaneltradeanxietybenchbringhatbacon
+bip_39_full_space: pepper phone suggest front firm panel trade anxiety bench bring
+  hat bacon
+bip_39_full_underscore: pepper_phone_suggest_front_firm_panel_trade_anxiety_bench_bring_hat_bacon
+cut_stock: false
+directory: parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+display_name: ATX power supply faceplate with M6 and M3 top rail
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+geometry:
+  bolt_floor_mm: 1.5
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_clearance_mm: 1.5
+  edge_radius_mm: 1.5
+  face_depth_mm: 3.0
+  front_x_mm:
+  - -67.5
+  - -37.5
+  - -7.5
+  - 22.5
+  - 52.5
+  front_z_mm: 93.5
+  height_mm: 101
+  m3_x_mm:
+  - -60.0
+  - -45.0
+  - -30.0
+  - -15.0
+  - 0.0
+  - 15.0
+  - 30.0
+  - 45.0
+  - 60.0
+  mount_pad_radius_mm: 6.0
+  mounts:
+  - label: A
+    x_mm: -69.0
+    z_mm: 80
+  - label: B
+    x_mm: 69.0
+    z_mm: 80
+  - label: C
+    x_mm: -69.0
+    z_mm: 16
+  - label: D
+    x_mm: 45.0
+    z_mm: 6
+  nut_depth_mm: 5.5
+  nut_floor_mm: 2.5
+  pitch_mm: 15
+  psu_height_mm: 86
+  rail_bottom_mm: 87.5
+  rail_depth_mm: 22.5
+  rail_height_mm: 13.5
+  screw_clearance_mm: 4.0
+  slot_width_3dpr_mm: 10.2438
+  stations: 10
+  top_x_mm:
+  - -52.5
+  - -22.5
+  - 7.5
+  - 37.5
+  - 67.5
+  top_y_mm: 15
+  width_mm: 150
+guide:
+  hardware:
+    nut:
+      extension: .glb
+      id: hardware_nut_m6
+      material: steel
+      name: M6 hex nut
+      quantity: 5
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      extension: .glb
+      id: hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length
+      material: steel
+      name: "#6-32 \xD7 6 mm flange"
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+    supply:
+      extension: .stl
+      id: computer_component_power_supply_atx
+      material: black
+      name: ATX power supply
+      quantity: 1
+      repo: oomp_computer_version_5
+  steps:
+  - action: Place the open frame with the long mounting rail above the asymmetric
+      screw pattern.
+    add:
+    - power_supply_face_plate
+    move: {}
+    title: Orient the frame
+  - action: Push each nut along its slot from the rear edge. Seat the flats fully
+      before fitting the frame.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    eye:
+    - 1.15
+    - 1.55
+    - 1.2
+    move:
+      nut_1:
+      - 0
+      - 22
+      - 0
+      nut_2:
+      - 0
+      - 22
+      - 0
+      nut_3:
+      - 0
+      - 22
+      - 0
+      nut_4:
+      - 0
+      - 22
+      - 0
+      nut_5:
+      - 0
+      - 22
+      - 0
+    title: Load the captive nuts
+  - action: Align the four asymmetric holes to the rear panel. Keep the rail clear
+      of the supply housing.
+    add:
+    - supply
+    move:
+      supply:
+      - 0
+      - 50
+      - 0
+    title: Match the power supply
+  - action: 'Fit four #6-32 screws from the outside. The illustrated 6 mm length is
+      an example. Check the permitted engagement for your supply before fitting.'
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    move:
+      screw_1:
+      - 0
+      - -21
+      - 0
+      screw_2:
+      - 0
+      - -21
+      - 0
+      screw_3:
+      - 0
+      - -21
+      - 0
+      screw_4:
+      - 0
+      - -21
+      - 0
+    title: Fit the frame
+  subtitle: Top rail
+  title: ATX power supply plate
+id: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+id_no_class: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+id_no_size: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+id_no_type: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+id_oobb: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+kwargs:
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_clearance_mm: 1.5
+  edge_radius_mm: 1.5
+  face_depth_mm: 3.0
+  filter: ''
+  modes:
+  - 'true'
+  - 3dpr
+  navigation: false
+  oomp_mode: project
+  oomp_run: true
+  overhang: true
+  overwrite: true
+  part_filter: ''
+  power_supply:
+    depth_mm: 140
+    fan_face: rear
+    fan_size_mm: 80
+    height_mm: 86
+    marker_depth_mm: 4
+    marker_diameter_mm: 3.5
+    mounts:
+    - label: A
+      x_from_left_mm: 6
+      z_from_base_mm: 80
+    - label: B
+      x_from_left_mm: 144
+      z_from_base_mm: 80
+    - label: C
+      x_from_left_mm: 6
+      z_from_base_mm: 16
+    - label: D
+      x_from_left_mm: 120
+      z_from_base_mm: 6
+    thread: '#6-32 UNC-2B'
+    width_mm: 150
+  printed_pieces:
+  - index: 1
+    name: Power supply face plate
+    plate: 1
+    role: power_supply_face_plate
+    source: 3dpr
+  resolution: 48
+  screw_clearance_mm: 4.0
+  slice_profiles: true
+  typ: all
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+md5: a2f47363aea5753f39a850150385a608
+md5_10: a2f47363ae
+md5_10_upper: A2F47363AE
+md5_5: a2f47
+md5_5_upper: A2F47
+md5_6: a2f473
+md5_6_alpha: 6cwabs
+md5_6_alpha_legacy: 6cwab
+md5_6_alpha_upper: 6CWABS
+md5_6_upper: A2F473
+mounting_sources:
+  ATX/ATX12V Power Supply Design Guide v1.1, Figure 4, page 23: https://xdevs.com/doc/Standards/ATX/ATX12V_Power_Supply_Design_Guide_Rev1.1.pdf#page=23
+name: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10 Width 1 Height
+  22 5 Depth
+name_no_class: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10
+  Width 1 Height 22 5 Depth
+name_no_size: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10 Width
+  1 Height 22 5 Depth
+name_no_type: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10 Width
+  1 Height 22 5 Depth
+name_proper: ATX power supply faceplate with M6 and M3 top rail
+oobb_details:
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_clearance_mm: 1.5
+  edge_radius_mm: 1.5
+  face_depth_mm: 3.0
+  oobb_type: power_supply_face_plate
+  overhang: true
+  power_supply:
+    depth_mm: 140
+    fan_face: rear
+    fan_size_mm: 80
+    height_mm: 86
+    marker_depth_mm: 4
+    marker_diameter_mm: 3.5
+    mounts:
+    - label: A
+      x_from_left_mm: 6
+      z_from_base_mm: 80
+    - label: B
+      x_from_left_mm: 144
+      z_from_base_mm: 80
+    - label: C
+      x_from_left_mm: 6
+      z_from_base_mm: 16
+    - label: D
+      x_from_left_mm: 120
+      z_from_base_mm: 6
+    thread: '#6-32 UNC-2B'
+    width_mm: 150
+  printed_pieces:
+  - index: 1
+    name: Power supply face plate
+    plate: 1
+    role: power_supply_face_plate
+    source: 3dpr
+  resolution: 48
+  run_scad: true
+  run_solidcraft: false
+  screw_clearance_mm: 4.0
+oobb_name: power_supply_face_plate
+oobb_type: power_supply_face_plate
+oomp_key: oomp_oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+power_supply_oomp_id: computer_component_power_supply_atx
+project_name: C:\gh\oomlout_oobb_holder_computer_component_version_5
+taxonomy_1: oobb
+taxonomy_10: 1_height
+taxonomy_10_capital: 1 Height
+taxonomy_10_first_letter: '1'
+taxonomy_10_first_letter_upper: '1'
+taxonomy_10_length_1: '1'
+taxonomy_10_length_2: '1_'
+taxonomy_10_length_3: 1_h
+taxonomy_10_length_4: 1_he
+taxonomy_10_length_5: 1_hei
+taxonomy_10_upper: 1_HEIGHT
+taxonomy_10_upper_length_1: '1'
+taxonomy_10_upper_length_2: '1_'
+taxonomy_10_upper_length_3: 1_H
+taxonomy_10_upper_length_4: 1_HE
+taxonomy_10_upper_length_5: 1_HEI
+taxonomy_11: 22_5_depth
+taxonomy_11_capital: 22.5 Depth
+taxonomy_11_first_letter: '2'
+taxonomy_11_first_letter_upper: '2'
+taxonomy_11_length_1: '2'
+taxonomy_11_length_2: '22'
+taxonomy_11_length_3: '22_'
+taxonomy_11_length_4: '22_5'
+taxonomy_11_length_5: '22_5_'
+taxonomy_11_upper: 22_5_DEPTH
+taxonomy_11_upper_length_1: '2'
+taxonomy_11_upper_length_2: '22'
+taxonomy_11_upper_length_3: '22_'
+taxonomy_11_upper_length_4: '22_5'
+taxonomy_11_upper_length_5: '22_5_'
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: holder
+taxonomy_3_capital: Holder
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ho
+taxonomy_3_length_3: hol
+taxonomy_3_length_4: hold
+taxonomy_3_length_5: holde
+taxonomy_3_upper: HOLDER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HO
+taxonomy_3_upper_length_3: HOL
+taxonomy_3_upper_length_4: HOLD
+taxonomy_3_upper_length_5: HOLDE
+taxonomy_4: computer
+taxonomy_4_capital: Computer
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: com
+taxonomy_4_length_4: comp
+taxonomy_4_length_5: compu
+taxonomy_4_upper: COMPUTER
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: COM
+taxonomy_4_upper_length_4: COMP
+taxonomy_4_upper_length_5: COMPU
+taxonomy_5: component
+taxonomy_5_capital: Component
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: co
+taxonomy_5_length_3: com
+taxonomy_5_length_4: comp
+taxonomy_5_length_5: compo
+taxonomy_5_upper: COMPONENT
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CO
+taxonomy_5_upper_length_3: COM
+taxonomy_5_upper_length_4: COMP
+taxonomy_5_upper_length_5: COMPO
+taxonomy_6: power_supply
+taxonomy_6_capital: Power Supply
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: po
+taxonomy_6_length_3: pow
+taxonomy_6_length_4: powe
+taxonomy_6_length_5: power
+taxonomy_6_upper: POWER_SUPPLY
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PO
+taxonomy_6_upper_length_3: POW
+taxonomy_6_upper_length_4: POWE
+taxonomy_6_upper_length_5: POWER
+taxonomy_7: atx
+taxonomy_7_capital: Atx
+taxonomy_7_first_letter: a
+taxonomy_7_first_letter_upper: A
+taxonomy_7_length_1: a
+taxonomy_7_length_2: at
+taxonomy_7_length_3: atx
+taxonomy_7_length_4: atx
+taxonomy_7_length_5: atx
+taxonomy_7_upper: ATX
+taxonomy_7_upper_length_1: A
+taxonomy_7_upper_length_2: AT
+taxonomy_7_upper_length_3: ATX
+taxonomy_7_upper_length_4: ATX
+taxonomy_7_upper_length_5: ATX
+taxonomy_8: face_plate
+taxonomy_8_capital: Face Plate
+taxonomy_8_first_letter: f
+taxonomy_8_first_letter_upper: F
+taxonomy_8_length_1: f
+taxonomy_8_length_2: fa
+taxonomy_8_length_3: fac
+taxonomy_8_length_4: face
+taxonomy_8_length_5: face_
+taxonomy_8_upper: FACE_PLATE
+taxonomy_8_upper_length_1: F
+taxonomy_8_upper_length_2: FA
+taxonomy_8_upper_length_3: FAC
+taxonomy_8_upper_length_4: FACE
+taxonomy_8_upper_length_5: FACE_
+taxonomy_9: 10_width
+taxonomy_9_capital: 10 Width
+taxonomy_9_first_letter: '1'
+taxonomy_9_first_letter_upper: '1'
+taxonomy_9_length_1: '1'
+taxonomy_9_length_2: '10'
+taxonomy_9_length_3: '10_'
+taxonomy_9_length_4: 10_w
+taxonomy_9_length_5: 10_wi
+taxonomy_9_upper: 10_WIDTH
+taxonomy_9_upper_length_1: '1'
+taxonomy_9_upper_length_2: '10'
+taxonomy_9_upper_length_3: '10_'
+taxonomy_9_upper_length_4: 10_W
+taxonomy_9_upper_length_5: 10_WI

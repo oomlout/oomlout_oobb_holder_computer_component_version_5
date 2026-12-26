@@ -1,0 +1,1513 @@
+project: OOBB computer component holders
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 39
+files:
+- file: working.3mf
+  sha256: 091f7aec5ec9d22b857927de386ed995a476fd68b12291f75f44601f391a887b
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
+    name: MicroATX full-height expansion card adapter, 4 slots
+    source_stls:
+    - parts/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff/part_1/3dpr.stl
+    source_sha256:
+    - c3e72b25f923ed93076e18de008580ff28f1d23782031fd33a4192c2dda3f67c
+    objects:
+    - name: Expansion card adapter
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth
+    name: 2.5-inch to 3.5-inch drive adapter
+    source_stls:
+    - parts/oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth/part_1/3dpr.stl
+    source_sha256:
+    - 6a41a950d4c58eec25ad56d1224380dc3af73370d75c32726ed378058869c21d
+    objects:
+    - name: Drive adapter
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid
+    name: NZXT grid adapter plate, 16 x 6, M6 captive nuts - Pause-print plate
+    source_stls:
+    - parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_1/3dpr.stl
+    source_sha256:
+    - ebd6cb22ea9a878b42e0c3beae7bb0a49908c709084d056be84e771b6a633a71
+    objects:
+    - name: Pause-print plate
+      filament: 1
+    printed_pieces: 1
+    notes: Insert nuts at the 9 mm pause. Skip plates 2 and 3 for this option.
+    pause_after_mm: 9.0
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid
+    name: NZXT grid adapter plate, 16 x 6, M6 captive nuts - Screw-together base
+    source_stls:
+    - parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_2/3dpr.stl
+    source_sha256:
+    - 470c1ddcf75832572c0c16320cf86c959933cb468f1432641574880f9493e877
+    objects:
+    - name: Screw-together base
+      filament: 1
+    printed_pieces: 1
+    notes: For screw assembly print plates 2 and 3 only.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid
+    name: NZXT grid adapter plate, 16 x 6, M6 captive nuts - Retaining cover
+    source_stls:
+    - parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid/part_3/3dpr.stl
+    source_sha256:
+    - 1e43a73f286a4bc1b3e3fb25d8c19972be8909e31ad24c77e05a0e5c83229534
+    objects:
+    - name: Retaining cover
+      filament: 1
+    printed_pieces: 1
+    notes: For screw assembly print plates 2 and 3 only.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
+    name: NZXT grid adapter plate, 3 x 3, M6 captive nuts - Pause-print plate
+    source_stls:
+    - parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_1/3dpr.stl
+    source_sha256:
+    - a426b0743ff60c59d971144e2bf3dbad2e7a4ccdc95b49fb28c2bf6bd5ac3121
+    objects:
+    - name: Pause-print plate
+      filament: 1
+    printed_pieces: 1
+    notes: Insert nuts at the 9 mm pause. Skip plates 2 and 3 for this option.
+    pause_after_mm: 9.0
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
+    name: NZXT grid adapter plate, 3 x 3, M6 captive nuts - Screw-together base
+    source_stls:
+    - parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_2/3dpr.stl
+    source_sha256:
+    - 8b0bffa26bb8304858bc676e93cdb39cb9c31a1bede9808f90205a2611943eb2
+    objects:
+    - name: Screw-together base
+      filament: 1
+    printed_pieces: 1
+    notes: For screw assembly print plates 2 and 3 only.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
+    name: NZXT grid adapter plate, 3 x 3, M6 captive nuts - Retaining cover
+    source_stls:
+    - parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_3/3dpr.stl
+    source_sha256:
+    - 1b76fd5099896c92e90ebb706e70ac1fb619896eb46cc3f62585784a9b5341ec
+    objects:
+    - name: Retaining cover
+      filament: 1
+    printed_pieces: 1
+    notes: For screw assembly print plates 2 and 3 only.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
+    name: 120 mm fan plate, compact, 10 × 10 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 5ef402185b66682cea07640fc4aa85f3331307e787deee3badca0b66e2e4f3dc
+    - c7a204f64d868b5754866fc99b68bc9dc73e51c5b3d4ca9e14633510151218b0
+    - c26ae1c0ceb33c7ceb69f21513c451c521c84aff0bd8166404f8a6254436f014
+    - 788510da2fae26ed27faf317e2f8e310bd451ef8461fd2c06c1569f45cb11790
+    - 4d38328bf4e6c5bf13b15fca36a144bfaba6d74f102a2ee74f827b850bb658a5
+    - a473227a87b2096a7b58d802a362b73702a81ae69fc055a38e5de1ca7234ffee
+    - 05e1539a003b5aef6d771c5de03b235aea2e90a1742871005b6e7d47d9b1c1f8
+    - 16bc0dc7a813918b43ae2f26a48ca97ec7a6d424642e91cc91eec0cea233b043
+    - c81271b7fd1730d0266d35b5e1819552e5996ddf1c9b12b9b3978002547301c4
+    - 61da30a7a33966dc64abbc753b4cd6052303d2852191921a14035e1c71218cf4
+    - 0a4a63223a2c8c9d0342f41cd30ea272bcae93e1626e855b7254abfb834232a7
+    - 144baa3b3bac73c5ac4cedc8fd82cb99ff9ae76b08a01ad2c2e225b15e365009
+    - c94cd813d4f862790eb5e63190dfcdf79351c39453ee7ad14fdfe4180553cce3
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+- file: working_2.3mf
+  sha256: 0fa567349ca1ce002e3bf15550a076e4eb500bd36884fde56c85cb69a3eb4ace
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth
+    name: 120 mm fan plate, full perimeter, 11 × 11 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - d4bf4a994386afd629dea773d82bfd0f01f325488ff3d4f9a04a8c5690369253
+    - fdce3409a862e9ac5a0b3e2b9675ddab6a0bcf964578a0c30361d0be3a0183a7
+    - 57b499919a6977c8b0a2cf6aab7985c1de1b0d183f4b74f188b22778cea07ec2
+    - 90b5c20d0a7bf7a1a9f3e180ac06e4440becf1d28f6a01a3c678bf66cf107e6a
+    - 10173e5a23f90ce9d269139a03f8d790f544d1899fe38da7f9f399707abddbf5
+    - 51eacf66b6e72e08a6375dc3265af8b8e461d6911a5250fc886d0212721f6960
+    - c73e4b53f9412fb09235bb74385ded4ae5f48e353e8346d78ae8eba815b3b3a3
+    - f0e7362ab07783296ac7eef47cf5a354035543725d1b95ba9b2e911c0693a227
+    - 44ef4929ef6c280d3304e52f4aa0047ffd5c4475a96844c37289679473011911
+    - d2b1d80062a3b330d5f6cdd6141b6d7e4612f644b37e873772507c23d21565c6
+    - e6aab115edfe4a474bf7f41ea965327282aca625010dd010af02dbe08435deae
+    - 7abdb56e61bb50254ee32e893e3b204c6f359455bf3b3cb02ed91af9a386109b
+    - a4a2a925b7518a0ba377c3b6cec2be66cd731d335221e2f62fc0164212d0f98c
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth
+    name: 140 mm fan plate, compact, 11 × 11 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 08861097c3fe461185385d70aaa41233401d1f2180897f1d9ad1f6efb120c1c0
+    - fdce3409a862e9ac5a0b3e2b9675ddab6a0bcf964578a0c30361d0be3a0183a7
+    - 57b499919a6977c8b0a2cf6aab7985c1de1b0d183f4b74f188b22778cea07ec2
+    - 90b5c20d0a7bf7a1a9f3e180ac06e4440becf1d28f6a01a3c678bf66cf107e6a
+    - 10173e5a23f90ce9d269139a03f8d790f544d1899fe38da7f9f399707abddbf5
+    - 51eacf66b6e72e08a6375dc3265af8b8e461d6911a5250fc886d0212721f6960
+    - c73e4b53f9412fb09235bb74385ded4ae5f48e353e8346d78ae8eba815b3b3a3
+    - f0e7362ab07783296ac7eef47cf5a354035543725d1b95ba9b2e911c0693a227
+    - 44ef4929ef6c280d3304e52f4aa0047ffd5c4475a96844c37289679473011911
+    - d2b1d80062a3b330d5f6cdd6141b6d7e4612f644b37e873772507c23d21565c6
+    - e6aab115edfe4a474bf7f41ea965327282aca625010dd010af02dbe08435deae
+    - 7abdb56e61bb50254ee32e893e3b204c6f359455bf3b3cb02ed91af9a386109b
+    - a4a2a925b7518a0ba377c3b6cec2be66cd731d335221e2f62fc0164212d0f98c
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth
+    name: 140 mm fan plate, full perimeter, 12 × 12 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 8602f73170ecc2e50475a069f7bbf493753a6b34cd411d0044c10a04e9fe531f
+    - 721f5aee4ad3606ab27c616ded6226539806b8aacf316de2e1e7f79b77ea2716
+    - 16ba9c3b3b5ede38498338c82a66b3f9401532b21457c9ae36686a20b9f15e78
+    - e4a559daf1793b0370fb2ec90443fd2d0d675a5a86b16dfcdd0c8c94b793cdaf
+    - 71f3538126e36d1f0ebce00a902528b882946a62b61a2b8a1c4daf61ef40e840
+    - b03dd911bb6546ddc47044176d5c8ba2dadca59ad04fc4a1a1fc457a270a4f95
+    - 5b990d8563db90aae8db408e6b0e895fa8b384e747bfff837bad711b07a26865
+    - c9347ac351ee5f3d35804497d6ff0561662ac164e9ef6fb59a78575b0c0c67fe
+    - 19ed3128273c4c24cb8d492f69540e3bc84c84dfda715cfff60dcfccf9d21870
+    - 7411d31e2f3ad194e1d97e04c0ae6f2ce6f10563fefa66f543c1db34bbaaa8c0
+    - 358db112f06739da13978c8faa90808970f923b184846abf37179fcec49c7bde
+    - f1877e35851097284d8f779277ea62776995f6723bac04dd39c62e1f622d63d3
+    - c60cc1eda41208949433675817fb9f9affffeef60f510ddb2052e7539c4debff
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth
+    name: 40 mm fan plate, compact, 5 × 5 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 4c7540fb8b01f65bef7ee8978e22acfabc5e1699d6b60c0a8603f592e9529dc6
+    - 35cbc20e0795e86201d474bc2638d3772e151302082979b0500ea1d004590305
+    - ce1a9889b62528bb3cd548ec25415b028ff9612e12a5a6fc749aba704bf906f2
+    - 617022560c2cb2dc45cb6e8aafeebd221001d248bb3feaa6a9ac863e0fba692f
+    - 95de10aa6c4cd332b6c871706589bb8fd1ff79b4a81d8f0740c2e39dbc7b93e5
+    - 2bff5b9d90e2d7feb1cc0e4ff1148c958d6bdd29e67884f7f4ddbe4bb4d55cbd
+    - ab34cd7e0d94c0fa78ac10ac66279fc47be2e5868b5f59c2a2b7c0f8ddf7eb81
+    - 2f3482bd5d23448e3b95b114ac8357e585e1968330b08a1a3ba9a6aa83a40354
+    - 134dd0fa870aa8c3255b5335bce88b43f61ede4ee3d491ffe04a4cede758171e
+    - af35e3330c88c28c83350777eeb76572be22b31140d79ec217f4c07d41ad5eae
+    - 885b6a7d374870a601fb2d81a508aaea0eaa9f5446ce4eaf3da35e335ee1b9f6
+    - ff2901f73d20c2c096b4b2780725b831ef982ec541a9cbdf9a40ae25f2afe48c
+    - 0380345f38eb643f887af9a1c5ec503a3603b73be98084d7f1d0020f6ff9ea75
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth
+    name: 40 mm fan plate, full perimeter, 6 × 6 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - d9026c8f9ad529c4885c51a24e31f52b59b2c322e1fbd10a6c04bf6ee01e3b67
+    - fdebcd9baa8e0b9f8174a70d2e1fa08083d56753ff6a8e632ec31b283bd05f47
+    - fe616c0d4da315323111f42d114f14872b1d9cf12090c5e10503d89d9f07eb36
+    - 45cec46a979c553849233a84a70250bd34a2dc7b79e9be260985f9de18e49e8b
+    - faedf785d78f9b29b06882043fe20642b1f35979cda6c81f60a03a95fd8431da
+    - 958d18a78e51b9d4578b2fe7332aaef9b6323295e107b56fb5ef4d2a0d9b807c
+    - 252d77910b933b357387f6d75e8cb32e891a383970ce5475efe6599fd38e8853
+    - 9ef20c50926c3c490ce03d84110f9bd489a23ea85de38ea5a129e1e7bb025dfd
+    - 1b13324d70e6034a97b874419207f579a4ee2894c2394dda4755cbfdf48b51c9
+    - 0ead9452cc63194b6d85d79a0c2265ba277bdcf98f2c0437a62ecb61d8e4aab9
+    - 9cd63530549d74ef2ecf00ae24170f3aa8680b591f9decf8fd84c9e86dcd068b
+    - b201967e02578f771b4ede6b2d52b33420457aeb806b4af188ef57e8ec19bf31
+    - 7bf16524e72b242d0d749b641304c4749657bceb4fb13c7516145e9ff4aa49a6
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth
+    name: 60 mm fan plate, compact, 6 × 6 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_compact_6_width_6_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 451346a0194cc9cb1f1f917d78306af78bb235b479e32c0633b500d6e18e5005
+    - ccb6580c091dd96a541bb441c3ba52f6ce2982ad9aa3cdd970a1288ac9252a87
+    - fe616c0d4da315323111f42d114f14872b1d9cf12090c5e10503d89d9f07eb36
+    - 45cec46a979c553849233a84a70250bd34a2dc7b79e9be260985f9de18e49e8b
+    - faedf785d78f9b29b06882043fe20642b1f35979cda6c81f60a03a95fd8431da
+    - 958d18a78e51b9d4578b2fe7332aaef9b6323295e107b56fb5ef4d2a0d9b807c
+    - 252d77910b933b357387f6d75e8cb32e891a383970ce5475efe6599fd38e8853
+    - 9ef20c50926c3c490ce03d84110f9bd489a23ea85de38ea5a129e1e7bb025dfd
+    - 1b13324d70e6034a97b874419207f579a4ee2894c2394dda4755cbfdf48b51c9
+    - 0ead9452cc63194b6d85d79a0c2265ba277bdcf98f2c0437a62ecb61d8e4aab9
+    - 9cd63530549d74ef2ecf00ae24170f3aa8680b591f9decf8fd84c9e86dcd068b
+    - b201967e02578f771b4ede6b2d52b33420457aeb806b4af188ef57e8ec19bf31
+    - 7bf16524e72b242d0d749b641304c4749657bceb4fb13c7516145e9ff4aa49a6
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth
+    name: 60 mm fan plate, full perimeter, 7 × 7 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_60_mm_full_perimeter_7_width_7_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - e9a62f521137a78c0fa539dea2748f9def828b495418f5b7b91cbf782d141690
+    - 2ab5fcabfc56f8c6439daf8986996e5f130f8eab95afc3b81089c3759b4810db
+    - cbaf693d912666340d9522ac6d350255048b22691e0f2b418e76f5ac7e8221de
+    - f72a95e512c27fc01d3ef1b930e06d9a63aac858c869dd80e624d009390c9738
+    - 7f9febd162ecfcb7321bc71c0ad35d1a3b6b43c432a5979ba50c551e64331bf8
+    - 6e72b5d282f2e649fc625724cc8447eb209aee4d2f4218cc416d1a342c86fbc8
+    - 11dd4db7e8a88a0384bf49d8b2939de70a2eebdd5daadb5e0d8384752f25a6e9
+    - 07eb7afaaee647be15673ba370e9ebe93cc601430e766922fa8b95807e5dc51b
+    - 3e204497236aa03cca429e846cd2a3e81e5657d1b57ffab80bd2270c55b11c00
+    - 710edd7bbcdb649f426843916efba69c8724dac448a18f47dc1da79e3ffe1f9b
+    - 04eb4f8ec3b0eab6dd425be97459b8b874c3659818d6e109761a74d5c3af033c
+    - 08071bec51334fa1544a928fbcf42f0c76c70c4de0225cceff04131848800242
+    - e9b5b65c8b1214104ea0991caee77f1f7beaa1877f85b6a1da748f19261af61b
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth
+    name: 80 mm fan plate, compact, 7 × 7 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_compact_7_width_7_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 29555185ebb66c913585dbb391245ba4d06aeae50f7785cb30229f912a6ec5a3
+    - 2ab5fcabfc56f8c6439daf8986996e5f130f8eab95afc3b81089c3759b4810db
+    - cbaf693d912666340d9522ac6d350255048b22691e0f2b418e76f5ac7e8221de
+    - f72a95e512c27fc01d3ef1b930e06d9a63aac858c869dd80e624d009390c9738
+    - 7f9febd162ecfcb7321bc71c0ad35d1a3b6b43c432a5979ba50c551e64331bf8
+    - 6e72b5d282f2e649fc625724cc8447eb209aee4d2f4218cc416d1a342c86fbc8
+    - 11dd4db7e8a88a0384bf49d8b2939de70a2eebdd5daadb5e0d8384752f25a6e9
+    - 07eb7afaaee647be15673ba370e9ebe93cc601430e766922fa8b95807e5dc51b
+    - 3e204497236aa03cca429e846cd2a3e81e5657d1b57ffab80bd2270c55b11c00
+    - 710edd7bbcdb649f426843916efba69c8724dac448a18f47dc1da79e3ffe1f9b
+    - 04eb4f8ec3b0eab6dd425be97459b8b874c3659818d6e109761a74d5c3af033c
+    - 08071bec51334fa1544a928fbcf42f0c76c70c4de0225cceff04131848800242
+    - e9b5b65c8b1214104ea0991caee77f1f7beaa1877f85b6a1da748f19261af61b
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth
+    name: 80 mm fan plate, full perimeter, 8 × 8 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 5125f56e1eb88b3e606bee181ef5cdc022b745fa512ca6af7aef91cd71a15854
+    - fc4fcea97abb699756f56e4dc6812e039d9031e085cb7d4425803226e243e8e6
+    - 29c53e147791b8a19a6c7428dcd8b5c25390f15e2d7a8f0e48277b18201b1b6d
+    - 70785fd2c51e42ca7fa47650bb090f08164aca46da09bd943829891f854fd068
+    - 2b458acfa9aa99f0acea361d750494d4fcd03dd4ec2c212181f1d6c3ff1caa4e
+    - 8ef32709edb55f1cafb59f02a4b0ace38974933b17f9cab7cd55376bd0603c0d
+    - 9f58102dea11b7e10688ddf475abae77b778376794080ee354037c77e2ab0771
+    - 31530a0245e88273165c15581068353cdb35ee6f3c33480200666ff8b8b857f1
+    - a5e3d25eca862f00d7ec6d2c708abe6913115b1f2eb54cfafa7851435d63ec73
+    - 35ccfe634eeffdba26d4310bc40e92a8f8ebaef93dcb6c8fc74953a7ebec65e4
+    - ca6959750ade0779cc39979d7428914d7ae195d121fb8f360eee1970337051f6
+    - 841fbd4c7f329ba5ae4bab34a637f58b5504632d14428be73c806554b20f7f7e
+    - ff9011df7fcdd284340b7c03553da886f2f74c7d311245ed8ce7732dfb2858ad
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+- file: working_3.3mf
+  sha256: 5b82c9b86e15f0f53b7db1a166d611bf973135f2a853195caea70d489ede742f
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth
+    name: 92 mm fan plate, compact, 8 × 8 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 3e4a028894e775f3ed97d93a3fc055782d42063809b0029b7ebcf39ce5366b7b
+    - fc4fcea97abb699756f56e4dc6812e039d9031e085cb7d4425803226e243e8e6
+    - 29c53e147791b8a19a6c7428dcd8b5c25390f15e2d7a8f0e48277b18201b1b6d
+    - 70785fd2c51e42ca7fa47650bb090f08164aca46da09bd943829891f854fd068
+    - 2b458acfa9aa99f0acea361d750494d4fcd03dd4ec2c212181f1d6c3ff1caa4e
+    - 8ef32709edb55f1cafb59f02a4b0ace38974933b17f9cab7cd55376bd0603c0d
+    - 9f58102dea11b7e10688ddf475abae77b778376794080ee354037c77e2ab0771
+    - 31530a0245e88273165c15581068353cdb35ee6f3c33480200666ff8b8b857f1
+    - a5e3d25eca862f00d7ec6d2c708abe6913115b1f2eb54cfafa7851435d63ec73
+    - 35ccfe634eeffdba26d4310bc40e92a8f8ebaef93dcb6c8fc74953a7ebec65e4
+    - ca6959750ade0779cc39979d7428914d7ae195d121fb8f360eee1970337051f6
+    - 841fbd4c7f329ba5ae4bab34a637f58b5504632d14428be73c806554b20f7f7e
+    - ff9011df7fcdd284340b7c03553da886f2f74c7d311245ed8ce7732dfb2858ad
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth
+    name: 92 mm fan plate, full perimeter, 9 × 9 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 20296c80d42e24bd977f957c0d5161cd0b8fc86969ec339cd10d3a982b713823
+    - 502991301e5cdd36bf8a3f0e40a4d0e5a85010aba2d72b223b1439b7bf1b3227
+    - aa72a3bf69e95eb47cae71fa3d9af6eb709ae3dc395881c6fa8e52613098219e
+    - 6fbcf4c06c2fb1dd4c805d0b5f58e6e7866aca89cc5698d682f66ba69e92348c
+    - 9d3167790a67dafc18f007a6a77d8674a81423666ffd1ba2961b6779821adc52
+    - c66d36127db9dbb1712cb293bd414ee419fd24ccfa747d0cf2d156e765e5661c
+    - 4d8a7ff666d0d66287445ea6ce6b10bef4fb3e9cc7b6988f29720c47bde8221e
+    - 11a712262f44ea5196412a8188b5a6de1e5da473682b16b91f1da9c55469ebfa
+    - 12be4354382cfc1850093fc63d673ffe2922cd99e4e1b6e1585a5560ccc28e02
+    - 6d00fcea69c0b52cfd37eb95a2cb1f60e7689d795fb146dc5b77cdcfd4e23de7
+    - 0372984c44e84a05344a0027c3d8a2353c75e972318e4350c8caae0f55ace3c4
+    - 486ce5a34e7c049862160faea52529a468b70e0bccd07bdbc163faf93cacef73
+    - 9b7d193ea5a80dfb722fc88e6cf2755d98ed76704858730c0beb40a5d760990a
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth
+    name: Graphics-card support pair, M6 x 100 mm screw
+    source_stls:
+    - parts/oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth/part_2/3dpr.stl
+    source_sha256:
+    - 9f971ff6d4821e56b8aa51ac2ad25d006e952b0190752a6a48434929372fcfad
+    - 52dc0da368ea910ff4991441111b219735bb8660789db40017c4d855fed73489
+    objects:
+    - name: Threaded inner post
+      filament: 1
+    - name: Outer sleeve and foot
+      filament: 1
+    printed_pieces: 2
+    notes: Print the inner post and sleeve together. Keep the bore clear.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth
+    name: Graphics-card support pair, M6 x 25 mm screw
+    source_stls:
+    - parts/oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth/part_2/3dpr.stl
+    source_sha256:
+    - 0c15de0a8b057f72e48ddd37c33851a91c0d055c82ff94a96cba41a52d5384c6
+    - a92b5250c5972a552014af1671bfbef57853f61eb406ab5bef26ea2180a252d6
+    objects:
+    - name: Threaded inner post
+      filament: 1
+    - name: Outer sleeve and foot
+      filament: 1
+    printed_pieces: 2
+    notes: Print the inner post and sleeve together. Keep the bore clear.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth
+    name: Graphics-card support pair, M6 x 50 mm screw
+    source_stls:
+    - parts/oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_graphics_card_support_50_mm_screw_pair_3_width_3_height_70_depth/part_2/3dpr.stl
+    source_sha256:
+    - 01372507b6975275fdefc0935a9e4d9196730c77c7bc5e9366d6f300c3814757
+    - 699ae4974dafd9e57f02704e41fb77e9a4266c080a6b01858912eeae9115c123
+    objects:
+    - name: Threaded inner post
+      filament: 1
+    - name: Outer sleeve and foot
+      filament: 1
+    printed_pieces: 2
+    notes: Print the inner post and sleeve together. Keep the bore clear.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth
+    name: 2.5-inch drive tray with OOBB side flanges
+    source_stls:
+    - parts/oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth/part_1/3dpr.stl
+    source_sha256:
+    - 50704991cf8ea0cf71585fea9fce4e070d673d1d95d6b0cae8f228eeddf4b09c
+    objects:
+    - name: Drive tray
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+    name: 3.5-inch drive tray with OOBB side flanges
+    source_stls:
+    - parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth/part_1/3dpr.stl
+    source_sha256:
+    - f75fee5927cd6029508d342b8614abbce15d2d2cc3a50a7a681ab69b6c54d2b9
+    objects:
+    - name: Drive tray
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+    name: ATX and MicroATX skeleton motherboard mounting plate, four piece - North
+      west quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_1/3dpr.stl
+    source_sha256:
+    - 9fd21e96322270dffb8df4681639edc27b1788be033334b74db936ef4def7570
+    objects:
+    - name: North west quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+    name: ATX and MicroATX skeleton motherboard mounting plate, four piece - North
+      east quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_2/3dpr.stl
+    source_sha256:
+    - 8d5fd12410d4d648a9a2faf5e5e174408827dac011cd6abaad3ce5eedf9c9a3b
+    objects:
+    - name: North east quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+- file: working_4.3mf
+  sha256: 21bbafb2d5eedf3acb2533e7f025ee85aa8c1912b41736fd545e4736ecb7c7d2
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+    name: ATX and MicroATX skeleton motherboard mounting plate, four piece - South
+      west quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_3/3dpr.stl
+    source_sha256:
+    - a387ac311dd1249f2a6f931387b753d8f1c9ab5141206f3af92893387d9d6115
+    objects:
+    - name: South west quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+    name: ATX and MicroATX skeleton motherboard mounting plate, four piece - South
+      east quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_4/3dpr.stl
+    source_sha256:
+    - b5101bb67b2196cd519c2e80d53f782e707b6bda8f0172322bcc0c482d830d5e
+    objects:
+    - name: South east quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth
+    name: MicroATX motherboard mounting plate, four piece - North west quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth/part_1/3dpr.stl
+    source_sha256:
+    - 2b93752738700cd945684362d5ca39a9684a419fce1ea6598416a1316899887e
+    objects:
+    - name: North west quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth
+    name: MicroATX motherboard mounting plate, four piece - North east quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth/part_2/3dpr.stl
+    source_sha256:
+    - eeab5e40934083cb6c7d4fe2571b1d848979e23c6ef58fd5974823416e69818c
+    objects:
+    - name: North east quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth
+    name: MicroATX motherboard mounting plate, four piece - South west quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth/part_3/3dpr.stl
+    source_sha256:
+    - 0b74405a0d4bce7b151c980056e4a1b55c806d93231a35c1741b2f74102e51da
+    objects:
+    - name: South west quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 6
+    catalogue_plate: 33
+    part_id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth
+    name: MicroATX motherboard mounting plate, four piece - South east quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth/part_4/3dpr.stl
+    source_sha256:
+    - 74ee130c4f5a32bffa602028ade5b1ee8c13d6bdaa1ff879fa5f4ee2b3330de5
+    objects:
+    - name: South east quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 7
+    catalogue_plate: 34
+    part_id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth
+    name: MicroATX skeleton motherboard mounting plate, four piece - North west quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth/part_1/3dpr.stl
+    source_sha256:
+    - a06b2c4591c5b2f1ef14ec2dbf3dca783f15390b7ed01910f2b4419e589ac4b2
+    objects:
+    - name: North west quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 8
+    catalogue_plate: 35
+    part_id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth
+    name: MicroATX skeleton motherboard mounting plate, four piece - North east quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth/part_2/3dpr.stl
+    source_sha256:
+    - 2603d0ed0462fcea66651cd5cdf4d76c8d22241ceb71c0b4fb2e5f740f518628
+    objects:
+    - name: North east quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 9
+    catalogue_plate: 36
+    part_id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth
+    name: MicroATX skeleton motherboard mounting plate, four piece - South west quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth/part_3/3dpr.stl
+    source_sha256:
+    - 3eb919ec24070408a5894d22417fb45327df1463e1f739daec4faea339cd7542
+    objects:
+    - name: South west quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+- file: working_5.3mf
+  sha256: 68c2db23dbfbdfbaa5d8ca1550b9777a24cb6590e1c4da4c6cd839357d76ade6
+  plates:
+  - plate: 1
+    catalogue_plate: 37
+    part_id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth
+    name: MicroATX skeleton motherboard mounting plate, four piece - South east quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth/part_4/3dpr.stl
+    source_sha256:
+    - 669bc3efb3032ed98b9976c57644ce4a7753e5b0a555057d2872126de3fbe927
+    objects:
+    - name: South east quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 2
+    catalogue_plate: 38
+    part_id: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+    name: ATX power supply faceplate with M6 and M3 top rail
+    source_stls:
+    - parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth/part_1/3dpr.stl
+    source_sha256:
+    - 4b47d6b6efa84c600d6ab2f8192e1a9400e5f1f88bf358b19517c8fc3c06412e
+    objects:
+    - name: Power supply face plate
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+  - plate: 3
+    catalogue_plate: 39
+    part_id: oobb_part_holder_computer_component_power_supply_atx_face_plate_12_width_6_height_22_5_depth
+    name: ATX power supply faceplate with M6 and M3 top and side rails
+    source_stls:
+    - parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_12_width_6_height_22_5_depth/part_1/3dpr.stl
+    source_sha256:
+    - 43529e24b42305c6e6968a661558e540de2ab56159030ad4feb0d17675459648
+    objects:
+    - name: Power supply face plate
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+makerworld:
+  design_type: Original
+  model_name: OOBB computer component holders
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+  material: PLA
+  print_profiles:
+  - file: working.3mf
+    name: OOBB computer component holders · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_2.3mf
+    name: OOBB computer component holders · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_3.3mf
+    name: OOBB computer component holders · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_4.3mf
+    name: OOBB computer component holders · 28–36
+    description: Catalogue plates 28–36. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+  - file: working_5.3mf
+    name: OOBB computer component holders · 37–39
+    description: Catalogue plates 37–39. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
+      infill.
+format: oobb-print-projects-v1
+scope: catalogue
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 091f7aec5ec9d22b857927de386ed995a476fd68b12291f75f44601f391a887b
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2008244
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1480943
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 10537092
+    warnings: ''
+    pause_after_mm:
+    - 9.0
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8110750
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2347463
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1193254
+    warnings: ''
+    pause_after_mm:
+    - 9.0
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1140858
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 397576
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2773413
+    warnings: ''
+    pause_after_mm: []
+- file: working_2.3mf
+  sha256: 0fa567349ca1ce002e3bf15550a076e4eb500bd36884fde56c85cb69a3eb4ace
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4205803
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2956784
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4526298
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2394807
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3112214
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2069983
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2916795
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2215606
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3266289
+    warnings: ''
+    pause_after_mm: []
+- file: working_3.3mf
+  sha256: 5b82c9b86e15f0f53b7db1a166d611bf973135f2a853195caea70d489ede742f
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2422353
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3579410
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 11898042
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5746583
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 7493713
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 5100839
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 13119161
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4072909
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4143651
+    warnings: ''
+    pause_after_mm: []
+- file: working_4.3mf
+  sha256: 21bbafb2d5eedf3acb2533e7f025ee85aa8c1912b41736fd545e4736ecb7c7d2
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4834755
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3904289
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2243473
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2289629
+    warnings: ''
+    pause_after_mm: []
+  - plate: 5
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2444317
+    warnings: ''
+    pause_after_mm: []
+  - plate: 6
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2283225
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3687989
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3757841
+    warnings: ''
+    pause_after_mm: []
+  - plate: 9
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4216416
+    warnings: ''
+    pause_after_mm: []
+- file: working_5.3mf
+  sha256: 68c2db23dbfbdfbaa5d8ca1550b9777a24cb6590e1c4da4c6cd839357d76ade6
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3666134
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4308460
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 8777104
+    warnings: ''
+    pause_after_mm: []

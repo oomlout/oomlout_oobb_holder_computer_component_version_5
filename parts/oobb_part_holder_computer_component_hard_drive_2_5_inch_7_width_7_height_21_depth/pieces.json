@@ -1,0 +1,16 @@
+[
+  {
+    "parent": "oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth",
+    "index": 1,
+    "role": "drive_tray",
+    "name": "Drive tray",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/1ygkwn_1",
+      "bip": "https://oom.lt/bip/cram_entire_battle_always_1",
+      "md5": "https://oom.lt/md5/322970_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_hard_drive_2_5_inch_7_width_7_height_21_depth_1"
+    }
+  }
+]

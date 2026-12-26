@@ -1,5 +1,8 @@
+assembly_required: true
+cut_stock: false
 depth: 7.0
 display_name: MicroATX motherboard mounting plate, four piece
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 geometry:
   bed_size_mm: 256.0
   depth_mm: 7.0
@@ -479,6 +482,181 @@ geometry:
     y_mm: -43.18
   thread_reach_mm: 2.4
   tongue_reach_mm: 18.0
+guide:
+  eye:
+  - 1.15
+  - -1.55
+  - 2.8
+  hardware:
+    nut:
+      id: hardware_nut_m3
+      name: M3 hex nut
+      quantity: 12
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length
+      name: M3 × 6 mm countersunk
+      quantity: 12
+      repo: oomp_hardware_screw_version_5
+  steps:
+  - action: Place the north-east and south-west quadrants opposite each other. Keep
+      the rear I/O edge at the top of the layout.
+    add:
+    - north_east
+    - south_west
+    move: {}
+    title: Arrange the receivers
+  - action: Fit 12 M3 nuts into the underside lap pockets. Hold the nuts in their
+      seats while returning the plates to the bench.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    - nut_6
+    - nut_7
+    - nut_8
+    - nut_9
+    - nut_10
+    - nut_11
+    - nut_12
+    eye:
+    - 1.15
+    - -1.55
+    - -2.8
+    move:
+      nut_1:
+      - 0
+      - 0
+      - -27
+      nut_10:
+      - 0
+      - 0
+      - -27
+      nut_11:
+      - 0
+      - 0
+      - -27
+      nut_12:
+      - 0
+      - 0
+      - -27
+      nut_2:
+      - 0
+      - 0
+      - -27
+      nut_3:
+      - 0
+      - 0
+      - -27
+      nut_4:
+      - 0
+      - 0
+      - -27
+      nut_5:
+      - 0
+      - 0
+      - -27
+      nut_6:
+      - 0
+      - 0
+      - -27
+      nut_7:
+      - 0
+      - 0
+      - -27
+      nut_8:
+      - 0
+      - 0
+      - -27
+      nut_9:
+      - 0
+      - 0
+      - -27
+    title: Load the joint nuts
+  - action: Turn the north-west and south-east prints over so their tabs face up.
+      Lower the tabs into the recesses and align each countersink.
+    add:
+    - north_west
+    - south_east
+    move:
+      north_west:
+      - 0
+      - 0
+      - 48
+      south_east:
+      - 0
+      - 0
+      - 48
+    title: Lower the tabs
+  - action: Fit the 12 M3 × 6 mm countersunk screws from above. Start all screws before
+      tightening them evenly across the seams.
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    - screw_5
+    - screw_6
+    - screw_7
+    - screw_8
+    - screw_9
+    - screw_10
+    - screw_11
+    - screw_12
+    move:
+      screw_1:
+      - 0
+      - 0
+      - 26
+      screw_10:
+      - 0
+      - 0
+      - 26
+      screw_11:
+      - 0
+      - 0
+      - 26
+      screw_12:
+      - 0
+      - 0
+      - 26
+      screw_2:
+      - 0
+      - 0
+      - 26
+      screw_3:
+      - 0
+      - 0
+      - 26
+      screw_4:
+      - 0
+      - 0
+      - 26
+      screw_5:
+      - 0
+      - 0
+      - 26
+      screw_6:
+      - 0
+      - 0
+      - 26
+      screw_7:
+      - 0
+      - 0
+      - 26
+      screw_8:
+      - 0
+      - 0
+      - 26
+      screw_9:
+      - 0
+      - 0
+      - 26
+    title: Fasten all four seams
+  subtitle: 18 × 18 / four quadrants / 7 mm thick
+  title: MicroATX mounting plate
 height: 18
 mother_board_oomp_id: computer_component_mother_board_micro_atx
 mounting_sources:
@@ -521,6 +699,27 @@ oobb_details:
   height: 18
   oobb_type: mother_board_plate
   overhang: true
+  printed_pieces:
+  - index: 1
+    name: North west quadrant
+    plate: 1
+    role: north_west
+    source: 3dpr_north_west
+  - index: 2
+    name: North east quadrant
+    plate: 2
+    role: north_east
+    source: 3dpr_north_east
+  - index: 3
+    name: South west quadrant
+    plate: 3
+    role: south_west
+    source: 3dpr_south_west
+  - index: 4
+    name: South east quadrant
+    plate: 4
+    role: south_east
+    source: 3dpr_south_east
   run_scad: true
   run_solidcraft: false
   width: 18

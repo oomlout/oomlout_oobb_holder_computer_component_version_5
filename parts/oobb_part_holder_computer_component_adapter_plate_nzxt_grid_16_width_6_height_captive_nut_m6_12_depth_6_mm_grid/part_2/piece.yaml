@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid
+index: 2
+role: base
+name: Screw-together base
+folder: part_2
+plate: 2
+links:
+  a: https://oom.lt/a/6ebxtm_2
+  bip: https://oom.lt/bip/physical_sort_install_feel_2
+  md5: https://oom.lt/md5/a3f9f1_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid_2

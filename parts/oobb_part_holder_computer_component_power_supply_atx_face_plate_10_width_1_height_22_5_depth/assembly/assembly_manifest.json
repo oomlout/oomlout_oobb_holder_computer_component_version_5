@@ -1,0 +1,504 @@
+{
+  "configuration_title": "ATX power supply plate",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "ATX power supply plate",
+    "cover_subtitle": "Top rail",
+    "project_name": "oomlout_oobb_holder_computer_component_version_5",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Place the open frame with the long mounting rail above the asymmetric screw pattern.",
+      "Push each nut along its slot from the rear edge. Seat the flats fully before fitting the frame.",
+      "Align the four asymmetric holes to the rear panel. Keep the rail clear of the supply housing.",
+      "Fit four #6-32 screws from the outside. The illustrated 6 mm length is an example. Check the permitted engagement for your supply before fitting.",
+      "Choose rail hardware to suit the mounting structure. Keep bolt tips clear of the power supply.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "power_supply_face_plate": {
+      "key": "power_supply_face_plate",
+      "id": "oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth/part_1",
+      "name": "Power supply face plate",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "6cwabs_1",
+      "short_url": "https://oom.lt/a/6cwabs_1",
+      "short_label": "oom.lt/a/6cwabs_1",
+      "links": {
+        "a": "https://oom.lt/a/6cwabs_1",
+        "bip": "https://oom.lt/bip/pepper_phone_suggest_front_1",
+        "md5": "https://oom.lt/md5/a2f473_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth/part_1"
+    },
+    "nut": {
+      "extension": ".glb",
+      "id": "hardware_nut_m6",
+      "material": "steel",
+      "name": "M6 hex nut",
+      "quantity": 5,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "nut",
+      "md5": "0c5aa07f0758332d210758db9c5a2270",
+      "md5_6_alpha": "hcpsye",
+      "short_url": "https://oom.lt/a/hcpsye",
+      "short_label": "oom.lt/a/hcpsye",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6"
+    },
+    "screw": {
+      "extension": ".glb",
+      "id": "hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length",
+      "material": "steel",
+      "name": "#6-32 \u00d7 6 mm flange",
+      "quantity": 4,
+      "repo": "oomp_hardware_screw_version_5",
+      "key": "screw",
+      "md5": "2f6ce9c60016ca7d8806b9c2d77261fc",
+      "md5_6_alpha": "1um7dy",
+      "short_url": "https://oom.lt/a/1um7dy",
+      "short_label": "oom.lt/a/1um7dy",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length"
+    },
+    "supply": {
+      "extension": ".stl",
+      "id": "computer_component_power_supply_atx",
+      "material": "black",
+      "name": "ATX power supply",
+      "quantity": 1,
+      "repo": "oomp_computer_version_5",
+      "key": "supply",
+      "md5": "a0b7cf6b739341d5ab80a94846bfeb0f",
+      "md5_6_alpha": "69r67b",
+      "short_url": "https://oom.lt/a/69r67b",
+      "short_label": "oom.lt/a/69r67b",
+      "identity_source": "https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_power_supply_atx"
+    }
+  },
+  "steps": [
+    {
+      "action": "Place the open frame with the long mounting rail above the asymmetric screw pattern.",
+      "add": [
+        "power_supply_face_plate"
+      ],
+      "move": {},
+      "title": "Orient the frame",
+      "key": "step_01",
+      "loose_parts": {
+        "power_supply_face_plate": 1
+      },
+      "cumulative": [
+        "power_supply_face_plate"
+      ]
+    },
+    {
+      "action": "Push each nut along its slot from the rear edge. Seat the flats fully before fitting the frame.",
+      "add": [
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5"
+      ],
+      "eye": [
+        1.15,
+        1.55,
+        1.2
+      ],
+      "move": {
+        "nut_1": [
+          0,
+          22,
+          0
+        ],
+        "nut_2": [
+          0,
+          22,
+          0
+        ],
+        "nut_3": [
+          0,
+          22,
+          0
+        ],
+        "nut_4": [
+          0,
+          22,
+          0
+        ],
+        "nut_5": [
+          0,
+          22,
+          0
+        ]
+      },
+      "title": "Load the captive nuts",
+      "key": "step_02",
+      "loose_parts": {
+        "nut": 5
+      },
+      "cumulative": [
+        "power_supply_face_plate",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5"
+      ]
+    },
+    {
+      "action": "Align the four asymmetric holes to the rear panel. Keep the rail clear of the supply housing.",
+      "add": [
+        "supply"
+      ],
+      "move": {
+        "supply": [
+          0,
+          50,
+          0
+        ]
+      },
+      "title": "Match the power supply",
+      "key": "step_03",
+      "loose_parts": {
+        "supply": 1
+      },
+      "cumulative": [
+        "power_supply_face_plate",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "supply"
+      ]
+    },
+    {
+      "action": "Fit four #6-32 screws from the outside. The illustrated 6 mm length is an example. Check the permitted engagement for your supply before fitting.",
+      "add": [
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ],
+      "move": {
+        "screw_1": [
+          0,
+          -21,
+          0
+        ],
+        "screw_2": [
+          0,
+          -21,
+          0
+        ],
+        "screw_3": [
+          0,
+          -21,
+          0
+        ],
+        "screw_4": [
+          0,
+          -21,
+          0
+        ]
+      },
+      "title": "Fit the frame",
+      "key": "step_04",
+      "loose_parts": {
+        "screw": 4
+      },
+      "cumulative": [
+        "power_supply_face_plate",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "supply",
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ]
+    }
+  ],
+  "placements": {
+    "power_supply_face_plate": [
+      "power_supply_face_plate",
+      [
+        0,
+        0,
+        50.5
+      ],
+      [
+        -90,
+        0,
+        0
+      ]
+    ],
+    "supply": [
+      "supply",
+      [
+        0,
+        73.0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_1": [
+      "screw",
+      [
+        -69.0,
+        6,
+        80
+      ],
+      [
+        90,
+        0,
+        0
+      ]
+    ],
+    "screw_2": [
+      "screw",
+      [
+        69.0,
+        6,
+        80
+      ],
+      [
+        90,
+        0,
+        0
+      ]
+    ],
+    "screw_3": [
+      "screw",
+      [
+        -69.0,
+        6,
+        16
+      ],
+      [
+        90,
+        0,
+        0
+      ]
+    ],
+    "screw_4": [
+      "screw",
+      [
+        45.0,
+        6,
+        6
+      ],
+      [
+        90,
+        0,
+        0
+      ]
+    ],
+    "nut_1": [
+      "nut",
+      [
+        -52.5,
+        15,
+        90.0
+      ],
+      [
+        0,
+        0,
+        90
+      ]
+    ],
+    "nut_2": [
+      "nut",
+      [
+        -22.5,
+        15,
+        90.0
+      ],
+      [
+        0,
+        0,
+        90
+      ]
+    ],
+    "nut_3": [
+      "nut",
+      [
+        7.5,
+        15,
+        90.0
+      ],
+      [
+        0,
+        0,
+        90
+      ]
+    ],
+    "nut_4": [
+      "nut",
+      [
+        37.5,
+        15,
+        90.0
+      ],
+      [
+        0,
+        0,
+        90
+      ]
+    ],
+    "nut_5": [
+      "nut",
+      [
+        67.5,
+        15,
+        90.0
+      ],
+      [
+        0,
+        0,
+        90
+      ]
+    ]
+  },
+  "printed_keys": [
+    "power_supply_face_plate"
+  ],
+  "physical_item_count": 11,
+  "print_layout_sha256": "4b47d6b6efa84c600d6ab2f8192e1a9400e5f1f88bf358b19517c8fc3c06412e",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "power_supply_face_plate",
+        "id": "oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth/part_1",
+        "name": "Power supply face plate",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "6cwabs_1",
+        "short_url": "https://oom.lt/a/6cwabs_1",
+        "short_label": "oom.lt/a/6cwabs_1",
+        "links": {
+          "a": "https://oom.lt/a/6cwabs_1",
+          "bip": "https://oom.lt/bip/pepper_phone_suggest_front_1",
+          "md5": "https://oom.lt/md5/a2f473_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth/part_1"
+      }
+    ],
+    "hardware": [
+      {
+        "extension": ".glb",
+        "id": "hardware_nut_m6",
+        "material": "steel",
+        "name": "M6 hex nut",
+        "quantity": 5,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "nut",
+        "md5": "0c5aa07f0758332d210758db9c5a2270",
+        "md5_6_alpha": "hcpsye",
+        "short_url": "https://oom.lt/a/hcpsye",
+        "short_label": "oom.lt/a/hcpsye",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length",
+        "material": "steel",
+        "name": "#6-32 \u00d7 6 mm flange",
+        "quantity": 4,
+        "repo": "oomp_hardware_screw_version_5",
+        "key": "screw",
+        "md5": "2f6ce9c60016ca7d8806b9c2d77261fc",
+        "md5_6_alpha": "1um7dy",
+        "short_url": "https://oom.lt/a/1um7dy",
+        "short_label": "oom.lt/a/1um7dy",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length"
+      },
+      {
+        "extension": ".stl",
+        "id": "computer_component_power_supply_atx",
+        "material": "black",
+        "name": "ATX power supply",
+        "quantity": 1,
+        "repo": "oomp_computer_version_5",
+        "key": "supply",
+        "md5": "a0b7cf6b739341d5ab80a94846bfeb0f",
+        "md5_6_alpha": "69r67b",
+        "short_url": "https://oom.lt/a/69r67b",
+        "short_label": "oom.lt/a/69r67b",
+        "identity_source": "https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_power_supply_atx"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 1
+}

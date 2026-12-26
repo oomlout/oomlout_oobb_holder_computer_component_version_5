@@ -1,0 +1,268 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: fan
+taxonomy_7: 92_mm
+taxonomy_8: full_perimeter
+taxonomy_9: 9_width
+taxonomy_10: 9_height
+taxonomy_11: 3_depth
+display_name: 92 mm fan plate, full perimeter, 9 × 9 OOBB
+fan_oomp_id: computer_component_fan_92_mm
+fan_screw_reference: https://media.startech.com/cms/pdfs/fanscrew_datasheet.pdf
+oobb_type: fan_plate
+width: 9
+height: 9
+depth: 3.0
+oobb_details:
+  oobb_type: fan_plate
+  width: 9
+  height: 9
+  depth: 3.0
+  fan:
+    hole_diameter_mm: 4.3
+    hole_pitch_mm: 82.5
+    opening_diameter_mm: 86
+    size_mm: 92
+    thickness_mm: 25
+  variant: full_perimeter
+  m6_head_clearance_mm: 6.5
+  fan_screw_hole_diameter_mm: 5.5
+  socket_cap_diameter_mm: 8.0
+  socket_cap_depth_mm: 1.5
+  min_web_mm: 1.6
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  printed_pieces:
+  - index: 1
+    role: plate
+    name: Fan plate
+    source: 3dpr_plate
+    plate: 1
+  - index: 2
+    role: countersunk_1
+    name: Countersunk insert 1
+    source: 3dpr_countersunk_1
+    plate: 1
+  - index: 3
+    role: countersunk_2
+    name: Countersunk insert 2
+    source: 3dpr_countersunk_2
+    plate: 1
+  - index: 4
+    role: countersunk_3
+    name: Countersunk insert 3
+    source: 3dpr_countersunk_3
+    plate: 1
+  - index: 5
+    role: countersunk_4
+    name: Countersunk insert 4
+    source: 3dpr_countersunk_4
+    plate: 1
+  - index: 6
+    role: socket_1
+    name: Socket insert 1
+    source: 3dpr_socket_1
+    plate: 1
+  - index: 7
+    role: socket_2
+    name: Socket insert 2
+    source: 3dpr_socket_2
+    plate: 1
+  - index: 8
+    role: socket_3
+    name: Socket insert 3
+    source: 3dpr_socket_3
+    plate: 1
+  - index: 9
+    role: socket_4
+    name: Socket insert 4
+    source: 3dpr_socket_4
+    plate: 1
+  - index: 10
+    role: carrier_1
+    name: Rear nut carrier 1
+    source: 3dpr_carrier_1
+    plate: 1
+  - index: 11
+    role: carrier_2
+    name: Rear nut carrier 2
+    source: 3dpr_carrier_2
+    plate: 1
+  - index: 12
+    role: carrier_3
+    name: Rear nut carrier 3
+    source: 3dpr_carrier_3
+    plate: 1
+  - index: 13
+    role: carrier_4
+    name: Rear nut carrier 4
+    source: 3dpr_carrier_4
+    plate: 1
+  front_cap_depth_mm: 3.2
+  rear_cap_depth_mm: 4.8
+  nut_pocket_depth_mm: 3.0
+  adapter_print_spacing_mm: 12
+  adapter_cap_diameter_mm: 8.8
+  adapter_print_gap_mm: 5
+cut_stock: false
+assembly_required: true
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+guide:
+  title: 92 mm fan mount
+  subtitle: full perimeter / 9 × 9 / M3 countersunk inserts
+  hardware:
+    nut:
+      name: M3 hex nut
+      id: hardware_nut_m3
+      repo: oomp_hardware_bolt_version_5
+      quantity: 4
+      material: steel
+      extension: .glb
+    screw:
+      name: M3 × 35 mm countersunk
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length
+      repo: oomp_hardware_screw_version_5
+      quantity: 4
+      material: steel
+      extension: .glb
+    fan:
+      name: 92 mm case fan
+      id: computer_component_fan_92_mm
+      repo: oomp_computer_version_5
+      quantity: 1
+      material: black
+      extension: .stl
+  steps:
+  - title: Align the fan
+    action: Check airflow and cable clearance. Align all four fan holes with the corner
+      holes around the circular opening.
+    add:
+    - plate
+    - fan
+    move:
+      fan:
+      - 0
+      - 0
+      - 20
+  - title: Seat the front inserts
+    action: Press the four countersunk inserts into the front of the plate, with the
+      tapered recesses facing out. Set the flat socket inserts aside.
+    add:
+    - countersunk_1
+    - countersunk_2
+    - countersunk_3
+    - countersunk_4
+    move:
+      countersunk_1:
+      - 0
+      - 0
+      - -12
+      countersunk_2:
+      - 0
+      - 0
+      - -12
+      countersunk_3:
+      - 0
+      - 0
+      - -12
+      countersunk_4:
+      - 0
+      - 0
+      - -12
+    eye:
+    - 1.15
+    - -1.55
+    - -2.1
+  - title: Position the rear carriers
+    action: Seat the four small pilots in the rear fan holes. Keep the hexagonal pockets
+      facing away from the fan.
+    add:
+    - carrier_1
+    - carrier_2
+    - carrier_3
+    - carrier_4
+    move:
+      carrier_1:
+      - 0
+      - 0
+      - 14
+      carrier_2:
+      - 0
+      - 0
+      - 14
+      carrier_3:
+      - 0
+      - 0
+      - 14
+      carrier_4:
+      - 0
+      - 0
+      - 14
+  - title: Load the nuts
+    action: Insert one M3 nut into each carrier. Hold the nuts flush while supporting
+      the fan frame.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    move:
+      nut_1:
+      - 0
+      - 0
+      - 15
+      nut_2:
+      - 0
+      - 0
+      - 15
+      nut_3:
+      - 0
+      - 0
+      - 15
+      nut_4:
+      - 0
+      - 0
+      - 15
+  - title: Secure the fan
+    action: Fit four M3 × 35 mm countersunk screws from the plate side. Check thread
+      engagement on the actual fan and tighten evenly. Confirm the rotor turns freely.
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    move:
+      screw_1:
+      - 0
+      - 0
+      - -41
+      screw_2:
+      - 0
+      - 0
+      - -41
+      screw_3:
+      - 0
+      - 0
+      - -41
+      screw_4:
+      - 0
+      - 0
+      - -41
+    eye:
+    - 1.15
+    - -1.55
+    - -2.1
+  eye:
+  - 1.15
+  - -1.55
+  - 2.1
+  alternatives:
+  - socket_1
+  - socket_2
+  - socket_3
+  - socket_4
+  screw_length_mm: 35

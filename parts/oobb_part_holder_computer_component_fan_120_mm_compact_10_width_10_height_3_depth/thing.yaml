@@ -1,3 +1,4 @@
+assembly_required: true
 bip_39_2_word_array:
 - accident
 - illness
@@ -11,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: accidentillnessmaterial
 bip_39_3_word_space: accident illness material
 bip_39_3_word_underscore: accident_illness_material
+bip_39_4_word_array:
+- accident
+- illness
+- material
+- code
+bip_39_4_word_no_space: accidentillnessmaterialcode
+bip_39_4_word_space: accident illness material code
+bip_39_4_word_underscore: accident_illness_material_code
 bip_39_full_array:
 - accident
 - illness
@@ -28,11 +37,169 @@ bip_39_full_no_space: accidentillnessmaterialcodecuprescuesettleinjectmoonstairs
 bip_39_full_space: accident illness material code cup rescue settle inject moon stairs
   excess drift
 bip_39_full_underscore: accident_illness_material_code_cup_rescue_settle_inject_moon_stairs_excess_drift
+cut_stock: false
 depth: 3.0
 directory: parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
 display_name: "120 mm fan plate, compact, 10 \xD7 10 OOBB"
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 fan_oomp_id: computer_component_fan_120_mm
 fan_screw_reference: https://media.startech.com/cms/pdfs/fanscrew_datasheet.pdf
+guide:
+  alternatives:
+  - socket_1
+  - socket_2
+  - socket_3
+  - socket_4
+  eye:
+  - 1.15
+  - -1.55
+  - 2.1
+  hardware:
+    fan:
+      extension: .stl
+      id: computer_component_fan_120_mm
+      material: black
+      name: 120 mm case fan
+      quantity: 1
+      repo: oomp_computer_version_5
+    nut:
+      extension: .glb
+      id: hardware_nut_m3
+      material: steel
+      name: M3 hex nut
+      quantity: 4
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      extension: .glb
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length
+      material: steel
+      name: "M3 \xD7 35 mm countersunk"
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+  screw_length_mm: 35
+  steps:
+  - action: Check airflow and cable clearance. Align all four fan holes with the corner
+      holes around the circular opening.
+    add:
+    - plate
+    - fan
+    move:
+      fan:
+      - 0
+      - 0
+      - 20
+    title: Align the fan
+  - action: Press the four countersunk inserts into the front of the plate, with the
+      tapered recesses facing out. Set the flat socket inserts aside.
+    add:
+    - countersunk_1
+    - countersunk_2
+    - countersunk_3
+    - countersunk_4
+    eye:
+    - 1.15
+    - -1.55
+    - -2.1
+    move:
+      countersunk_1:
+      - 0
+      - 0
+      - -12
+      countersunk_2:
+      - 0
+      - 0
+      - -12
+      countersunk_3:
+      - 0
+      - 0
+      - -12
+      countersunk_4:
+      - 0
+      - 0
+      - -12
+    title: Seat the front inserts
+  - action: Seat the four small pilots in the rear fan holes. Keep the hexagonal pockets
+      facing away from the fan.
+    add:
+    - carrier_1
+    - carrier_2
+    - carrier_3
+    - carrier_4
+    move:
+      carrier_1:
+      - 0
+      - 0
+      - 14
+      carrier_2:
+      - 0
+      - 0
+      - 14
+      carrier_3:
+      - 0
+      - 0
+      - 14
+      carrier_4:
+      - 0
+      - 0
+      - 14
+    title: Position the rear carriers
+  - action: Insert one M3 nut into each carrier. Hold the nuts flush while supporting
+      the fan frame.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    move:
+      nut_1:
+      - 0
+      - 0
+      - 15
+      nut_2:
+      - 0
+      - 0
+      - 15
+      nut_3:
+      - 0
+      - 0
+      - 15
+      nut_4:
+      - 0
+      - 0
+      - 15
+    title: Load the nuts
+  - action: "Fit four M3 \xD7 35 mm countersunk screws from the plate side. Check\
+      \ thread engagement on the actual fan and tighten evenly. Confirm the rotor\
+      \ turns freely."
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    eye:
+    - 1.15
+    - -1.55
+    - -2.1
+    move:
+      screw_1:
+      - 0
+      - 0
+      - -41
+      screw_2:
+      - 0
+      - 0
+      - -41
+      screw_3:
+      - 0
+      - 0
+      - -41
+      screw_4:
+      - 0
+      - 0
+      - -41
+    title: Secure the fan
+  subtitle: "compact / 10 \xD7 10 / M3 countersunk inserts"
+  title: 120 mm fan mount
 height: 10
 id: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
 id_no_class: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
@@ -40,6 +207,9 @@ id_no_size: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_h
 id_no_type: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
 id_oobb: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
 kwargs:
+  adapter_cap_diameter_mm: 8.8
+  adapter_print_gap_mm: 5
+  adapter_print_spacing_mm: 12
   depth: 3.0
   fan:
     hole_diameter_mm: 4.3
@@ -49,6 +219,7 @@ kwargs:
     thickness_mm: 25
   fan_screw_hole_diameter_mm: 5.5
   filter: ''
+  front_cap_depth_mm: 3.2
   height: 10
   m6_head_clearance_mm: 6.5
   min_web_mm: 1.6
@@ -56,16 +227,85 @@ kwargs:
   - 'true'
   - 3dpr
   navigation: false
+  nut_pocket_depth_mm: 3.0
   oomp_mode: project
   oomp_run: true
   overhang: true
   overwrite: true
-  part_filter: _component_fan_
-  render_previews: false
+  part_filter: ''
+  printed_pieces:
+  - index: 1
+    name: Fan plate
+    plate: 1
+    role: plate
+    source: 3dpr_plate
+  - index: 2
+    name: Countersunk insert 1
+    plate: 1
+    role: countersunk_1
+    source: 3dpr_countersunk_1
+  - index: 3
+    name: Countersunk insert 2
+    plate: 1
+    role: countersunk_2
+    source: 3dpr_countersunk_2
+  - index: 4
+    name: Countersunk insert 3
+    plate: 1
+    role: countersunk_3
+    source: 3dpr_countersunk_3
+  - index: 5
+    name: Countersunk insert 4
+    plate: 1
+    role: countersunk_4
+    source: 3dpr_countersunk_4
+  - index: 6
+    name: Socket insert 1
+    plate: 1
+    role: socket_1
+    source: 3dpr_socket_1
+  - index: 7
+    name: Socket insert 2
+    plate: 1
+    role: socket_2
+    source: 3dpr_socket_2
+  - index: 8
+    name: Socket insert 3
+    plate: 1
+    role: socket_3
+    source: 3dpr_socket_3
+  - index: 9
+    name: Socket insert 4
+    plate: 1
+    role: socket_4
+    source: 3dpr_socket_4
+  - index: 10
+    name: Rear nut carrier 1
+    plate: 1
+    role: carrier_1
+    source: 3dpr_carrier_1
+  - index: 11
+    name: Rear nut carrier 2
+    plate: 1
+    role: carrier_2
+    source: 3dpr_carrier_2
+  - index: 12
+    name: Rear nut carrier 3
+    plate: 1
+    role: carrier_3
+    source: 3dpr_carrier_3
+  - index: 13
+    name: Rear nut carrier 4
+    plate: 1
+    role: carrier_4
+    source: 3dpr_carrier_4
+  rear_cap_depth_mm: 4.8
+  slice_profiles: true
+  socket_cap_depth_mm: 1.5
+  socket_cap_diameter_mm: 8.0
   typ: all
   variant: compact
   width: 10
-  write_documentation: false
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
@@ -75,8 +315,9 @@ md5_10_upper: 016E262396
 md5_5: 016e2
 md5_5_upper: 016E2
 md5_6: 016e26
-md5_6_alpha: 20bq
-md5_6_alpha_upper: 20BQ
+md5_6_alpha: 20bqxj
+md5_6_alpha_legacy: 20bq
+md5_6_alpha_upper: 20BQXJ
 md5_6_upper: 016E26
 name: Oobb Part Holder Computer Component Fan 120 Mm Compact 10 Width 10 Height 3
   Depth
@@ -88,6 +329,9 @@ name_no_type: Oobb Part Holder Computer Component Fan 120 Mm Compact 10 Width 10
   3 Depth
 name_proper: "120 mm fan plate, compact, 10 \xD7 10 OOBB"
 oobb_details:
+  adapter_cap_diameter_mm: 8.8
+  adapter_print_gap_mm: 5
+  adapter_print_spacing_mm: 12
   depth: 3.0
   fan:
     hole_diameter_mm: 4.3
@@ -96,13 +340,84 @@ oobb_details:
     size_mm: 120
     thickness_mm: 25
   fan_screw_hole_diameter_mm: 5.5
+  front_cap_depth_mm: 3.2
   height: 10
   m6_head_clearance_mm: 6.5
   min_web_mm: 1.6
+  nut_pocket_depth_mm: 3.0
   oobb_type: fan_plate
   overhang: true
+  printed_pieces:
+  - index: 1
+    name: Fan plate
+    plate: 1
+    role: plate
+    source: 3dpr_plate
+  - index: 2
+    name: Countersunk insert 1
+    plate: 1
+    role: countersunk_1
+    source: 3dpr_countersunk_1
+  - index: 3
+    name: Countersunk insert 2
+    plate: 1
+    role: countersunk_2
+    source: 3dpr_countersunk_2
+  - index: 4
+    name: Countersunk insert 3
+    plate: 1
+    role: countersunk_3
+    source: 3dpr_countersunk_3
+  - index: 5
+    name: Countersunk insert 4
+    plate: 1
+    role: countersunk_4
+    source: 3dpr_countersunk_4
+  - index: 6
+    name: Socket insert 1
+    plate: 1
+    role: socket_1
+    source: 3dpr_socket_1
+  - index: 7
+    name: Socket insert 2
+    plate: 1
+    role: socket_2
+    source: 3dpr_socket_2
+  - index: 8
+    name: Socket insert 3
+    plate: 1
+    role: socket_3
+    source: 3dpr_socket_3
+  - index: 9
+    name: Socket insert 4
+    plate: 1
+    role: socket_4
+    source: 3dpr_socket_4
+  - index: 10
+    name: Rear nut carrier 1
+    plate: 1
+    role: carrier_1
+    source: 3dpr_carrier_1
+  - index: 11
+    name: Rear nut carrier 2
+    plate: 1
+    role: carrier_2
+    source: 3dpr_carrier_2
+  - index: 12
+    name: Rear nut carrier 3
+    plate: 1
+    role: carrier_3
+    source: 3dpr_carrier_3
+  - index: 13
+    name: Rear nut carrier 4
+    plate: 1
+    role: carrier_4
+    source: 3dpr_carrier_4
+  rear_cap_depth_mm: 4.8
   run_scad: true
   run_solidcraft: false
+  socket_cap_depth_mm: 1.5
+  socket_cap_diameter_mm: 8.0
   variant: compact
   width: 10
 oobb_name: fan_plate
@@ -279,6 +594,7 @@ taxonomy_9_upper_length_3: '10_'
 taxonomy_9_upper_length_4: 10_W
 taxonomy_9_upper_length_5: 10_WI
 thing:
+  assembly_required: true
   bip_39_2_word_array:
   - accident
   - illness
@@ -292,6 +608,14 @@ thing:
   bip_39_3_word_no_space: accidentillnessmaterial
   bip_39_3_word_space: accident illness material
   bip_39_3_word_underscore: accident_illness_material
+  bip_39_4_word_array:
+  - accident
+  - illness
+  - material
+  - code
+  bip_39_4_word_no_space: accidentillnessmaterialcode
+  bip_39_4_word_space: accident illness material code
+  bip_39_4_word_underscore: accident_illness_material_code
   bip_39_full_array:
   - accident
   - illness
@@ -2648,7 +2972,7 @@ thing:
         inclusion: laser
         pos: &id001
         - -18.0
-        - -6.0
+        - -12
         - 0.0
         r: 4.4
         radius: 4.4
@@ -2674,7 +2998,7 @@ thing:
         inclusion: laser
         pos: &id002
         - -18.0
-        - -6.0
+        - -12
         - 3.1
         r: 2.575
         radius: 2.575
@@ -2691,6 +3015,58 @@ thing:
         h: 2.8000000000000003
         inclusion: 'true'
         pos: *id002
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+    - - depth: 1.5
+        h: 1.5
+        inclusion: laser
+        pos: &id003
+        - -18.0
+        - 0
+        - 0.0
+        r: 4.0
+        radius: 4.0
+        shape: cylinder
+        type: positive
+      - depth: 1.5
+        h: 1.5
+        inclusion: 3dpr
+        pos: *id003
+        r: 4.0
+        shape: cylinder
+        type: positive
+      - depth: 1.5
+        h: 1.5
+        inclusion: 'true'
+        pos: *id003
+        r: 4.0
+        radius: 4.0
+        shape: cylinder
+        type: positive
+    - - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: laser
+        pos: &id004
+        - -18.0
+        - 0
+        - 1.4
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 3dpr
+        pos: *id004
+        r: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 'true'
+        pos: *id004
         r: 2.575
         radius: 2.575
         shape: cylinder
@@ -2827,7 +3203,7 @@ thing:
             type: positive
         pos:
         - -18.0
-        - -6.0
+        - -12
         - 0
         rot:
         - 180
@@ -2835,12 +3211,42 @@ thing:
         - 0
         type: rotation
         typetype: n
+    - - depth: 4.4
+        h: 4.4
+        inclusion: laser
+        pos:
+        - -18.0
+        - 0
+        - -0.1
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4.4
+        h: 4.4
+        inclusion: 3dpr
+        pos:
+        - -18.0
+        - 0
+        - -0.1
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4.4
+        h: 4.4
+        inclusion: 'true'
+        pos:
+        - -18.0
+        - 0
+        - -0.1
+        r: 1.5
+        shape: cylinder
+        type: negative
     - - depth: 4.8
         h: 4.8
         inclusion: laser
-        pos: &id003
+        pos: &id005
         - -18.0
-        - 6.0
+        - 12
         - 0.0
         r: 4.4
         radius: 4.4
@@ -2849,14 +3255,14 @@ thing:
       - depth: 4.8
         h: 4.8
         inclusion: 3dpr
-        pos: *id003
+        pos: *id005
         r: 4.4
         shape: cylinder
         type: positive
       - depth: 4.8
         h: 4.8
         inclusion: 'true'
-        pos: *id003
+        pos: *id005
         r: 4.4
         radius: 4.4
         shape: cylinder
@@ -2864,9 +3270,9 @@ thing:
     - - depth: 1.3
         h: 1.3
         inclusion: laser
-        pos: &id004
+        pos: &id006
         - -18.0
-        - 6.0
+        - 12
         - 4.7
         r: 2.025
         radius: 2.025
@@ -2875,14 +3281,14 @@ thing:
       - depth: 1.3
         h: 1.3
         inclusion: 3dpr
-        pos: *id004
+        pos: *id006
         r: 2.025
         shape: cylinder
         type: positive
       - depth: 1.3
         h: 1.3
         inclusion: 'true'
-        pos: *id004
+        pos: *id006
         r: 2.025
         radius: 2.025
         shape: cylinder
@@ -3103,7 +3509,7 @@ thing:
                     type: positive
         pos:
         - -18.0
-        - 6.0
+        - 12
         - -0.1
         rot:
         - 0
@@ -3116,7 +3522,7 @@ thing:
         inclusion: laser
         pos:
         - -18.0
-        - 6.0
+        - 12
         - -0.1
         r: 1.6
         radius: 1.6
@@ -3127,7 +3533,7 @@ thing:
         inclusion: 3dpr
         pos:
         - -18.0
-        - 6.0
+        - 12
         - -0.1
         r: 1.6
         shape: cylinder
@@ -3137,7 +3543,7 @@ thing:
         inclusion: 'true'
         pos:
         - -18.0
-        - 6.0
+        - 12
         - -0.1
         r: 1.6
         radius: 1.6
@@ -3146,9 +3552,9 @@ thing:
     - - depth: 3.2
         h: 3.2
         inclusion: laser
-        pos: &id005
+        pos: &id007
         - -6.0
-        - -6.0
+        - -12
         - 0.0
         r: 4.4
         radius: 4.4
@@ -3157,14 +3563,14 @@ thing:
       - depth: 3.2
         h: 3.2
         inclusion: 3dpr
-        pos: *id005
+        pos: *id007
         r: 4.4
         shape: cylinder
         type: positive
       - depth: 3.2
         h: 3.2
         inclusion: 'true'
-        pos: *id005
+        pos: *id007
         r: 4.4
         radius: 4.4
         shape: cylinder
@@ -3172,9 +3578,9 @@ thing:
     - - depth: 2.8000000000000003
         h: 2.8000000000000003
         inclusion: laser
-        pos: &id006
+        pos: &id008
         - -6.0
-        - -6.0
+        - -12
         - 3.1
         r: 2.575
         radius: 2.575
@@ -3183,499 +3589,51 @@ thing:
       - depth: 2.8000000000000003
         h: 2.8000000000000003
         inclusion: 3dpr
-        pos: *id006
+        pos: *id008
         r: 2.575
         shape: cylinder
         type: positive
       - depth: 2.8000000000000003
         h: 2.8000000000000003
         inclusion: 'true'
-        pos: *id006
+        pos: *id008
         r: 2.575
         radius: 2.575
         shape: cylinder
         type: positive
-    - - objects:
-        - - depth: 6.0
-            h: 1.7
-            inclusion: laser
-            pos:
-            - 0
-            - 0
-            - -1.7
-            r1: 1.5
-            r2: 2.4
-            shape: cylinder
-            type: positive
-        - - depth: 6.0
-            h: 6.0
-            inclusion: laser
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.5
-            radius: 1.5
-            shape: cylinder
-            type: positive
-          - depth: 6.0
-            h: 6.0
-            inclusion: 3dpr
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.5
-            shape: cylinder
-            type: positive
-          - depth: 6.0
-            h: 6.0
-            inclusion: 'true'
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.5
-            radius: 1.5
-            shape: cylinder
-            type: positive
-        - - depth: 6.0
-            h: 1.9
-            inclusion: 3dpr
-            pos:
-            - 0
-            - 0
-            - -1.9
-            r1: 1.8
-            r2: 3.6
-            shape: cylinder
-            type: positive
-        - - depth: 6.0
-            h: 6.0
-            inclusion: laser
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.8
-            radius: 1.8
-            shape: cylinder
-            type: positive
-          - depth: 6.0
-            h: 6.0
-            inclusion: 3dpr
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.8
-            shape: cylinder
-            type: positive
-          - depth: 6.0
-            h: 6.0
-            inclusion: 'true'
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.8
-            radius: 1.8
-            shape: cylinder
-            type: positive
-        - - depth: 6.0
-            h: 1.7
-            inclusion: 'true'
-            pos:
-            - 0
-            - 0
-            - -1.7
-            r1: 1.5
-            r2: 2.9
-            shape: cylinder
-            type: positive
-        - - depth: 6.0
-            h: 6.0
-            inclusion: laser
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.5
-            radius: 1.5
-            shape: cylinder
-            type: positive
-          - depth: 6.0
-            h: 6.0
-            inclusion: 3dpr
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.5
-            shape: cylinder
-            type: positive
-          - depth: 6.0
-            h: 6.0
-            inclusion: 'true'
-            pos:
-            - 0
-            - 0
-            - -6.0
-            r: 1.5
-            radius: 1.5
-            shape: cylinder
-            type: positive
-        pos:
-        - -6.0
-        - -6.0
-        - 0
-        rot:
-        - 180
-        - 0
-        - 0
-        type: rotation
-        typetype: n
-    - - depth: 4.8
-        h: 4.8
-        inclusion: laser
-        pos: &id007
-        - -6.0
-        - 6.0
-        - 0.0
-        r: 4.4
-        radius: 4.4
-        shape: cylinder
-        type: positive
-      - depth: 4.8
-        h: 4.8
-        inclusion: 3dpr
-        pos: *id007
-        r: 4.4
-        shape: cylinder
-        type: positive
-      - depth: 4.8
-        h: 4.8
-        inclusion: 'true'
-        pos: *id007
-        r: 4.4
-        radius: 4.4
-        shape: cylinder
-        type: positive
-    - - depth: 1.3
-        h: 1.3
-        inclusion: laser
-        pos: &id008
-        - -6.0
-        - 6.0
-        - 4.7
-        r: 2.025
-        radius: 2.025
-        shape: cylinder
-        type: positive
-      - depth: 1.3
-        h: 1.3
-        inclusion: 3dpr
-        pos: *id008
-        r: 2.025
-        shape: cylinder
-        type: positive
-      - depth: 1.3
-        h: 1.3
-        inclusion: 'true'
-        pos: *id008
-        r: 2.025
-        radius: 2.025
-        shape: cylinder
-        type: positive
-    - - objects:
-        - depth: 3.1
-          height: 3.1
-          inclusion: laser
-          pos:
-          - 0
-          - 0
-          - 0
-          r: 3.1734999999999998
-          shape: polyg
-          sides: 6
-          type: positive
-        - - - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -3.25
-                    - -0.3
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 6.5
-                    - 0.3
-                    type: positive
-            - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -1.75
-                    - -0.6
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 3.5
-                    - 0.3
-                    type: positive
-        - - - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -3.25
-                    - 3.1
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 6.5
-                    - 0.3
-                    type: positive
-            - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -1.75
-                    - 3.4
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 3.5
-                    - 0.3
-                    type: positive
-        - depth: 3.1
-          height: 3.1
-          inclusion: 3dpr
-          pos:
-          - 0
-          - 0
-          - 0
-          r: 3.4619999999999997
-          shape: polyg
-          sides: 6
-          type: positive
-        - - - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -3.25
-                    - -0.3
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 6.5
-                    - 0.3
-                    type: positive
-            - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -1.75
-                    - -0.6
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 3.5
-                    - 0.3
-                    type: positive
-        - - - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -3.25
-                    - 3.1
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 6.5
-                    - 0.3
-                    type: positive
-            - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -1.75
-                    - 3.4
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 3.5
-                    - 0.3
-                    type: positive
-        - depth: 3.1
-          height: 3.1
-          inclusion: 'true'
-          pos:
-          - 0
-          - 0
-          - 0
-          r: 3.1734999999999998
-          shape: polyg
-          sides: 6
-          type: positive
-        - - - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -3.25
-                    - -0.3
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 6.5
-                    - 0.3
-                    type: positive
-            - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -1.75
-                    - -0.6
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 3.5
-                    - 0.3
-                    type: positive
-        - - - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -3.25
-                    - 3.1
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 6.5
-                    - 0.3
-                    type: positive
-            - - - - depth: 3.1
-                    inclusion: 3dpr
-                    pos:
-                    - -1.75
-                    - -1.75
-                    - 3.4
-                    rotX: 0
-                    rotY: 0
-                    rotZ: 0
-                    shape: cube
-                    size:
-                    - 3.5
-                    - 3.5
-                    - 0.3
-                    type: positive
-        pos:
-        - -6.0
-        - 6.0
-        - -0.1
-        rot:
-        - 0
-        - 0
-        - 0
-        type: rotation
-        typetype: n
-    - - depth: 6.2
-        h: 6.2
-        inclusion: laser
-        pos:
-        - -6.0
-        - 6.0
-        - -0.1
-        r: 1.6
-        radius: 1.6
-        shape: cylinder
-        type: negative
-      - depth: 6.2
-        h: 6.2
-        inclusion: 3dpr
-        pos:
-        - -6.0
-        - 6.0
-        - -0.1
-        r: 1.6
-        shape: cylinder
-        type: negative
-      - depth: 6.2
-        h: 6.2
-        inclusion: 'true'
-        pos:
-        - -6.0
-        - 6.0
-        - -0.1
-        r: 1.6
-        radius: 1.6
-        shape: cylinder
-        type: negative
-    - - depth: 3.2
-        h: 3.2
+    - - depth: 1.5
+        h: 1.5
         inclusion: laser
         pos: &id009
-        - 6.0
         - -6.0
+        - 0
         - 0.0
-        r: 4.4
-        radius: 4.4
+        r: 4.0
+        radius: 4.0
         shape: cylinder
         type: positive
-      - depth: 3.2
-        h: 3.2
+      - depth: 1.5
+        h: 1.5
         inclusion: 3dpr
         pos: *id009
-        r: 4.4
+        r: 4.0
         shape: cylinder
         type: positive
-      - depth: 3.2
-        h: 3.2
+      - depth: 1.5
+        h: 1.5
         inclusion: 'true'
         pos: *id009
-        r: 4.4
-        radius: 4.4
+        r: 4.0
+        radius: 4.0
         shape: cylinder
         type: positive
     - - depth: 2.8000000000000003
         h: 2.8000000000000003
         inclusion: laser
         pos: &id010
-        - 6.0
         - -6.0
-        - 3.1
+        - 0
+        - 1.4
         r: 2.575
         radius: 2.575
         shape: cylinder
@@ -3826,8 +3784,8 @@ thing:
             shape: cylinder
             type: positive
         pos:
-        - 6.0
         - -6.0
+        - -12
         - 0
         rot:
         - 180
@@ -3835,12 +3793,42 @@ thing:
         - 0
         type: rotation
         typetype: n
+    - - depth: 4.4
+        h: 4.4
+        inclusion: laser
+        pos:
+        - -6.0
+        - 0
+        - -0.1
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4.4
+        h: 4.4
+        inclusion: 3dpr
+        pos:
+        - -6.0
+        - 0
+        - -0.1
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4.4
+        h: 4.4
+        inclusion: 'true'
+        pos:
+        - -6.0
+        - 0
+        - -0.1
+        r: 1.5
+        shape: cylinder
+        type: negative
     - - depth: 4.8
         h: 4.8
         inclusion: laser
         pos: &id011
-        - 6.0
-        - 6.0
+        - -6.0
+        - 12
         - 0.0
         r: 4.4
         radius: 4.4
@@ -3865,8 +3853,8 @@ thing:
         h: 1.3
         inclusion: laser
         pos: &id012
-        - 6.0
-        - 6.0
+        - -6.0
+        - 12
         - 4.7
         r: 2.025
         radius: 2.025
@@ -4102,8 +4090,8 @@ thing:
                     - 0.3
                     type: positive
         pos:
-        - 6.0
-        - 6.0
+        - -6.0
+        - 12
         - -0.1
         rot:
         - 0
@@ -4115,8 +4103,8 @@ thing:
         h: 6.2
         inclusion: laser
         pos:
-        - 6.0
-        - 6.0
+        - -6.0
+        - 12
         - -0.1
         r: 1.6
         radius: 1.6
@@ -4126,8 +4114,8 @@ thing:
         h: 6.2
         inclusion: 3dpr
         pos:
-        - 6.0
-        - 6.0
+        - -6.0
+        - 12
         - -0.1
         r: 1.6
         shape: cylinder
@@ -4136,8 +4124,8 @@ thing:
         h: 6.2
         inclusion: 'true'
         pos:
-        - 6.0
-        - 6.0
+        - -6.0
+        - 12
         - -0.1
         r: 1.6
         radius: 1.6
@@ -4147,8 +4135,8 @@ thing:
         h: 3.2
         inclusion: laser
         pos: &id013
-        - 18.0
-        - -6.0
+        - 6.0
+        - -12
         - 0.0
         r: 4.4
         radius: 4.4
@@ -4173,8 +4161,8 @@ thing:
         h: 2.8000000000000003
         inclusion: laser
         pos: &id014
-        - 18.0
-        - -6.0
+        - 6.0
+        - -12
         - 3.1
         r: 2.575
         radius: 2.575
@@ -4191,6 +4179,640 @@ thing:
         h: 2.8000000000000003
         inclusion: 'true'
         pos: *id014
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+    - - depth: 1.5
+        h: 1.5
+        inclusion: laser
+        pos: &id015
+        - 6.0
+        - 0
+        - 0.0
+        r: 4.0
+        radius: 4.0
+        shape: cylinder
+        type: positive
+      - depth: 1.5
+        h: 1.5
+        inclusion: 3dpr
+        pos: *id015
+        r: 4.0
+        shape: cylinder
+        type: positive
+      - depth: 1.5
+        h: 1.5
+        inclusion: 'true'
+        pos: *id015
+        r: 4.0
+        radius: 4.0
+        shape: cylinder
+        type: positive
+    - - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: laser
+        pos: &id016
+        - 6.0
+        - 0
+        - 1.4
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 3dpr
+        pos: *id016
+        r: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 'true'
+        pos: *id016
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+    - - objects:
+        - - depth: 6.0
+            h: 1.7
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.4
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.9
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -1.9
+            r1: 1.8
+            r2: 3.6
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.8
+            radius: 1.8
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 1.7
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -1.7
+            r1: 1.5
+            r2: 2.9
+            shape: cylinder
+            type: positive
+        - - depth: 6.0
+            h: 6.0
+            inclusion: laser
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 3dpr
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            shape: cylinder
+            type: positive
+          - depth: 6.0
+            h: 6.0
+            inclusion: 'true'
+            pos:
+            - 0
+            - 0
+            - -6.0
+            r: 1.5
+            radius: 1.5
+            shape: cylinder
+            type: positive
+        pos:
+        - 6.0
+        - -12
+        - 0
+        rot:
+        - 180
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 4.4
+        h: 4.4
+        inclusion: laser
+        pos:
+        - 6.0
+        - 0
+        - -0.1
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4.4
+        h: 4.4
+        inclusion: 3dpr
+        pos:
+        - 6.0
+        - 0
+        - -0.1
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4.4
+        h: 4.4
+        inclusion: 'true'
+        pos:
+        - 6.0
+        - 0
+        - -0.1
+        r: 1.5
+        shape: cylinder
+        type: negative
+    - - depth: 4.8
+        h: 4.8
+        inclusion: laser
+        pos: &id017
+        - 6.0
+        - 12
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 3dpr
+        pos: *id017
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 4.8
+        h: 4.8
+        inclusion: 'true'
+        pos: *id017
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 1.3
+        h: 1.3
+        inclusion: laser
+        pos: &id018
+        - 6.0
+        - 12
+        - 4.7
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 3dpr
+        pos: *id018
+        r: 2.025
+        shape: cylinder
+        type: positive
+      - depth: 1.3
+        h: 1.3
+        inclusion: 'true'
+        pos: *id018
+        r: 2.025
+        radius: 2.025
+        shape: cylinder
+        type: positive
+    - - objects:
+        - depth: 3.1
+          height: 3.1
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.4619999999999997
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - depth: 3.1
+          height: 3.1
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 3.1734999999999998
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        - - - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -3.25
+                    - 3.1
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 6.5
+                    - 0.3
+                    type: positive
+            - - - - depth: 3.1
+                    inclusion: 3dpr
+                    pos:
+                    - -1.75
+                    - -1.75
+                    - 3.4
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 3.5
+                    - 3.5
+                    - 0.3
+                    type: positive
+        pos:
+        - 6.0
+        - 12
+        - -0.1
+        rot:
+        - 0
+        - 0
+        - 0
+        type: rotation
+        typetype: n
+    - - depth: 6.2
+        h: 6.2
+        inclusion: laser
+        pos:
+        - 6.0
+        - 12
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 3dpr
+        pos:
+        - 6.0
+        - 12
+        - -0.1
+        r: 1.6
+        shape: cylinder
+        type: negative
+      - depth: 6.2
+        h: 6.2
+        inclusion: 'true'
+        pos:
+        - 6.0
+        - 12
+        - -0.1
+        r: 1.6
+        radius: 1.6
+        shape: cylinder
+        type: negative
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos: &id019
+        - 18.0
+        - -12
+        - 0.0
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos: *id019
+        r: 4.4
+        shape: cylinder
+        type: positive
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos: *id019
+        r: 4.4
+        radius: 4.4
+        shape: cylinder
+        type: positive
+    - - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: laser
+        pos: &id020
+        - 18.0
+        - -12
+        - 3.1
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 3dpr
+        pos: *id020
+        r: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 'true'
+        pos: *id020
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+    - - depth: 1.5
+        h: 1.5
+        inclusion: laser
+        pos: &id021
+        - 18.0
+        - 0
+        - 0.0
+        r: 4.0
+        radius: 4.0
+        shape: cylinder
+        type: positive
+      - depth: 1.5
+        h: 1.5
+        inclusion: 3dpr
+        pos: *id021
+        r: 4.0
+        shape: cylinder
+        type: positive
+      - depth: 1.5
+        h: 1.5
+        inclusion: 'true'
+        pos: *id021
+        r: 4.0
+        radius: 4.0
+        shape: cylinder
+        type: positive
+    - - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: laser
+        pos: &id022
+        - 18.0
+        - 0
+        - 1.4
+        r: 2.575
+        radius: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 3dpr
+        pos: *id022
+        r: 2.575
+        shape: cylinder
+        type: positive
+      - depth: 2.8000000000000003
+        h: 2.8000000000000003
+        inclusion: 'true'
+        pos: *id022
         r: 2.575
         radius: 2.575
         shape: cylinder
@@ -4327,7 +4949,7 @@ thing:
             type: positive
         pos:
         - 18.0
-        - -6.0
+        - -12
         - 0
         rot:
         - 180
@@ -4335,12 +4957,42 @@ thing:
         - 0
         type: rotation
         typetype: n
+    - - depth: 4.4
+        h: 4.4
+        inclusion: laser
+        pos:
+        - 18.0
+        - 0
+        - -0.1
+        r: 1.5
+        shape: cylinder
+        type: negative
+      - depth: 4.4
+        h: 4.4
+        inclusion: 3dpr
+        pos:
+        - 18.0
+        - 0
+        - -0.1
+        r: 1.8
+        shape: cylinder
+        type: negative
+      - depth: 4.4
+        h: 4.4
+        inclusion: 'true'
+        pos:
+        - 18.0
+        - 0
+        - -0.1
+        r: 1.5
+        shape: cylinder
+        type: negative
     - - depth: 4.8
         h: 4.8
         inclusion: laser
-        pos: &id015
+        pos: &id023
         - 18.0
-        - 6.0
+        - 12
         - 0.0
         r: 4.4
         radius: 4.4
@@ -4349,14 +5001,14 @@ thing:
       - depth: 4.8
         h: 4.8
         inclusion: 3dpr
-        pos: *id015
+        pos: *id023
         r: 4.4
         shape: cylinder
         type: positive
       - depth: 4.8
         h: 4.8
         inclusion: 'true'
-        pos: *id015
+        pos: *id023
         r: 4.4
         radius: 4.4
         shape: cylinder
@@ -4364,9 +5016,9 @@ thing:
     - - depth: 1.3
         h: 1.3
         inclusion: laser
-        pos: &id016
+        pos: &id024
         - 18.0
-        - 6.0
+        - 12
         - 4.7
         r: 2.025
         radius: 2.025
@@ -4375,14 +5027,14 @@ thing:
       - depth: 1.3
         h: 1.3
         inclusion: 3dpr
-        pos: *id016
+        pos: *id024
         r: 2.025
         shape: cylinder
         type: positive
       - depth: 1.3
         h: 1.3
         inclusion: 'true'
-        pos: *id016
+        pos: *id024
         r: 2.025
         radius: 2.025
         shape: cylinder
@@ -4603,7 +5255,7 @@ thing:
                     type: positive
         pos:
         - 18.0
-        - 6.0
+        - 12
         - -0.1
         rot:
         - 0
@@ -4616,7 +5268,7 @@ thing:
         inclusion: laser
         pos:
         - 18.0
-        - 6.0
+        - 12
         - -0.1
         r: 1.6
         radius: 1.6
@@ -4627,7 +5279,7 @@ thing:
         inclusion: 3dpr
         pos:
         - 18.0
-        - 6.0
+        - 12
         - -0.1
         r: 1.6
         shape: cylinder
@@ -4637,7 +5289,7 @@ thing:
         inclusion: 'true'
         pos:
         - 18.0
-        - 6.0
+        - 12
         - -0.1
         r: 1.6
         radius: 1.6
@@ -4645,7 +5297,7 @@ thing:
         type: negative
     pos:
     - 0
-    - 89.9
+    - 95.9
     - 0
     rot:
     - 0
@@ -5437,14 +6089,173 @@ thing:
   - oobb_hole_shape_n_type_m3_radius_name_3.2_depth_30.0_67.5_-0.1_pos_true_overhang
   - oobb_hole_shape_n_type_m3_radius_name_3.2_depth_45.0_67.5_-0.1_pos_true_overhang
   - oobb_hole_shape_n_type_m3_radius_name_3.2_depth_60.0_67.5_-0.1_pos_true_overhang
+  cut_stock: false
   depth: 3.0
   description: default fan plate 10x10x0
   description_extra: 3.0_depth
   description_main: 10_width_10_height
   directory: parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
   display_name: "120 mm fan plate, compact, 10 \xD7 10 OOBB"
+  evidence: Existing computer component CAD recipe and mounting data. Physical fit
+    unverified.
   fan_oomp_id: computer_component_fan_120_mm
   fan_screw_reference: https://media.startech.com/cms/pdfs/fanscrew_datasheet.pdf
+  guide:
+    alternatives:
+    - socket_1
+    - socket_2
+    - socket_3
+    - socket_4
+    eye:
+    - 1.15
+    - -1.55
+    - 2.1
+    hardware:
+      fan:
+        extension: .stl
+        id: computer_component_fan_120_mm
+        material: black
+        name: 120 mm case fan
+        quantity: 1
+        repo: oomp_computer_version_5
+      nut:
+        extension: .glb
+        id: hardware_nut_m3
+        material: steel
+        name: M3 hex nut
+        quantity: 4
+        repo: oomp_hardware_bolt_version_5
+      screw:
+        extension: .glb
+        id: hardware_screw_countersunk_hex_head_black_m3_diameter_35_mm_length
+        material: steel
+        name: "M3 \xD7 35 mm countersunk"
+        quantity: 4
+        repo: oomp_hardware_screw_version_5
+    screw_length_mm: 35
+    steps:
+    - action: Check airflow and cable clearance. Align all four fan holes with the
+        corner holes around the circular opening.
+      add:
+      - plate
+      - fan
+      move:
+        fan:
+        - 0
+        - 0
+        - 20
+      title: Align the fan
+    - action: Press the four countersunk inserts into the front of the plate, with
+        the tapered recesses facing out. Set the flat socket inserts aside.
+      add:
+      - countersunk_1
+      - countersunk_2
+      - countersunk_3
+      - countersunk_4
+      eye:
+      - 1.15
+      - -1.55
+      - -2.1
+      move:
+        countersunk_1:
+        - 0
+        - 0
+        - -12
+        countersunk_2:
+        - 0
+        - 0
+        - -12
+        countersunk_3:
+        - 0
+        - 0
+        - -12
+        countersunk_4:
+        - 0
+        - 0
+        - -12
+      title: Seat the front inserts
+    - action: Seat the four small pilots in the rear fan holes. Keep the hexagonal
+        pockets facing away from the fan.
+      add:
+      - carrier_1
+      - carrier_2
+      - carrier_3
+      - carrier_4
+      move:
+        carrier_1:
+        - 0
+        - 0
+        - 14
+        carrier_2:
+        - 0
+        - 0
+        - 14
+        carrier_3:
+        - 0
+        - 0
+        - 14
+        carrier_4:
+        - 0
+        - 0
+        - 14
+      title: Position the rear carriers
+    - action: Insert one M3 nut into each carrier. Hold the nuts flush while supporting
+        the fan frame.
+      add:
+      - nut_1
+      - nut_2
+      - nut_3
+      - nut_4
+      move:
+        nut_1:
+        - 0
+        - 0
+        - 15
+        nut_2:
+        - 0
+        - 0
+        - 15
+        nut_3:
+        - 0
+        - 0
+        - 15
+        nut_4:
+        - 0
+        - 0
+        - 15
+      title: Load the nuts
+    - action: "Fit four M3 \xD7 35 mm countersunk screws from the plate side. Check\
+        \ thread engagement on the actual fan and tighten evenly. Confirm the rotor\
+        \ turns freely."
+      add:
+      - screw_1
+      - screw_2
+      - screw_3
+      - screw_4
+      eye:
+      - 1.15
+      - -1.55
+      - -2.1
+      move:
+        screw_1:
+        - 0
+        - 0
+        - -41
+        screw_2:
+        - 0
+        - 0
+        - -41
+        screw_3:
+        - 0
+        - 0
+        - -41
+        screw_4:
+        - 0
+        - 0
+        - -41
+      title: Secure the fan
+    subtitle: "compact / 10 \xD7 10 / M3 countersunk inserts"
+    title: 120 mm fan mount
   height: 10
   height_mm: 149
   id: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
@@ -5452,6 +6263,9 @@ thing:
   id_no_size: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
   id_no_type: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
   kwargs:
+    adapter_cap_diameter_mm: 8.8
+    adapter_print_gap_mm: 5
+    adapter_print_spacing_mm: 12
     depth: 3.0
     fan:
       hole_diameter_mm: 4.3
@@ -5461,6 +6275,7 @@ thing:
       thickness_mm: 25
     fan_screw_hole_diameter_mm: 5.5
     filter: ''
+    front_cap_depth_mm: 3.2
     height: 10
     m6_head_clearance_mm: 6.5
     min_web_mm: 1.6
@@ -5468,17 +6283,86 @@ thing:
     - 'true'
     - 3dpr
     navigation: false
+    nut_pocket_depth_mm: 3.0
     oomp_mode: project
     oomp_run: true
     overhang: true
     overwrite: true
-    part_filter: _component_fan_
-    render_previews: false
+    part_filter: ''
+    printed_pieces:
+    - index: 1
+      name: Fan plate
+      plate: 1
+      role: plate
+      source: 3dpr_plate
+    - index: 2
+      name: Countersunk insert 1
+      plate: 1
+      role: countersunk_1
+      source: 3dpr_countersunk_1
+    - index: 3
+      name: Countersunk insert 2
+      plate: 1
+      role: countersunk_2
+      source: 3dpr_countersunk_2
+    - index: 4
+      name: Countersunk insert 3
+      plate: 1
+      role: countersunk_3
+      source: 3dpr_countersunk_3
+    - index: 5
+      name: Countersunk insert 4
+      plate: 1
+      role: countersunk_4
+      source: 3dpr_countersunk_4
+    - index: 6
+      name: Socket insert 1
+      plate: 1
+      role: socket_1
+      source: 3dpr_socket_1
+    - index: 7
+      name: Socket insert 2
+      plate: 1
+      role: socket_2
+      source: 3dpr_socket_2
+    - index: 8
+      name: Socket insert 3
+      plate: 1
+      role: socket_3
+      source: 3dpr_socket_3
+    - index: 9
+      name: Socket insert 4
+      plate: 1
+      role: socket_4
+      source: 3dpr_socket_4
+    - index: 10
+      name: Rear nut carrier 1
+      plate: 1
+      role: carrier_1
+      source: 3dpr_carrier_1
+    - index: 11
+      name: Rear nut carrier 2
+      plate: 1
+      role: carrier_2
+      source: 3dpr_carrier_2
+    - index: 12
+      name: Rear nut carrier 3
+      plate: 1
+      role: carrier_3
+      source: 3dpr_carrier_3
+    - index: 13
+      name: Rear nut carrier 4
+      plate: 1
+      role: carrier_4
+      source: 3dpr_carrier_4
+    rear_cap_depth_mm: 4.8
     save_type: none
+    slice_profiles: true
+    socket_cap_depth_mm: 1.5
+    socket_cap_diameter_mm: 8.0
     typ: all
     variant: compact
     width: 10
-    write_documentation: false
   link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
   link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
   link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
@@ -5489,8 +6373,9 @@ thing:
   md5_5: 016e2
   md5_5_upper: 016E2
   md5_6: 016e26
-  md5_6_alpha: 20bq
-  md5_6_alpha_upper: 20BQ
+  md5_6_alpha: 20bqxj
+  md5_6_alpha_legacy: 20bq
+  md5_6_alpha_upper: 20BQXJ
   md5_6_upper: 016E26
   name: Oobb Part Holder Computer Component Fan 120 Mm Compact 10 Width 10 Height
     3 Depth
@@ -5504,6 +6389,9 @@ thing:
   name_short: Default Fan Plate 10x10x3 Depth
   name_text: Oobb Part Default Fan Plate 10 Width 10 Height 3 Depth
   oobb_details:
+    adapter_cap_diameter_mm: 8.8
+    adapter_print_gap_mm: 5
+    adapter_print_spacing_mm: 12
     depth: 3.0
     fan:
       hole_diameter_mm: 4.3
@@ -5512,13 +6400,84 @@ thing:
       size_mm: 120
       thickness_mm: 25
     fan_screw_hole_diameter_mm: 5.5
+    front_cap_depth_mm: 3.2
     height: 10
     m6_head_clearance_mm: 6.5
     min_web_mm: 1.6
+    nut_pocket_depth_mm: 3.0
     oobb_type: fan_plate
     overhang: true
+    printed_pieces:
+    - index: 1
+      name: Fan plate
+      plate: 1
+      role: plate
+      source: 3dpr_plate
+    - index: 2
+      name: Countersunk insert 1
+      plate: 1
+      role: countersunk_1
+      source: 3dpr_countersunk_1
+    - index: 3
+      name: Countersunk insert 2
+      plate: 1
+      role: countersunk_2
+      source: 3dpr_countersunk_2
+    - index: 4
+      name: Countersunk insert 3
+      plate: 1
+      role: countersunk_3
+      source: 3dpr_countersunk_3
+    - index: 5
+      name: Countersunk insert 4
+      plate: 1
+      role: countersunk_4
+      source: 3dpr_countersunk_4
+    - index: 6
+      name: Socket insert 1
+      plate: 1
+      role: socket_1
+      source: 3dpr_socket_1
+    - index: 7
+      name: Socket insert 2
+      plate: 1
+      role: socket_2
+      source: 3dpr_socket_2
+    - index: 8
+      name: Socket insert 3
+      plate: 1
+      role: socket_3
+      source: 3dpr_socket_3
+    - index: 9
+      name: Socket insert 4
+      plate: 1
+      role: socket_4
+      source: 3dpr_socket_4
+    - index: 10
+      name: Rear nut carrier 1
+      plate: 1
+      role: carrier_1
+      source: 3dpr_carrier_1
+    - index: 11
+      name: Rear nut carrier 2
+      plate: 1
+      role: carrier_2
+      source: 3dpr_carrier_2
+    - index: 12
+      name: Rear nut carrier 3
+      plate: 1
+      role: carrier_3
+      source: 3dpr_carrier_3
+    - index: 13
+      name: Rear nut carrier 4
+      plate: 1
+      role: carrier_4
+      source: 3dpr_carrier_4
+    rear_cap_depth_mm: 4.8
     run_scad: true
     run_solidcraft: false
+    socket_cap_depth_mm: 1.5
+    socket_cap_diameter_mm: 8.0
     variant: compact
     width: 10
   oobb_name: fan_plate

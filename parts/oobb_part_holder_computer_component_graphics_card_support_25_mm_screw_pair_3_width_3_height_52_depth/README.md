@@ -1,5 +1,9 @@
 # Graphics-card support pair, M6 x 25 mm screw
 
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_computer_component_version_5/parts/oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf)
+
+[Print project](working.3mf) · [Production STL](3dpr.stl) · [OpenSCAD](3dpr.scad) · [Design definition](../../config/part_details/oobb_part_holder_computer_component_graphics_card_support_25_mm_screw_pair_3_width_3_height_52_depth/working.yaml) · [Build notes](README_AI.md)
+
 AI-generated CAD and instructions. Physical fit and load capacity have not been tested.
 
 ## Summary
@@ -9,6 +13,29 @@ AI-generated CAD and instructions. Physical fit and load capacity have not been 
 This folder contains both pieces for the M6 x 25 mm graphics-card support. The assembled contact height is 63.95–75.35 mm from the sleeve's base to the upper plate.
 
 ## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Graphics-card support pair, M6 x 25 mm screw | 2 | Print the inner post and sleeve together. Keep the bore clear. |
+
+[Plate details (YAML)](plates.yaml)
+
+### Individual pieces
+
+Select a picture or name for the piece files. The printed codes depend on the external oom.lt directory. If a code does not resolve, use the name instead.
+
+| Preview | Piece | Plate | Downloads | Code |
+| --- | --- | ---: | --- | --- |
+| [<img src="part_1/3dpr.png" width="96" alt="Piece 1">](part_1/) | [1. Threaded inner post](part_1/) | 1 | [STL](part_1/3dpr.stl) · [SCAD](part_1/3dpr.scad) | [9ul80g_1](https://oom.lt/a/9ul80g_1) |
+| [<img src="part_2/3dpr.png" width="96" alt="Piece 2">](part_2/) | [2. Outer sleeve and foot](part_2/) | 1 | [STL](part_2/3dpr.stl) · [SCAD](part_2/3dpr.scad) | [9ul80g_2](https://oom.lt/a/9ul80g_2) |
+
+### Components and fit
 
 - One inner and one outer printed piece, both with 3 x 3 OOBB plates.
 - One fully threaded M6 x 25 mm external hex-head bolt (ISO 4017 / DIN 933, 10 mm across flats) and two standard M6 steel hex nuts.
@@ -32,4 +59,40 @@ The inner plate has 8 M6 and 8 M3 mounting holes. The outer plate has 4 M6 and 8
 
 The lower recess is 4.35 mm deep at the seat. Use a bolt head 3.85–4.15 mm tall.
 
-Regenerate with `python action_make_all.py`. Declarations are in `working_graphics_card_support.py`. Geometry and limits are in `components/graphics_card_support/working.py`. [M6 hex-head bolt dimensions](https://www.asmc.net/m6-x-1-00-x-100-mm-ft-coarse-thread-din-933-iso-4017-class-8-8-hex-cap-screw-bolt-medium-carbon-steel-zinc-plated/)
+Regenerate with `python action_make_all.py`. Source dimensions are in the linked design definition. Geometry and limits are in `components/graphics_card_support/working.py`. [M6 hex-head bolt dimensions](https://www.asmc.net/m6-x-1-00-x-100-mm-ft-coarse-thread-din-933-iso-4017-class-8-8-hex-cap-screw-bolt-medium-carbon-steel-zinc-plated/)
+
+## Illustrated assembly
+
+Check the [inventory](assembly/parts.csv) and clear the printed holes and pockets before fitting the hardware.
+
+### 1. Seat the sleeve nut
+
+Clear the sleeve recess. Lower one M6 nut into the hexagonal pocket inside the wide sleeve.
+
+[Outer sleeve and foot](part_2/) ([9ul80g_2](https://oom.lt/a/9ul80g_2)) · [M6 hex nut](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6) ([hcpsye](https://oom.lt/a/hcpsye))
+
+[<img src="assembly/cards/step_01.png" width="520" alt="Step 1">](assembly/cards/step_01.png)
+
+### 2. Lock the bolt
+
+Insert the M6 × 25 mm bolt from below. Tighten with a 10 mm socket so the bolt stays fixed as the post turns.
+
+[M6 × 25 mm hex bolt](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_25_mm_length) ([9dg7ew](https://oom.lt/a/9dg7ew))
+
+[<img src="assembly/cards/step_02.png" width="520" alt="Step 2">](assembly/cards/step_02.png)
+
+### 3. Fit the adjustment nut
+
+Seat the second M6 nut in the open end of the inner post. Keep the nut captive as you turn the post upright.
+
+[Threaded inner post](part_1/) ([9ul80g_1](https://oom.lt/a/9ul80g_1)) · [M6 hex nut](https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6) ([hcpsye](https://oom.lt/a/hcpsye))
+
+[<img src="assembly/cards/step_03.png" width="520" alt="Step 3">](assembly/cards/step_03.png)
+
+### 4. Engage the thread
+
+Slide the post into the sleeve and turn it by hand onto the fixed bolt. Set the height with the graphics card lifted clear.
+
+
+
+[<img src="assembly/cards/step_04.png" width="520" alt="Step 4">](assembly/cards/step_04.png)

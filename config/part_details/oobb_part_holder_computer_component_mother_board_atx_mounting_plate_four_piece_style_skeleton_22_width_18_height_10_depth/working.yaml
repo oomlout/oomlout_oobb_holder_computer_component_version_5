@@ -1,0 +1,309 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: mother_board
+taxonomy_7: atx
+taxonomy_8: mounting_plate
+taxonomy_9: four_piece
+display_name: ATX and MicroATX skeleton motherboard mounting plate, four piece
+mother_board_oomp_id: computer_component_mother_board_atx
+mounting_sources:
+  ATX Specification v2.2, Figures 2 and 3: https://analytika.sk/fileadmin/user_upload/developer_specs_atx2_2.PDF#page=10
+  microATX Motherboard Interface Specification v1.2, Figures 2 and 3: https://xdevs.com/doc/_PC_HW/Form_factors/matxspe1.2.pdf#page=12
+oobb_type: mother_board_plate
+width: 22
+height: 18
+depth: 10.0
+oobb_details:
+  oobb_type: mother_board_plate
+  board:
+    width_mm: 304.8
+    depth_mm: 243.84
+    hole_diameter_mm: 3.96
+    mounts:
+    - label: A
+      x_from_left_mm: 16.51
+      y_from_rear_mm: 10.16
+    - label: C
+      x_from_left_mm: 140.97
+      y_from_rear_mm: 10.16
+    - label: F
+      x_from_left_mm: 298.45
+      y_from_rear_mm: 33.02
+    - label: G
+      x_from_left_mm: 16.51
+      y_from_rear_mm: 165.1
+    - label: H
+      x_from_left_mm: 140.97
+      y_from_rear_mm: 165.1
+    - label: J
+      x_from_left_mm: 298.45
+      y_from_rear_mm: 165.1
+    - label: K
+      x_from_left_mm: 16.51
+      y_from_rear_mm: 237.49
+    - label: L
+      x_from_left_mm: 140.97
+      y_from_rear_mm: 237.49
+    - label: M
+      x_from_left_mm: 298.45
+      y_from_rear_mm: 237.49
+  width: 22
+  height: 18
+  depth: 10.0
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  style: skeleton
+  perimeter_band_mm: 14.0
+  rib_width_mm: 14.0
+  tongue_width_mm: 14.0
+  joint_corner_radius_mm: 7.0
+  joint_perimeter_gap_mm: 7.0
+  joint_offsets_mm:
+    y:
+    - 30.0
+    - 65.0
+    - 100.0
+  micro_board:
+    depth_mm: 243.84
+    hole_diameter_mm: 3.96
+    mounts:
+    - label: B
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 10.16
+    - label: C
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 10.16
+    - label: F
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 33.02
+    - label: H
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 165.1
+    - label: J
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 165.1
+    - label: L
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 237.49
+    - label: M
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 237.49
+    - label: R
+      x_from_left_mm: 13.97
+      y_from_rear_mm: 165.1
+    - label: S
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 165.1
+    thickness_mm: 1.57
+    width_mm: 243.84
+  marker_radius_mm: 2.0
+  marker_offset_mm: 5.0
+  marker_depth_mm: 0.6
+  printed_pieces:
+  - index: 1
+    role: north_west
+    name: North west quadrant
+    source: 3dpr_north_west
+    plate: 1
+  - index: 2
+    role: north_east
+    name: North east quadrant
+    source: 3dpr_north_east
+    plate: 2
+  - index: 3
+    role: south_west
+    name: South west quadrant
+    source: 3dpr_south_west
+    plate: 3
+  - index: 4
+    role: south_east
+    name: South east quadrant
+    source: 3dpr_south_east
+    plate: 4
+micro_board_oomp_id: computer_component_mother_board_micro_atx
+taxonomy_10: style_skeleton
+taxonomy_11: 22_width
+taxonomy_12: 18_height
+taxonomy_13: 10_depth
+cut_stock: false
+assembly_required: true
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+guide:
+  title: ATX and MicroATX mounting plate
+  subtitle: 22 × 18 / four quadrants / 10 mm thick
+  hardware:
+    nut:
+      name: M3 hex nut
+      id: hardware_nut_m3
+      repo: oomp_hardware_bolt_version_5
+      quantity: 12
+    screw:
+      name: M3 × 6 mm countersunk
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length
+      repo: oomp_hardware_screw_version_5
+      quantity: 12
+  steps:
+  - title: Arrange the receivers
+    action: Place the north-east and south-west quadrants opposite each other. Keep
+      the rear I/O edge at the top of the layout.
+    add:
+    - north_east
+    - south_west
+    move: {}
+  - title: Load the joint nuts
+    action: Fit 12 M3 nuts into the underside lap pockets. Hold the nuts in their
+      seats while returning the plates to the bench.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    - nut_6
+    - nut_7
+    - nut_8
+    - nut_9
+    - nut_10
+    - nut_11
+    - nut_12
+    move:
+      nut_1:
+      - 0
+      - 0
+      - -27
+      nut_2:
+      - 0
+      - 0
+      - -27
+      nut_3:
+      - 0
+      - 0
+      - -27
+      nut_4:
+      - 0
+      - 0
+      - -27
+      nut_5:
+      - 0
+      - 0
+      - -27
+      nut_6:
+      - 0
+      - 0
+      - -27
+      nut_7:
+      - 0
+      - 0
+      - -27
+      nut_8:
+      - 0
+      - 0
+      - -27
+      nut_9:
+      - 0
+      - 0
+      - -27
+      nut_10:
+      - 0
+      - 0
+      - -27
+      nut_11:
+      - 0
+      - 0
+      - -27
+      nut_12:
+      - 0
+      - 0
+      - -27
+    eye:
+    - 1.15
+    - -1.55
+    - -2.8
+  - title: Lower the tabs
+    action: Turn the north-west and south-east prints over so their tabs face up.
+      Lower the tabs into the recesses and align each countersink.
+    add:
+    - north_west
+    - south_east
+    move:
+      north_west:
+      - 0
+      - 0
+      - 48
+      south_east:
+      - 0
+      - 0
+      - 48
+  - title: Fasten all four seams
+    action: Fit the 12 M3 × 6 mm countersunk screws from above. Start all screws before
+      tightening them evenly across the seams.
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    - screw_5
+    - screw_6
+    - screw_7
+    - screw_8
+    - screw_9
+    - screw_10
+    - screw_11
+    - screw_12
+    move:
+      screw_1:
+      - 0
+      - 0
+      - 26
+      screw_2:
+      - 0
+      - 0
+      - 26
+      screw_3:
+      - 0
+      - 0
+      - 26
+      screw_4:
+      - 0
+      - 0
+      - 26
+      screw_5:
+      - 0
+      - 0
+      - 26
+      screw_6:
+      - 0
+      - 0
+      - 26
+      screw_7:
+      - 0
+      - 0
+      - 26
+      screw_8:
+      - 0
+      - 0
+      - 26
+      screw_9:
+      - 0
+      - 0
+      - 26
+      screw_10:
+      - 0
+      - 0
+      - 26
+      screw_11:
+      - 0
+      - 0
+      - 26
+      screw_12:
+      - 0
+      - 0
+      - 26
+  eye:
+  - 1.15
+  - -1.55
+  - 2.8

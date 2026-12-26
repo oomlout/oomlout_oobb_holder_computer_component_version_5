@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
+index: 1
+role: drive_tray
+name: Drive tray
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/8d1xwm_1
+  bip: https://oom.lt/bip/stone_obvious_crouch_spy_1
+  md5: https://oom.lt/md5/d65314_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth_1

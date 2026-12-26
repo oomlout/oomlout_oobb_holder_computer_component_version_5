@@ -1,0 +1,970 @@
+{
+  "configuration_title": "40 mm fan mount",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "40 mm fan mount",
+    "cover_subtitle": "full perimeter / 6 \u00d7 6 / M3 countersunk inserts",
+    "project_name": "oomlout_oobb_holder_computer_component_version_5",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Check airflow and cable clearance. Align all four fan holes with the corner holes around the circular opening.",
+      "Press the four countersunk inserts into the front of the plate, with the tapered recesses facing out. Set the flat socket inserts aside.",
+      "Seat the four small pilots in the rear fan holes. Keep the hexagonal pockets facing away from the fan.",
+      "Insert one M3 nut into each carrier. Hold the nuts flush while supporting the fan frame.",
+      "Fit four M3 \u00d7 20 mm countersunk screws from the plate side. Check thread engagement on the actual fan and tighten evenly. Confirm the rotor turns freely.",
+      "The reference frame is 10 mm thick with 32 mm hole spacing. Check the actual stack before selecting screws.",
+      "The four socket inserts on the print plate are alternatives. This build uses the countersunk set only.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "plate": {
+      "key": "plate",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_1",
+      "name": "Fan plate",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "a12jkt_1",
+      "short_url": "https://oom.lt/a/a12jkt_1",
+      "short_label": "oom.lt/a/a12jkt_1",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_1",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_1",
+        "md5": "https://oom.lt/md5/0723eb_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_1"
+    },
+    "countersunk_1": {
+      "key": "countersunk_1",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_2",
+      "name": "Countersunk insert 1",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "a12jkt_2",
+      "short_url": "https://oom.lt/a/a12jkt_2",
+      "short_label": "oom.lt/a/a12jkt_2",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_2",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_2",
+        "md5": "https://oom.lt/md5/0723eb_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_2"
+    },
+    "countersunk_2": {
+      "key": "countersunk_2",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_3",
+      "name": "Countersunk insert 2",
+      "quantity": 1,
+      "index": 3,
+      "md5_6_alpha": "a12jkt_3",
+      "short_url": "https://oom.lt/a/a12jkt_3",
+      "short_label": "oom.lt/a/a12jkt_3",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_3",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_3",
+        "md5": "https://oom.lt/md5/0723eb_3",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_3"
+    },
+    "countersunk_3": {
+      "key": "countersunk_3",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_4",
+      "name": "Countersunk insert 3",
+      "quantity": 1,
+      "index": 4,
+      "md5_6_alpha": "a12jkt_4",
+      "short_url": "https://oom.lt/a/a12jkt_4",
+      "short_label": "oom.lt/a/a12jkt_4",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_4",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_4",
+        "md5": "https://oom.lt/md5/0723eb_4",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_4"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_4"
+    },
+    "countersunk_4": {
+      "key": "countersunk_4",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_5",
+      "name": "Countersunk insert 4",
+      "quantity": 1,
+      "index": 5,
+      "md5_6_alpha": "a12jkt_5",
+      "short_url": "https://oom.lt/a/a12jkt_5",
+      "short_label": "oom.lt/a/a12jkt_5",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_5",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_5",
+        "md5": "https://oom.lt/md5/0723eb_5",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_5"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_5"
+    },
+    "carrier_1": {
+      "key": "carrier_1",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_10",
+      "name": "Rear nut carrier 1",
+      "quantity": 1,
+      "index": 10,
+      "md5_6_alpha": "a12jkt_10",
+      "short_url": "https://oom.lt/a/a12jkt_10",
+      "short_label": "oom.lt/a/a12jkt_10",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_10",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_10",
+        "md5": "https://oom.lt/md5/0723eb_10",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_10"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_10"
+    },
+    "carrier_2": {
+      "key": "carrier_2",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_11",
+      "name": "Rear nut carrier 2",
+      "quantity": 1,
+      "index": 11,
+      "md5_6_alpha": "a12jkt_11",
+      "short_url": "https://oom.lt/a/a12jkt_11",
+      "short_label": "oom.lt/a/a12jkt_11",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_11",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_11",
+        "md5": "https://oom.lt/md5/0723eb_11",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_11"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_11"
+    },
+    "carrier_3": {
+      "key": "carrier_3",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_12",
+      "name": "Rear nut carrier 3",
+      "quantity": 1,
+      "index": 12,
+      "md5_6_alpha": "a12jkt_12",
+      "short_url": "https://oom.lt/a/a12jkt_12",
+      "short_label": "oom.lt/a/a12jkt_12",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_12",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_12",
+        "md5": "https://oom.lt/md5/0723eb_12",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_12"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_12"
+    },
+    "carrier_4": {
+      "key": "carrier_4",
+      "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_13",
+      "name": "Rear nut carrier 4",
+      "quantity": 1,
+      "index": 13,
+      "md5_6_alpha": "a12jkt_13",
+      "short_url": "https://oom.lt/a/a12jkt_13",
+      "short_label": "oom.lt/a/a12jkt_13",
+      "links": {
+        "a": "https://oom.lt/a/a12jkt_13",
+        "bip": "https://oom.lt/bip/already_butter_surge_acquire_13",
+        "md5": "https://oom.lt/md5/0723eb_13",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_13"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_13"
+    },
+    "fan": {
+      "extension": ".stl",
+      "id": "computer_component_fan_40_mm",
+      "material": "black",
+      "name": "40 mm case fan",
+      "quantity": 1,
+      "repo": "oomp_computer_version_5",
+      "key": "fan",
+      "md5": "ba432b61f1f8c9392292eae3420c0860",
+      "md5_6_alpha": "79mwbo",
+      "short_url": "https://oom.lt/a/79mwbo",
+      "short_label": "oom.lt/a/79mwbo",
+      "identity_source": "https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_fan_40_mm"
+    },
+    "nut": {
+      "extension": ".glb",
+      "id": "hardware_nut_m3",
+      "material": "steel",
+      "name": "M3 hex nut",
+      "quantity": 4,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "nut",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    },
+    "screw": {
+      "extension": ".glb",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length",
+      "material": "steel",
+      "name": "M3 \u00d7 20 mm countersunk",
+      "quantity": 4,
+      "repo": "oomp_hardware_screw_version_5",
+      "key": "screw",
+      "md5": "c5188373a5b20a13a3b281d530b25c6a",
+      "md5_6_alpha": "7oupvw",
+      "short_url": "https://oom.lt/a/7oupvw",
+      "short_label": "oom.lt/a/7oupvw",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length"
+    }
+  },
+  "steps": [
+    {
+      "action": "Check airflow and cable clearance. Align all four fan holes with the corner holes around the circular opening.",
+      "add": [
+        "plate",
+        "fan"
+      ],
+      "move": {
+        "fan": [
+          0,
+          0,
+          20
+        ]
+      },
+      "title": "Align the fan",
+      "key": "step_01",
+      "loose_parts": {
+        "plate": 1,
+        "fan": 1
+      },
+      "cumulative": [
+        "plate",
+        "fan"
+      ]
+    },
+    {
+      "action": "Press the four countersunk inserts into the front of the plate, with the tapered recesses facing out. Set the flat socket inserts aside.",
+      "add": [
+        "countersunk_1",
+        "countersunk_2",
+        "countersunk_3",
+        "countersunk_4"
+      ],
+      "eye": [
+        1.15,
+        -1.55,
+        -2.1
+      ],
+      "move": {
+        "countersunk_1": [
+          0,
+          0,
+          -12
+        ],
+        "countersunk_2": [
+          0,
+          0,
+          -12
+        ],
+        "countersunk_3": [
+          0,
+          0,
+          -12
+        ],
+        "countersunk_4": [
+          0,
+          0,
+          -12
+        ]
+      },
+      "title": "Seat the front inserts",
+      "key": "step_02",
+      "loose_parts": {
+        "countersunk_1": 1,
+        "countersunk_2": 1,
+        "countersunk_3": 1,
+        "countersunk_4": 1
+      },
+      "cumulative": [
+        "plate",
+        "fan",
+        "countersunk_1",
+        "countersunk_2",
+        "countersunk_3",
+        "countersunk_4"
+      ]
+    },
+    {
+      "action": "Seat the four small pilots in the rear fan holes. Keep the hexagonal pockets facing away from the fan.",
+      "add": [
+        "carrier_1",
+        "carrier_2",
+        "carrier_3",
+        "carrier_4"
+      ],
+      "move": {
+        "carrier_1": [
+          0,
+          0,
+          14
+        ],
+        "carrier_2": [
+          0,
+          0,
+          14
+        ],
+        "carrier_3": [
+          0,
+          0,
+          14
+        ],
+        "carrier_4": [
+          0,
+          0,
+          14
+        ]
+      },
+      "title": "Position the rear carriers",
+      "key": "step_03",
+      "loose_parts": {
+        "carrier_1": 1,
+        "carrier_2": 1,
+        "carrier_3": 1,
+        "carrier_4": 1
+      },
+      "cumulative": [
+        "plate",
+        "fan",
+        "countersunk_1",
+        "countersunk_2",
+        "countersunk_3",
+        "countersunk_4",
+        "carrier_1",
+        "carrier_2",
+        "carrier_3",
+        "carrier_4"
+      ]
+    },
+    {
+      "action": "Insert one M3 nut into each carrier. Hold the nuts flush while supporting the fan frame.",
+      "add": [
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4"
+      ],
+      "move": {
+        "nut_1": [
+          0,
+          0,
+          15
+        ],
+        "nut_2": [
+          0,
+          0,
+          15
+        ],
+        "nut_3": [
+          0,
+          0,
+          15
+        ],
+        "nut_4": [
+          0,
+          0,
+          15
+        ]
+      },
+      "title": "Load the nuts",
+      "key": "step_04",
+      "loose_parts": {
+        "nut": 4
+      },
+      "cumulative": [
+        "plate",
+        "fan",
+        "countersunk_1",
+        "countersunk_2",
+        "countersunk_3",
+        "countersunk_4",
+        "carrier_1",
+        "carrier_2",
+        "carrier_3",
+        "carrier_4",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4"
+      ]
+    },
+    {
+      "action": "Fit four M3 \u00d7 20 mm countersunk screws from the plate side. Check thread engagement on the actual fan and tighten evenly. Confirm the rotor turns freely.",
+      "add": [
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ],
+      "eye": [
+        1.15,
+        -1.55,
+        -2.1
+      ],
+      "move": {
+        "screw_1": [
+          0,
+          0,
+          -26
+        ],
+        "screw_2": [
+          0,
+          0,
+          -26
+        ],
+        "screw_3": [
+          0,
+          0,
+          -26
+        ],
+        "screw_4": [
+          0,
+          0,
+          -26
+        ]
+      },
+      "title": "Secure the fan",
+      "key": "step_05",
+      "loose_parts": {
+        "screw": 4
+      },
+      "cumulative": [
+        "plate",
+        "fan",
+        "countersunk_1",
+        "countersunk_2",
+        "countersunk_3",
+        "countersunk_4",
+        "carrier_1",
+        "carrier_2",
+        "carrier_3",
+        "carrier_4",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ]
+    }
+  ],
+  "placements": {
+    "plate": [
+      "plate",
+      [
+        0,
+        0,
+        3.2
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "fan": [
+      "fan",
+      [
+        0,
+        0,
+        6.2
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "countersunk_1": [
+      "countersunk_1",
+      [
+        2.0,
+        -69.9,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "carrier_1": [
+      "carrier_1",
+      [
+        2.0,
+        61.900000000000006,
+        21.0
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "nut_1": [
+      "nut",
+      [
+        -16.0,
+        -16.0,
+        18.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_1": [
+      "screw",
+      [
+        -16.0,
+        -16.0,
+        20
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "countersunk_2": [
+      "countersunk_2",
+      [
+        22.0,
+        -69.9,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "carrier_2": [
+      "carrier_2",
+      [
+        22.0,
+        61.900000000000006,
+        21.0
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "nut_2": [
+      "nut",
+      [
+        16.0,
+        -16.0,
+        18.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_2": [
+      "screw",
+      [
+        16.0,
+        -16.0,
+        20
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "countersunk_3": [
+      "countersunk_3",
+      [
+        -22.0,
+        -37.900000000000006,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "carrier_3": [
+      "carrier_3",
+      [
+        -22.0,
+        93.9,
+        21.0
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "nut_3": [
+      "nut",
+      [
+        -16.0,
+        16.0,
+        18.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_3": [
+      "screw",
+      [
+        -16.0,
+        16.0,
+        20
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "countersunk_4": [
+      "countersunk_4",
+      [
+        -2.0,
+        -37.900000000000006,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "carrier_4": [
+      "carrier_4",
+      [
+        -2.0,
+        93.9,
+        21.0
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "nut_4": [
+      "nut",
+      [
+        16.0,
+        16.0,
+        18.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_4": [
+      "screw",
+      [
+        16.0,
+        16.0,
+        20
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "plate",
+    "countersunk_1",
+    "countersunk_2",
+    "countersunk_3",
+    "countersunk_4",
+    "carrier_1",
+    "carrier_2",
+    "carrier_3",
+    "carrier_4"
+  ],
+  "physical_item_count": 18,
+  "print_layout_sha256": "dface362b5995bded34fa479d3819b56577d1c49bcdb5c7c1db304c839471f23",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "plate",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_1",
+        "name": "Fan plate",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "a12jkt_1",
+        "short_url": "https://oom.lt/a/a12jkt_1",
+        "short_label": "oom.lt/a/a12jkt_1",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_1",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_1",
+          "md5": "https://oom.lt/md5/0723eb_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_1"
+      },
+      {
+        "key": "countersunk_1",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_2",
+        "name": "Countersunk insert 1",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "a12jkt_2",
+        "short_url": "https://oom.lt/a/a12jkt_2",
+        "short_label": "oom.lt/a/a12jkt_2",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_2",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_2",
+          "md5": "https://oom.lt/md5/0723eb_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_2"
+      },
+      {
+        "key": "countersunk_2",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_3",
+        "name": "Countersunk insert 2",
+        "quantity": 1,
+        "index": 3,
+        "md5_6_alpha": "a12jkt_3",
+        "short_url": "https://oom.lt/a/a12jkt_3",
+        "short_label": "oom.lt/a/a12jkt_3",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_3",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_3",
+          "md5": "https://oom.lt/md5/0723eb_3",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_3"
+      },
+      {
+        "key": "countersunk_3",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_4",
+        "name": "Countersunk insert 3",
+        "quantity": 1,
+        "index": 4,
+        "md5_6_alpha": "a12jkt_4",
+        "short_url": "https://oom.lt/a/a12jkt_4",
+        "short_label": "oom.lt/a/a12jkt_4",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_4",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_4",
+          "md5": "https://oom.lt/md5/0723eb_4",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_4"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_4"
+      },
+      {
+        "key": "countersunk_4",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_5",
+        "name": "Countersunk insert 4",
+        "quantity": 1,
+        "index": 5,
+        "md5_6_alpha": "a12jkt_5",
+        "short_url": "https://oom.lt/a/a12jkt_5",
+        "short_label": "oom.lt/a/a12jkt_5",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_5",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_5",
+          "md5": "https://oom.lt/md5/0723eb_5",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_5"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_5"
+      },
+      {
+        "key": "carrier_1",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_10",
+        "name": "Rear nut carrier 1",
+        "quantity": 1,
+        "index": 10,
+        "md5_6_alpha": "a12jkt_10",
+        "short_url": "https://oom.lt/a/a12jkt_10",
+        "short_label": "oom.lt/a/a12jkt_10",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_10",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_10",
+          "md5": "https://oom.lt/md5/0723eb_10",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_10"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_10"
+      },
+      {
+        "key": "carrier_2",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_11",
+        "name": "Rear nut carrier 2",
+        "quantity": 1,
+        "index": 11,
+        "md5_6_alpha": "a12jkt_11",
+        "short_url": "https://oom.lt/a/a12jkt_11",
+        "short_label": "oom.lt/a/a12jkt_11",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_11",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_11",
+          "md5": "https://oom.lt/md5/0723eb_11",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_11"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_11"
+      },
+      {
+        "key": "carrier_3",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_12",
+        "name": "Rear nut carrier 3",
+        "quantity": 1,
+        "index": 12,
+        "md5_6_alpha": "a12jkt_12",
+        "short_url": "https://oom.lt/a/a12jkt_12",
+        "short_label": "oom.lt/a/a12jkt_12",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_12",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_12",
+          "md5": "https://oom.lt/md5/0723eb_12",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_12"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_12"
+      },
+      {
+        "key": "carrier_4",
+        "id": "oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_13",
+        "name": "Rear nut carrier 4",
+        "quantity": 1,
+        "index": 13,
+        "md5_6_alpha": "a12jkt_13",
+        "short_url": "https://oom.lt/a/a12jkt_13",
+        "short_label": "oom.lt/a/a12jkt_13",
+        "links": {
+          "a": "https://oom.lt/a/a12jkt_13",
+          "bip": "https://oom.lt/bip/already_butter_surge_acquire_13",
+          "md5": "https://oom.lt/md5/0723eb_13",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_13"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth/part_13"
+      }
+    ],
+    "hardware": [
+      {
+        "extension": ".stl",
+        "id": "computer_component_fan_40_mm",
+        "material": "black",
+        "name": "40 mm case fan",
+        "quantity": 1,
+        "repo": "oomp_computer_version_5",
+        "key": "fan",
+        "md5": "ba432b61f1f8c9392292eae3420c0860",
+        "md5_6_alpha": "79mwbo",
+        "short_url": "https://oom.lt/a/79mwbo",
+        "short_label": "oom.lt/a/79mwbo",
+        "identity_source": "https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_fan_40_mm"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_nut_m3",
+        "material": "steel",
+        "name": "M3 hex nut",
+        "quantity": 4,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "nut",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length",
+        "material": "steel",
+        "name": "M3 \u00d7 20 mm countersunk",
+        "quantity": 4,
+        "repo": "oomp_hardware_screw_version_5",
+        "key": "screw",
+        "md5": "c5188373a5b20a13a3b281d530b25c6a",
+        "md5_6_alpha": "7oupvw",
+        "short_url": "https://oom.lt/a/7oupvw",
+        "short_label": "oom.lt/a/7oupvw",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "instructions",
+      "group": 1
+    },
+    {
+      "kind": "summary",
+      "number": 6
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 9
+}

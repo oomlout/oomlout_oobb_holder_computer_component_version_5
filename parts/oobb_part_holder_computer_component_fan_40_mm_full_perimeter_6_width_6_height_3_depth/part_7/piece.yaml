@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth
+index: 7
+role: socket_2
+name: Socket insert 2
+folder: part_7
+plate: 1
+links:
+  a: https://oom.lt/a/a12jkt_7
+  bip: https://oom.lt/bip/already_butter_surge_acquire_7
+  md5: https://oom.lt/md5/0723eb_7
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_40_mm_full_perimeter_6_width_6_height_3_depth_7

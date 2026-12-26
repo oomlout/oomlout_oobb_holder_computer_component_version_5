@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth
+index: 8
+role: socket_3
+name: Socket insert 3
+folder: part_8
+plate: 1
+links:
+  a: https://oom.lt/a/2ked8q_8
+  bip: https://oom.lt/bip/dove_digital_basket_lawsuit_8
+  md5: https://oom.lt/md5/41c7bc_8
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth_8

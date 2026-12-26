@@ -1,0 +1,350 @@
+{
+  "configuration_title": "2.5-inch to 3.5-inch drive adapter",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "2.5-inch to 3.5-inch drive adapter",
+    "cover_subtitle": "Four underside fasteners / SATA edge at the rear",
+    "project_name": "oomlout_oobb_holder_computer_component_version_5",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Clear the four countersinks and check the support pads. Keep the cable end open.",
+      "Seat the drive on the four raised pads. Match the underside pattern before inserting screws. The black block shows the reference envelope.",
+      "Insert four M3 \u00d7 6 mm countersunk screws from below. Confirm the actual thread depth and check the cable opening before tightening.",
+      "The device model is a dimensional envelope. Verify the connector position against the actual drive.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "drive_adapter": {
+      "key": "drive_adapter",
+      "id": "oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth/part_1",
+      "name": "Drive adapter",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "72804p_1",
+      "short_url": "https://oom.lt/a/72804p_1",
+      "short_label": "oom.lt/a/72804p_1",
+      "links": {
+        "a": "https://oom.lt/a/72804p_1",
+        "bip": "https://oom.lt/bip/reject_then_around_tone_1",
+        "md5": "https://oom.lt/md5/b4fc04_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth/part_1"
+    },
+    "drive": {
+      "extension": ".stl",
+      "id": "computer_component_hard_drive_2_5_inch",
+      "material": "black",
+      "name": "2.5 inch drive",
+      "quantity": 1,
+      "repo": "oomp_computer_version_5",
+      "key": "drive",
+      "md5": "1534a520c96b433c87b9e63c0190bf1c",
+      "md5_6_alpha": "tsbpmu",
+      "short_url": "https://oom.lt/a/tsbpmu",
+      "short_label": "oom.lt/a/tsbpmu",
+      "identity_source": "https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_hard_drive_2_5_inch"
+    },
+    "screw": {
+      "extension": ".glb",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length",
+      "material": "steel",
+      "name": "M3 \u00d7 6 mm countersunk",
+      "quantity": 4,
+      "repo": "oomp_hardware_screw_version_5",
+      "key": "screw",
+      "md5": "9b2fdc9a5f4148186f0d8cb93c4e7fa5",
+      "md5_6_alpha": "61zh8r",
+      "short_url": "https://oom.lt/a/61zh8r",
+      "short_label": "oom.lt/a/61zh8r",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length"
+    }
+  },
+  "steps": [
+    {
+      "action": "Clear the four countersinks and check the support pads. Keep the cable end open.",
+      "add": [
+        "drive_adapter"
+      ],
+      "move": {},
+      "title": "Prepare the holder",
+      "key": "step_01",
+      "loose_parts": {
+        "drive_adapter": 1
+      },
+      "cumulative": [
+        "drive_adapter"
+      ]
+    },
+    {
+      "action": "Seat the drive on the four raised pads. Match the underside pattern before inserting screws. The black block shows the reference envelope.",
+      "add": [
+        "drive"
+      ],
+      "move": {
+        "drive": [
+          0,
+          0,
+          32
+        ]
+      },
+      "title": "Align the drive",
+      "key": "step_02",
+      "loose_parts": {
+        "drive": 1
+      },
+      "cumulative": [
+        "drive_adapter",
+        "drive"
+      ]
+    },
+    {
+      "action": "Insert four M3 \u00d7 6 mm countersunk screws from below. Confirm the actual thread depth and check the cable opening before tightening.",
+      "add": [
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ],
+      "eye": [
+        1.1,
+        -1.55,
+        -2
+      ],
+      "move": {
+        "screw_1": [
+          0,
+          0,
+          -20
+        ],
+        "screw_2": [
+          0,
+          0,
+          -20
+        ],
+        "screw_3": [
+          0,
+          0,
+          -20
+        ],
+        "screw_4": [
+          0,
+          0,
+          -20
+        ]
+      },
+      "title": "Fit the drive screws",
+      "key": "step_03",
+      "loose_parts": {
+        "screw": 4
+      },
+      "cumulative": [
+        "drive_adapter",
+        "drive",
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ]
+    }
+  ],
+  "placements": {
+    "drive_adapter": [
+      "drive_adapter",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "drive": [
+      "drive",
+      [
+        0,
+        -23.325000000000003,
+        7.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_1": [
+      "screw",
+      [
+        -30.86,
+        -59.5,
+        6
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "screw_2": [
+      "screw",
+      [
+        -30.86,
+        17.099999999999994,
+        6
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "screw_3": [
+      "screw",
+      [
+        30.86,
+        -59.5,
+        6
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "screw_4": [
+      "screw",
+      [
+        30.86,
+        17.099999999999994,
+        6
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "drive_adapter"
+  ],
+  "physical_item_count": 6,
+  "print_layout_sha256": "6a41a950d4c58eec25ad56d1224380dc3af73370d75c32726ed378058869c21d",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "drive_adapter",
+        "id": "oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth/part_1",
+        "name": "Drive adapter",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "72804p_1",
+        "short_url": "https://oom.lt/a/72804p_1",
+        "short_label": "oom.lt/a/72804p_1",
+        "links": {
+          "a": "https://oom.lt/a/72804p_1",
+          "bip": "https://oom.lt/bip/reject_then_around_tone_1",
+          "md5": "https://oom.lt/md5/b4fc04_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth/part_1"
+      }
+    ],
+    "hardware": [
+      {
+        "extension": ".stl",
+        "id": "computer_component_hard_drive_2_5_inch",
+        "material": "black",
+        "name": "2.5 inch drive",
+        "quantity": 1,
+        "repo": "oomp_computer_version_5",
+        "key": "drive",
+        "md5": "1534a520c96b433c87b9e63c0190bf1c",
+        "md5_6_alpha": "tsbpmu",
+        "short_url": "https://oom.lt/a/tsbpmu",
+        "short_label": "oom.lt/a/tsbpmu",
+        "identity_source": "https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_hard_drive_2_5_inch"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length",
+        "material": "steel",
+        "name": "M3 \u00d7 6 mm countersunk",
+        "quantity": 4,
+        "repo": "oomp_hardware_screw_version_5",
+        "key": "screw",
+        "md5": "9b2fdc9a5f4148186f0d8cb93c4e7fa5",
+        "md5_6_alpha": "61zh8r",
+        "short_url": "https://oom.lt/a/61zh8r",
+        "short_label": "oom.lt/a/61zh8r",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 4
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 1
+}

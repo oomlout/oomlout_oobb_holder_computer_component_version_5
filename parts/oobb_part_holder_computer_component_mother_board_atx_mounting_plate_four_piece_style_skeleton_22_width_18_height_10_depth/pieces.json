@@ -1,0 +1,58 @@
+[
+  {
+    "parent": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth",
+    "index": 1,
+    "role": "north_west",
+    "name": "North west quadrant",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/35xktz_1",
+      "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_1",
+      "md5": "https://oom.lt/md5/511c3d_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_1"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth",
+    "index": 2,
+    "role": "north_east",
+    "name": "North east quadrant",
+    "folder": "part_2",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/35xktz_2",
+      "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_2",
+      "md5": "https://oom.lt/md5/511c3d_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_2"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth",
+    "index": 3,
+    "role": "south_west",
+    "name": "South west quadrant",
+    "folder": "part_3",
+    "plate": 3,
+    "links": {
+      "a": "https://oom.lt/a/35xktz_3",
+      "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_3",
+      "md5": "https://oom.lt/md5/511c3d_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_3"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth",
+    "index": 4,
+    "role": "south_east",
+    "name": "South east quadrant",
+    "folder": "part_4",
+    "plate": 4,
+    "links": {
+      "a": "https://oom.lt/a/35xktz_4",
+      "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_4",
+      "md5": "https://oom.lt/md5/511c3d_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_4"
+    }
+  }
+]

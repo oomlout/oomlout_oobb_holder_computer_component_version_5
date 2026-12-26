@@ -1,4 +1,5 @@
 adapter_height_mm: 12.7
+assembly_required: true
 bip_39_2_word_array:
 - reject
 - then
@@ -12,6 +13,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: rejectthenaround
 bip_39_3_word_space: reject then around
 bip_39_3_word_underscore: reject_then_around
+bip_39_4_word_array:
+- reject
+- then
+- around
+- tone
+bip_39_4_word_no_space: rejectthenaroundtone
+bip_39_4_word_space: reject then around tone
+bip_39_4_word_underscore: reject_then_around_tone
 bip_39_full_array:
 - reject
 - then
@@ -29,6 +38,7 @@ bip_39_full_no_space: rejectthenaroundtoneadultembraceparadesheriffswapfringecoi
 bip_39_full_space: reject then around tone adult embrace parade sheriff swap fringe
   coil energy
 bip_39_full_underscore: reject_then_around_tone_adult_embrace_parade_sheriff_swap_fringe_coil_energy
+cut_stock: false
 depth: 3.0
 directory: parts/oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth
 display_name: 2.5-inch to 3.5-inch drive adapter
@@ -54,7 +64,72 @@ drive: &id001
   width_max_mm: 70.1
   width_mm: 69.85
 drive_oomp_id: computer_component_hard_drive_2_5_inch
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 extra: 2_5_inch_to_3_5_inch
+guide:
+  hardware:
+    drive:
+      extension: .stl
+      id: computer_component_hard_drive_2_5_inch
+      material: black
+      name: 2.5 inch drive
+      quantity: 1
+      repo: oomp_computer_version_5
+    screw:
+      extension: .glb
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length
+      material: steel
+      name: "M3 \xD7 6 mm countersunk"
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+  steps:
+  - action: Clear the four countersinks and check the support pads. Keep the cable
+      end open.
+    add:
+    - drive_adapter
+    move: {}
+    title: Prepare the holder
+  - action: Seat the drive on the four raised pads. Match the underside pattern before
+      inserting screws. The black block shows the reference envelope.
+    add:
+    - drive
+    move:
+      drive:
+      - 0
+      - 0
+      - 32
+    title: Align the drive
+  - action: "Insert four M3 \xD7 6 mm countersunk screws from below. Confirm the actual\
+      \ thread depth and check the cable opening before tightening."
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    eye:
+    - 1.1
+    - -1.55
+    - -2
+    move:
+      screw_1:
+      - 0
+      - 0
+      - -20
+      screw_2:
+      - 0
+      - 0
+      - -20
+      screw_3:
+      - 0
+      - 0
+      - -20
+      screw_4:
+      - 0
+      - 0
+      - -20
+    title: Fit the drive screws
+  subtitle: Four underside fasteners / SATA edge at the rear
+  title: 2.5-inch to 3.5-inch drive adapter
 height: 1
 id: oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth
 id_no_class: oobb_part_holder_computer_component_adapter_hard_drive_2_5_inch_to_3_5_inch_1_width_1_height_3_depth
@@ -98,7 +173,14 @@ kwargs:
   overhang: true
   overwrite: true
   pad_height_mm: 1.0
-  render_previews: false
+  part_filter: ''
+  printed_pieces:
+  - index: 1
+    name: Drive adapter
+    plate: 1
+    role: drive_adapter
+    source: 3dpr
+  slice_profiles: true
   target_drive:
     bottom_x_mm:
     - -47.625
@@ -136,8 +218,9 @@ md5_10_upper: B4FC0430F2
 md5_5: b4fc0
 md5_5_upper: B4FC0
 md5_6: b4fc04
-md5_6_alpha: '72804'
-md5_6_alpha_upper: '72804'
+md5_6_alpha: 72804p
+md5_6_alpha_legacy: '72804'
+md5_6_alpha_upper: 72804P
 md5_6_upper: B4FC04
 name: Oobb Part Holder Computer Component Adapter Hard Drive 2 5 Inch To 3 5 Inch
   1 Width 1 Height 3 Depth
@@ -158,6 +241,12 @@ oobb_details:
   oobb_type: drive_adapter
   overhang: true
   pad_height_mm: 1.0
+  printed_pieces:
+  - index: 1
+    name: Drive adapter
+    plate: 1
+    role: drive_adapter
+    source: 3dpr
   run_scad: true
   run_solidcraft: false
   target_drive: &id002

@@ -186,6 +186,7 @@ def make_scad_generic(part):
     modes = kwargs.get("modes", ["3dpr", "laser", "true"])
     save_type = kwargs.get("save_type", "all")
     overwrite = kwargs.get("overwrite", True)
+    resolution = kwargs.get("resolution", 50)
 
     kwargs["type"] = f"{project_name}_{oobb_name}"
 
@@ -251,7 +252,8 @@ def make_scad_generic(part):
             start = 0.5
         
 
-        oobb.opsc_make_object(f'{folder}/{mode}.scad', thing["components"], mode=mode, save_type=save_type, overwrite=overwrite, layers=layers, tilediff=tilediff, start=start)
+        oobb.opsc_make_object(f'{folder}/{mode}.scad', thing["components"], mode=mode, save_type=save_type,
+                              resolution=resolution, overwrite=overwrite, layers=layers, tilediff=tilediff, start=start)
         cleanup_raw_scad_artifacts(folder)
         
 

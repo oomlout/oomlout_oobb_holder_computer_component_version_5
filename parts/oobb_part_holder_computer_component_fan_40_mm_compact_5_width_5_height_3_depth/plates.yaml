@@ -1,0 +1,104 @@
+project: 40 mm fan plate, compact, 5 × 5 OOBB
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 207b758aaaa2647136ebf4e0d50d966663e2b12ffbe636637da2ac38737b27f4
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth
+    name: 40 mm fan plate, compact, 5 × 5 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_40_mm_compact_5_width_5_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 4c7540fb8b01f65bef7ee8978e22acfabc5e1699d6b60c0a8603f592e9529dc6
+    - 35cbc20e0795e86201d474bc2638d3772e151302082979b0500ea1d004590305
+    - ce1a9889b62528bb3cd548ec25415b028ff9612e12a5a6fc749aba704bf906f2
+    - 617022560c2cb2dc45cb6e8aafeebd221001d248bb3feaa6a9ac863e0fba692f
+    - 95de10aa6c4cd332b6c871706589bb8fd1ff79b4a81d8f0740c2e39dbc7b93e5
+    - 2bff5b9d90e2d7feb1cc0e4ff1148c958d6bdd29e67884f7f4ddbe4bb4d55cbd
+    - ab34cd7e0d94c0fa78ac10ac66279fc47be2e5868b5f59c2a2b7c0f8ddf7eb81
+    - 2f3482bd5d23448e3b95b114ac8357e585e1968330b08a1a3ba9a6aa83a40354
+    - 134dd0fa870aa8c3255b5335bce88b43f61ede4ee3d491ffe04a4cede758171e
+    - af35e3330c88c28c83350777eeb76572be22b31140d79ec217f4c07d41ad5eae
+    - 885b6a7d374870a601fb2d81a508aaea0eaa9f5446ce4eaf3da35e335ee1b9f6
+    - ff2901f73d20c2c096b4b2780725b831ef982ec541a9cbdf9a40ae25f2afe48c
+    - 0380345f38eb643f887af9a1c5ec503a3603b73be98084d7f1d0020f6ff9ea75
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 207b758aaaa2647136ebf4e0d50d966663e2b12ffbe636637da2ac38737b27f4
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 2393434
+    warnings: ''
+    pause_after_mm: []

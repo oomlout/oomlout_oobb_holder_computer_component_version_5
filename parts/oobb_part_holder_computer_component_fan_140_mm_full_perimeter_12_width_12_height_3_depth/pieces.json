@@ -1,0 +1,184 @@
+[
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Fan plate",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_1",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_1",
+      "md5": "https://oom.lt/md5/9a1746_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_1"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 2,
+    "role": "countersunk_1",
+    "name": "Countersunk insert 1",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_2",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_2",
+      "md5": "https://oom.lt/md5/9a1746_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_2"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 3,
+    "role": "countersunk_2",
+    "name": "Countersunk insert 2",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_3",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_3",
+      "md5": "https://oom.lt/md5/9a1746_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_3"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 4,
+    "role": "countersunk_3",
+    "name": "Countersunk insert 3",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_4",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_4",
+      "md5": "https://oom.lt/md5/9a1746_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_4"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 5,
+    "role": "countersunk_4",
+    "name": "Countersunk insert 4",
+    "folder": "part_5",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_5",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_5",
+      "md5": "https://oom.lt/md5/9a1746_5",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_5"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 6,
+    "role": "socket_1",
+    "name": "Socket insert 1",
+    "folder": "part_6",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_6",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_6",
+      "md5": "https://oom.lt/md5/9a1746_6",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_6"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 7,
+    "role": "socket_2",
+    "name": "Socket insert 2",
+    "folder": "part_7",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_7",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_7",
+      "md5": "https://oom.lt/md5/9a1746_7",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_7"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 8,
+    "role": "socket_3",
+    "name": "Socket insert 3",
+    "folder": "part_8",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_8",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_8",
+      "md5": "https://oom.lt/md5/9a1746_8",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_8"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 9,
+    "role": "socket_4",
+    "name": "Socket insert 4",
+    "folder": "part_9",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_9",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_9",
+      "md5": "https://oom.lt/md5/9a1746_9",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_9"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 10,
+    "role": "carrier_1",
+    "name": "Rear nut carrier 1",
+    "folder": "part_10",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_10",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_10",
+      "md5": "https://oom.lt/md5/9a1746_10",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_10"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 11,
+    "role": "carrier_2",
+    "name": "Rear nut carrier 2",
+    "folder": "part_11",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_11",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_11",
+      "md5": "https://oom.lt/md5/9a1746_11",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_11"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 12,
+    "role": "carrier_3",
+    "name": "Rear nut carrier 3",
+    "folder": "part_12",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_12",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_12",
+      "md5": "https://oom.lt/md5/9a1746_12",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_12"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth",
+    "index": 13,
+    "role": "carrier_4",
+    "name": "Rear nut carrier 4",
+    "folder": "part_13",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/60g1yq_13",
+      "bip": "https://oom.lt/bip/old_riot_nerve_grant_13",
+      "md5": "https://oom.lt/md5/9a1746_13",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_full_perimeter_12_width_12_height_3_depth_13"
+    }
+  }
+]

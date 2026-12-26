@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth
+index: 3
+role: south_west
+name: South west quadrant
+folder: part_3
+plate: 3
+links:
+  a: https://oom.lt/a/1pgfhv_3
+  bip: https://oom.lt/bip/cloth_address_hammer_nuclear_3
+  md5: https://oom.lt/md5/2bc06d_3
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth_3

@@ -1,6 +1,8 @@
 """Populate parts and run SCAD, SolidCraft and the existing project actions."""
 
 def main(**kwargs):
+    kwargs.setdefault("part_filter", kwargs.get("filter", ""))
+    kwargs["filter"] = kwargs["part_filter"]
     kwargs["run_oomp_populate"] = True
 
     kwargs["run_oomp"] = True
@@ -30,5 +32,8 @@ def main(**kwargs):
     working.run(**kwargs)
 
 if __name__ == '__main__':
-    kwargs = {}
-    main(**kwargs)
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--filter", dest="part_filter", default="")
+    parser.add_argument("--slice", action="store_true", dest="slice_profiles")
+    main(**vars(parser.parse_args()))

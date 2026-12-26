@@ -1,0 +1,122 @@
+project: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 4
+files:
+- file: working.3mf
+  sha256: a1251144d5208f327dac224271f1c579d40e71f554d285c2b437b0def9ef4992
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+    name: ATX and MicroATX skeleton motherboard mounting plate, four piece - North
+      west quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_1/3dpr.stl
+    source_sha256:
+    - 9fd21e96322270dffb8df4681639edc27b1788be033334b74db936ef4def7570
+    objects:
+    - name: North west quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+    name: ATX and MicroATX skeleton motherboard mounting plate, four piece - North
+      east quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_2/3dpr.stl
+    source_sha256:
+    - 8d5fd12410d4d648a9a2faf5e5e174408827dac011cd6abaad3ce5eedf9c9a3b
+    objects:
+    - name: North east quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+    name: ATX and MicroATX skeleton motherboard mounting plate, four piece - South
+      west quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_3/3dpr.stl
+    source_sha256:
+    - a387ac311dd1249f2a6f931387b753d8f1c9ab5141206f3af92893387d9d6115
+    objects:
+    - name: South west quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth
+    name: ATX and MicroATX skeleton motherboard mounting plate, four piece - South
+      east quadrant
+    source_stls:
+    - parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_4/3dpr.stl
+    source_sha256:
+    - b5101bb67b2196cd519c2e80d53f782e707b6bda8f0172322bcc0c482d830d5e
+    objects:
+    - name: South east quadrant
+      filament: 1
+    printed_pieces: 1
+    notes: Print all four quadrants for one mounting plate.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: a1251144d5208f327dac224271f1c579d40e71f554d285c2b437b0def9ef4992
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4072823
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4145513
+    warnings: ''
+    pause_after_mm: []
+  - plate: 3
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4834795
+    warnings: ''
+    pause_after_mm: []
+  - plate: 4
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3904382
+    warnings: ''
+    pause_after_mm: []

@@ -1,0 +1,4187 @@
+assembly_required: true
+bip_39_2_word_array:
+- pepper
+- phone
+bip_39_2_word_no_space: pepperphone
+bip_39_2_word_space: pepper phone
+bip_39_2_word_underscore: pepper_phone
+bip_39_3_word_array:
+- pepper
+- phone
+- suggest
+bip_39_3_word_no_space: pepperphonesuggest
+bip_39_3_word_space: pepper phone suggest
+bip_39_3_word_underscore: pepper_phone_suggest
+bip_39_4_word_array:
+- pepper
+- phone
+- suggest
+- front
+bip_39_4_word_no_space: pepperphonesuggestfront
+bip_39_4_word_space: pepper phone suggest front
+bip_39_4_word_underscore: pepper_phone_suggest_front
+bip_39_full_array:
+- pepper
+- phone
+- suggest
+- front
+- firm
+- panel
+- trade
+- anxiety
+- bench
+- bring
+- hat
+- bacon
+bip_39_full_no_space: pepperphonesuggestfrontfirmpaneltradeanxietybenchbringhatbacon
+bip_39_full_space: pepper phone suggest front firm panel trade anxiety bench bring
+  hat bacon
+bip_39_full_underscore: pepper_phone_suggest_front_firm_panel_trade_anxiety_bench_bring_hat_bacon
+cut_stock: false
+directory: parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+display_name: ATX power supply faceplate with M6 and M3 top rail
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+geometry:
+  bolt_floor_mm: 1.5
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_clearance_mm: 1.5
+  edge_radius_mm: 1.5
+  face_depth_mm: 3.0
+  front_x_mm:
+  - -67.5
+  - -37.5
+  - -7.5
+  - 22.5
+  - 52.5
+  front_z_mm: 93.5
+  height_mm: 101
+  m3_x_mm:
+  - -60.0
+  - -45.0
+  - -30.0
+  - -15.0
+  - 0.0
+  - 15.0
+  - 30.0
+  - 45.0
+  - 60.0
+  mount_pad_radius_mm: 6.0
+  mounts:
+  - label: A
+    x_mm: -69.0
+    z_mm: 80
+  - label: B
+    x_mm: 69.0
+    z_mm: 80
+  - label: C
+    x_mm: -69.0
+    z_mm: 16
+  - label: D
+    x_mm: 45.0
+    z_mm: 6
+  nut_depth_mm: 5.5
+  nut_floor_mm: 2.5
+  pitch_mm: 15
+  psu_height_mm: 86
+  rail_bottom_mm: 87.5
+  rail_depth_mm: 22.5
+  rail_height_mm: 13.5
+  screw_clearance_mm: 4.0
+  slot_width_3dpr_mm: 10.2438
+  stations: 10
+  top_x_mm:
+  - -52.5
+  - -22.5
+  - 7.5
+  - 37.5
+  - 67.5
+  top_y_mm: 15
+  width_mm: 150
+guide:
+  hardware:
+    nut:
+      extension: .glb
+      id: hardware_nut_m6
+      material: steel
+      name: M6 hex nut
+      quantity: 5
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      extension: .glb
+      id: hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length
+      material: steel
+      name: "#6-32 \xD7 6 mm flange"
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+    supply:
+      extension: .stl
+      id: computer_component_power_supply_atx
+      material: black
+      name: ATX power supply
+      quantity: 1
+      repo: oomp_computer_version_5
+  steps:
+  - action: Place the open frame with the long mounting rail above the asymmetric
+      screw pattern.
+    add:
+    - power_supply_face_plate
+    move: {}
+    title: Orient the frame
+  - action: Push each nut along its slot from the rear edge. Seat the flats fully
+      before fitting the frame.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    eye:
+    - 1.15
+    - 1.55
+    - 1.2
+    move:
+      nut_1:
+      - 0
+      - 22
+      - 0
+      nut_2:
+      - 0
+      - 22
+      - 0
+      nut_3:
+      - 0
+      - 22
+      - 0
+      nut_4:
+      - 0
+      - 22
+      - 0
+      nut_5:
+      - 0
+      - 22
+      - 0
+    title: Load the captive nuts
+  - action: Align the four asymmetric holes to the rear panel. Keep the rail clear
+      of the supply housing.
+    add:
+    - supply
+    move:
+      supply:
+      - 0
+      - 50
+      - 0
+    title: Match the power supply
+  - action: 'Fit four #6-32 screws from the outside. The illustrated 6 mm length is
+      an example. Check the permitted engagement for your supply before fitting.'
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    move:
+      screw_1:
+      - 0
+      - -21
+      - 0
+      screw_2:
+      - 0
+      - -21
+      - 0
+      screw_3:
+      - 0
+      - -21
+      - 0
+      screw_4:
+      - 0
+      - -21
+      - 0
+    title: Fit the frame
+  subtitle: Top rail
+  title: ATX power supply plate
+id: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+id_no_class: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+id_no_size: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+id_no_type: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+id_oobb: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+kwargs:
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_clearance_mm: 1.5
+  edge_radius_mm: 1.5
+  face_depth_mm: 3.0
+  filter: ''
+  modes:
+  - 'true'
+  - 3dpr
+  navigation: false
+  oomp_mode: project
+  oomp_run: true
+  overhang: true
+  overwrite: true
+  part_filter: ''
+  power_supply:
+    depth_mm: 140
+    fan_face: rear
+    fan_size_mm: 80
+    height_mm: 86
+    marker_depth_mm: 4
+    marker_diameter_mm: 3.5
+    mounts:
+    - label: A
+      x_from_left_mm: 6
+      z_from_base_mm: 80
+    - label: B
+      x_from_left_mm: 144
+      z_from_base_mm: 80
+    - label: C
+      x_from_left_mm: 6
+      z_from_base_mm: 16
+    - label: D
+      x_from_left_mm: 120
+      z_from_base_mm: 6
+    thread: '#6-32 UNC-2B'
+    width_mm: 150
+  printed_pieces:
+  - index: 1
+    name: Power supply face plate
+    plate: 1
+    role: power_supply_face_plate
+    source: 3dpr
+  resolution: 48
+  screw_clearance_mm: 4.0
+  slice_profiles: true
+  typ: all
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+md5: a2f47363aea5753f39a850150385a608
+md5_10: a2f47363ae
+md5_10_upper: A2F47363AE
+md5_5: a2f47
+md5_5_upper: A2F47
+md5_6: a2f473
+md5_6_alpha: 6cwabs
+md5_6_alpha_legacy: 6cwab
+md5_6_alpha_upper: 6CWABS
+md5_6_upper: A2F473
+mounting_sources:
+  ATX/ATX12V Power Supply Design Guide v1.1, Figure 4, page 23: https://xdevs.com/doc/Standards/ATX/ATX12V_Power_Supply_Design_Guide_Rev1.1.pdf#page=23
+name: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10 Width 1 Height
+  22 5 Depth
+name_no_class: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10
+  Width 1 Height 22 5 Depth
+name_no_size: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10 Width
+  1 Height 22 5 Depth
+name_no_type: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10 Width
+  1 Height 22 5 Depth
+name_proper: ATX power supply faceplate with M6 and M3 top rail
+oobb_details:
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_clearance_mm: 1.5
+  edge_radius_mm: 1.5
+  face_depth_mm: 3.0
+  oobb_type: power_supply_face_plate
+  overhang: true
+  power_supply:
+    depth_mm: 140
+    fan_face: rear
+    fan_size_mm: 80
+    height_mm: 86
+    marker_depth_mm: 4
+    marker_diameter_mm: 3.5
+    mounts:
+    - label: A
+      x_from_left_mm: 6
+      z_from_base_mm: 80
+    - label: B
+      x_from_left_mm: 144
+      z_from_base_mm: 80
+    - label: C
+      x_from_left_mm: 6
+      z_from_base_mm: 16
+    - label: D
+      x_from_left_mm: 120
+      z_from_base_mm: 6
+    thread: '#6-32 UNC-2B'
+    width_mm: 150
+  printed_pieces:
+  - index: 1
+    name: Power supply face plate
+    plate: 1
+    role: power_supply_face_plate
+    source: 3dpr
+  resolution: 48
+  run_scad: true
+  run_solidcraft: false
+  screw_clearance_mm: 4.0
+oobb_name: power_supply_face_plate
+oobb_type: power_supply_face_plate
+oomp_key: oomp_oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+power_supply_oomp_id: computer_component_power_supply_atx
+project_name: C:\gh\oomlout_oobb_holder_computer_component_version_5
+taxonomy_1: oobb
+taxonomy_10: 1_height
+taxonomy_10_capital: 1 Height
+taxonomy_10_first_letter: '1'
+taxonomy_10_first_letter_upper: '1'
+taxonomy_10_length_1: '1'
+taxonomy_10_length_2: '1_'
+taxonomy_10_length_3: 1_h
+taxonomy_10_length_4: 1_he
+taxonomy_10_length_5: 1_hei
+taxonomy_10_upper: 1_HEIGHT
+taxonomy_10_upper_length_1: '1'
+taxonomy_10_upper_length_2: '1_'
+taxonomy_10_upper_length_3: 1_H
+taxonomy_10_upper_length_4: 1_HE
+taxonomy_10_upper_length_5: 1_HEI
+taxonomy_11: 22_5_depth
+taxonomy_11_capital: 22.5 Depth
+taxonomy_11_first_letter: '2'
+taxonomy_11_first_letter_upper: '2'
+taxonomy_11_length_1: '2'
+taxonomy_11_length_2: '22'
+taxonomy_11_length_3: '22_'
+taxonomy_11_length_4: '22_5'
+taxonomy_11_length_5: '22_5_'
+taxonomy_11_upper: 22_5_DEPTH
+taxonomy_11_upper_length_1: '2'
+taxonomy_11_upper_length_2: '22'
+taxonomy_11_upper_length_3: '22_'
+taxonomy_11_upper_length_4: '22_5'
+taxonomy_11_upper_length_5: '22_5_'
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: holder
+taxonomy_3_capital: Holder
+taxonomy_3_first_letter: h
+taxonomy_3_first_letter_upper: H
+taxonomy_3_length_1: h
+taxonomy_3_length_2: ho
+taxonomy_3_length_3: hol
+taxonomy_3_length_4: hold
+taxonomy_3_length_5: holde
+taxonomy_3_upper: HOLDER
+taxonomy_3_upper_length_1: H
+taxonomy_3_upper_length_2: HO
+taxonomy_3_upper_length_3: HOL
+taxonomy_3_upper_length_4: HOLD
+taxonomy_3_upper_length_5: HOLDE
+taxonomy_4: computer
+taxonomy_4_capital: Computer
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: com
+taxonomy_4_length_4: comp
+taxonomy_4_length_5: compu
+taxonomy_4_upper: COMPUTER
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: COM
+taxonomy_4_upper_length_4: COMP
+taxonomy_4_upper_length_5: COMPU
+taxonomy_5: component
+taxonomy_5_capital: Component
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: co
+taxonomy_5_length_3: com
+taxonomy_5_length_4: comp
+taxonomy_5_length_5: compo
+taxonomy_5_upper: COMPONENT
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CO
+taxonomy_5_upper_length_3: COM
+taxonomy_5_upper_length_4: COMP
+taxonomy_5_upper_length_5: COMPO
+taxonomy_6: power_supply
+taxonomy_6_capital: Power Supply
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: po
+taxonomy_6_length_3: pow
+taxonomy_6_length_4: powe
+taxonomy_6_length_5: power
+taxonomy_6_upper: POWER_SUPPLY
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PO
+taxonomy_6_upper_length_3: POW
+taxonomy_6_upper_length_4: POWE
+taxonomy_6_upper_length_5: POWER
+taxonomy_7: atx
+taxonomy_7_capital: Atx
+taxonomy_7_first_letter: a
+taxonomy_7_first_letter_upper: A
+taxonomy_7_length_1: a
+taxonomy_7_length_2: at
+taxonomy_7_length_3: atx
+taxonomy_7_length_4: atx
+taxonomy_7_length_5: atx
+taxonomy_7_upper: ATX
+taxonomy_7_upper_length_1: A
+taxonomy_7_upper_length_2: AT
+taxonomy_7_upper_length_3: ATX
+taxonomy_7_upper_length_4: ATX
+taxonomy_7_upper_length_5: ATX
+taxonomy_8: face_plate
+taxonomy_8_capital: Face Plate
+taxonomy_8_first_letter: f
+taxonomy_8_first_letter_upper: F
+taxonomy_8_length_1: f
+taxonomy_8_length_2: fa
+taxonomy_8_length_3: fac
+taxonomy_8_length_4: face
+taxonomy_8_length_5: face_
+taxonomy_8_upper: FACE_PLATE
+taxonomy_8_upper_length_1: F
+taxonomy_8_upper_length_2: FA
+taxonomy_8_upper_length_3: FAC
+taxonomy_8_upper_length_4: FACE
+taxonomy_8_upper_length_5: FACE_
+taxonomy_9: 10_width
+taxonomy_9_capital: 10 Width
+taxonomy_9_first_letter: '1'
+taxonomy_9_first_letter_upper: '1'
+taxonomy_9_length_1: '1'
+taxonomy_9_length_2: '10'
+taxonomy_9_length_3: '10_'
+taxonomy_9_length_4: 10_w
+taxonomy_9_length_5: 10_wi
+taxonomy_9_upper: 10_WIDTH
+taxonomy_9_upper_length_1: '1'
+taxonomy_9_upper_length_2: '10'
+taxonomy_9_upper_length_3: '10_'
+taxonomy_9_upper_length_4: 10_W
+taxonomy_9_upper_length_5: 10_WI
+thing:
+  assembly_required: true
+  bip_39_2_word_array:
+  - pepper
+  - phone
+  bip_39_2_word_no_space: pepperphone
+  bip_39_2_word_space: pepper phone
+  bip_39_2_word_underscore: pepper_phone
+  bip_39_3_word_array:
+  - pepper
+  - phone
+  - suggest
+  bip_39_3_word_no_space: pepperphonesuggest
+  bip_39_3_word_space: pepper phone suggest
+  bip_39_3_word_underscore: pepper_phone_suggest
+  bip_39_4_word_array:
+  - pepper
+  - phone
+  - suggest
+  - front
+  bip_39_4_word_no_space: pepperphonesuggestfront
+  bip_39_4_word_space: pepper phone suggest front
+  bip_39_4_word_underscore: pepper_phone_suggest_front
+  bip_39_full_array:
+  - pepper
+  - phone
+  - suggest
+  - front
+  - firm
+  - panel
+  - trade
+  - anxiety
+  - bench
+  - bring
+  - hat
+  - bacon
+  bip_39_full_no_space: pepperphonesuggestfrontfirmpaneltradeanxietybenchbringhatbacon
+  bip_39_full_space: pepper phone suggest front firm panel trade anxiety bench bring
+    hat bacon
+  bip_39_full_underscore: pepper_phone_suggest_front_firm_panel_trade_anxiety_bench_bring_hat_bacon
+  classification: oobb
+  color: ''
+  components:
+  - inclusion: 'true'
+    objects: &id001
+    - objects:
+      - - objects:
+          - module: oobb_rounded_rectangle_edges
+            module_kwargs:
+              radius: 7.0
+              radius_bottom: 1.5
+              radius_top: 1.5
+              size:
+              - 150
+              - 101
+              - 22.5
+            pos:
+            - 0
+            - 0
+            - 0
+            shape: raw_scad
+            source: "module oobb_rounded_rectangle_edges(size, radius, radius_top,\
+              \ radius_bottom) {\n      rt=radius_top; rb=radius_bottom; depth=size[2];\
+              \ n=16;\n      lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+              \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+              \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+              \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+              \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+              \    }"
+            type: positive
+          pos:
+          - 0
+          - 0
+          - 50.5
+          rot:
+          - -90
+          - 0
+          - 0
+          type: rotation
+          typetype: p
+      - - - pos:
+            - -75.1
+            - 3.0
+            - -0.1
+            shape: cube
+            size:
+            - 150.2
+            - 19.6
+            - 87.6
+            type: negative
+      - - pos:
+          - 0
+          - -0.1
+          - 43.0
+          r: 7.0
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle
+          size:
+          - 138.0
+          - 74.0
+          - 3.2
+          type: negative
+      - - inset: 0.3915785766601547
+          pos:
+          - 0
+          - 0
+          - 43.0
+          r: 8.5
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 141.0
+          - 77.0
+          - 0.012832707939284427
+          type: negative
+      - - inset: 0.3848785586474075
+          pos:
+          - 0
+          - 0.012832707939284427
+          - 43.0
+          r: 8.304210711669922
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 140.60842142333985
+          - 76.60842142333985
+          - 0.038278552627113105
+          type: negative
+      - - inset: 0.3715931617877073
+          pos:
+          - 0
+          - 0.05111126056639753
+          - 43.0
+          r: 8.111771432346218
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 140.22354286469243
+          - 76.22354286469243
+          - 0.06306944066667236
+          type: negative
+      - - inset: 0.3519497029047305
+          pos:
+          - 0
+          - 0.11418070123306989
+          - 43.0
+          r: 7.925974851452366
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 139.85194970290473
+          - 75.85194970290473
+          - 0.08678119309027205
+          type: negative
+      - - inset: 0.32628428702616197
+          pos:
+          - 0
+          - 0.20096189432334194
+          - 43.0
+          r: 7.75
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 139.5
+          - 75.5
+          - 0.10900809523980531
+          type: negative
+      - - inset: 0.29503605653348075
+          pos:
+          - 0
+          - 0.30996998956314725
+          - 43.0
+          r: 7.586857856486919
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 139.17371571297383
+          - 75.17371571297384
+          - 0.1293698386570314
+          type: negative
+      - - inset: 0.2587396773140628
+          pos:
+          - 0
+          - 0.43933982822017864
+          - 43.0
+          r: 7.439339828220179
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 138.87867965644037
+          - 74.87867965644035
+          - 0.14751802826674038
+          type: negative
+      - - inset: 0.2180161904796103
+          pos:
+          - 0
+          - 0.586857856486919
+          - 43.0
+          r: 7.309969989563148
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 138.6199399791263
+          - 74.6199399791263
+          - 0.16314214351308076
+          type: negative
+      - - inset: 0.17356238618054443
+          pos:
+          - 0
+          - 0.7499999999999998
+          - 43.0
+          r: 7.200961894323342
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 138.40192378864668
+          - 74.40192378864668
+          - 0.17597485145236547
+          type: negative
+      - - inset: 0.12613888133334472
+          pos:
+          - 0
+          - 0.9259748514523652
+          - 43.0
+          r: 7.11418070123307
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 138.22836140246613
+          - 74.22836140246613
+          - 0.18579658089385365
+          type: negative
+      - - inset: 0.07655710525422621
+          pos:
+          - 0
+          - 1.111771432346219
+          - 43.0
+          r: 7.0511112605663975
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 138.1022225211328
+          - 74.1022225211328
+          - 0.19243927932370353
+          type: negative
+      - - inset: 0.025665415878568854
+          pos:
+          - 0
+          - 1.3042107116699224
+          - 43.0
+          r: 7.0128327079392845
+          rot:
+          - -90
+          - 0
+          - 0
+          shape: rounded_rectangle_extra
+          size:
+          - 138.02566541587856
+          - 74.02566541587856
+          - 0.19578928833007736
+          type: negative
+      pos:
+      - 0
+      - 0
+      - 0
+      rot:
+      - 0
+      - 0
+      - 0
+      type: rotation
+      typetype: p
+    - - objects:
+        - module: oobb_rounded_rectangle_edges
+          module_kwargs:
+            radius: 6.0
+            radius_bottom: 1.5
+            radius_top: 0
+            size:
+            - 12.0
+            - 12.0
+            - 3.0
+          pos:
+          - 0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+            \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n   \
+            \   lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+            \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+            \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+            \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+            \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+            \    }"
+          type: positive
+        pos:
+        - -69.0
+        - 0
+        - 80
+        rot:
+        - -90
+        - 0
+        - 0
+        type: rotation
+        typetype: p
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos:
+        - -69.0
+        - -0.1
+        - 80
+        r: 2.0
+        radius: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos:
+        - -69.0
+        - -0.1
+        - 80
+        r: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos:
+        - -69.0
+        - -0.1
+        - 80
+        r: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - module: oobb_rounded_rectangle_edges
+          module_kwargs:
+            radius: 6.0
+            radius_bottom: 1.5
+            radius_top: 0
+            size:
+            - 12.0
+            - 12.0
+            - 3.0
+          pos:
+          - 0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+            \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n   \
+            \   lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+            \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+            \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+            \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+            \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+            \    }"
+          type: positive
+        pos:
+        - 69.0
+        - 0
+        - 80
+        rot:
+        - -90
+        - 0
+        - 0
+        type: rotation
+        typetype: p
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos:
+        - 69.0
+        - -0.1
+        - 80
+        r: 2.0
+        radius: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos:
+        - 69.0
+        - -0.1
+        - 80
+        r: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos:
+        - 69.0
+        - -0.1
+        - 80
+        r: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - module: oobb_rounded_rectangle_edges
+          module_kwargs:
+            radius: 6.0
+            radius_bottom: 1.5
+            radius_top: 0
+            size:
+            - 12.0
+            - 12.0
+            - 3.0
+          pos:
+          - 0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+            \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n   \
+            \   lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+            \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+            \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+            \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+            \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+            \    }"
+          type: positive
+        pos:
+        - -69.0
+        - 0
+        - 16
+        rot:
+        - -90
+        - 0
+        - 0
+        type: rotation
+        typetype: p
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos:
+        - -69.0
+        - -0.1
+        - 16
+        r: 2.0
+        radius: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos:
+        - -69.0
+        - -0.1
+        - 16
+        r: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos:
+        - -69.0
+        - -0.1
+        - 16
+        r: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - module: oobb_rounded_rectangle_edges
+          module_kwargs:
+            radius: 6.0
+            radius_bottom: 1.5
+            radius_top: 0
+            size:
+            - 12.0
+            - 12.0
+            - 3.0
+          pos:
+          - 0
+          - 0
+          - 0
+          shape: raw_scad
+          source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+            \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n   \
+            \   lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+            \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+            \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+            \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+            \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+            \    }"
+          type: positive
+        pos:
+        - 45.0
+        - 0
+        - 6
+        rot:
+        - -90
+        - 0
+        - 0
+        type: rotation
+        typetype: p
+    - - depth: 3.2
+        h: 3.2
+        inclusion: laser
+        pos:
+        - 45.0
+        - -0.1
+        - 6
+        r: 2.0
+        radius: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 3.2
+        h: 3.2
+        inclusion: 3dpr
+        pos:
+        - 45.0
+        - -0.1
+        - 6
+        r: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 3.2
+        h: 3.2
+        inclusion: 'true'
+        pos:
+        - 45.0
+        - -0.1
+        - 6
+        r: 2.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - -67.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - -67.5
+        - -0.1
+        - 93.5
+        r: 3.25
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - -67.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - -37.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - -37.5
+        - -0.1
+        - 93.5
+        r: 3.25
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - -37.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - -7.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - -7.5
+        - -0.1
+        - 93.5
+        r: 3.25
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - -7.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - 22.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - 22.5
+        - -0.1
+        - 93.5
+        r: 3.25
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - 22.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - 52.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - 52.5
+        - -0.1
+        - 93.5
+        r: 3.25
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - 52.5
+        - -0.1
+        - 93.5
+        r: 3.0
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 13.7
+        h: 13.7
+        inclusion: laser
+        pos:
+        - -52.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 3dpr
+        pos:
+        - -52.5
+        - 15
+        - 87.4
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 'true'
+        pos:
+        - -52.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - - - clearance: side
+              depth: 5.5
+              inclusion: laser
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - -5.1218907443321156
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 10.243781488664231
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.914249999999999
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 'true'
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        pos:
+        - -52.5
+        - 15
+        - 90.0
+        rot:
+        - 0
+        - 0
+        - 90
+        type: rotation
+        typetype: n
+    - - depth: 13.7
+        h: 13.7
+        inclusion: laser
+        pos:
+        - -22.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 3dpr
+        pos:
+        - -22.5
+        - 15
+        - 87.4
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 'true'
+        pos:
+        - -22.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - - - clearance: side
+              depth: 5.5
+              inclusion: laser
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - -5.1218907443321156
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 10.243781488664231
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.914249999999999
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 'true'
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        pos:
+        - -22.5
+        - 15
+        - 90.0
+        rot:
+        - 0
+        - 0
+        - 90
+        type: rotation
+        typetype: n
+    - - depth: 13.7
+        h: 13.7
+        inclusion: laser
+        pos:
+        - 7.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 3dpr
+        pos:
+        - 7.5
+        - 15
+        - 87.4
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 'true'
+        pos:
+        - 7.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - - - clearance: side
+              depth: 5.5
+              inclusion: laser
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - -5.1218907443321156
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 10.243781488664231
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.914249999999999
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 'true'
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        pos:
+        - 7.5
+        - 15
+        - 90.0
+        rot:
+        - 0
+        - 0
+        - 90
+        type: rotation
+        typetype: n
+    - - depth: 13.7
+        h: 13.7
+        inclusion: laser
+        pos:
+        - 37.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 3dpr
+        pos:
+        - 37.5
+        - 15
+        - 87.4
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 'true'
+        pos:
+        - 37.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - - - clearance: side
+              depth: 5.5
+              inclusion: laser
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - -5.1218907443321156
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 10.243781488664231
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.914249999999999
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 'true'
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        pos:
+        - 37.5
+        - 15
+        - 90.0
+        rot:
+        - 0
+        - 0
+        - 90
+        type: rotation
+        typetype: n
+    - - depth: 13.7
+        h: 13.7
+        inclusion: laser
+        pos:
+        - 67.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 3dpr
+        pos:
+        - 67.5
+        - 15
+        - 87.4
+        r: 3.25
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 13.7
+        h: 13.7
+        inclusion: 'true'
+        pos:
+        - 67.5
+        - 15
+        - 87.4
+        r: 3.0
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - objects:
+        - - - clearance: side
+              depth: 5.5
+              inclusion: laser
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: laser
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 3dpr
+              pos:
+              - 0
+              - -5.1218907443321156
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 10.243781488664231
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 3dpr
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.914249999999999
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - clearance: side
+              depth: 5.5
+              inclusion: 'true'
+              pos:
+              - 0
+              - -4.996966579836211
+              - 0
+              shape: cube
+              sides: 6
+              size:
+              - 7.6
+              - 9.993933159672421
+              - 5.5
+              type: positive
+        - clearance: side
+          depth: 5.5
+          height: 5.5
+          inclusion: 'true'
+          pos:
+          - 0
+          - 0
+          - 0
+          r: 5.77
+          shape: polyg
+          sides: 6
+          type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - -0.3
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - -0.6
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        - - - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -5.0
+                    - 5.5
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 10
+                    - 0.3
+                    type: positive
+            - - - - clearance: side
+                    depth: 5.5
+                    inclusion: 3dpr
+                    pos:
+                    - -2.875
+                    - -2.875
+                    - 5.8
+                    rotX: 0
+                    rotY: 0
+                    rotZ: 0
+                    shape: cube
+                    size:
+                    - 5.75
+                    - 5.75
+                    - 0.3
+                    type: positive
+        pos:
+        - 67.5
+        - 15
+        - 90.0
+        rot:
+        - 0
+        - 0
+        - 90
+        type: rotation
+        typetype: n
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - -60.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - -60.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - -60.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - -45.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - -45.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - -45.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - -30.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - -30.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - -30.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - -15.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - -15.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - -15.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - 0.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - 0.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - 0.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - 15.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - 15.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - 15.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - 30.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - 30.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - 30.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - 45.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - 45.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - 45.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: laser
+        pos:
+        - 60.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 3dpr
+        pos:
+        - 60.0
+        - -0.1
+        - 93.5
+        r: 1.8
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 22.700000000000003
+        h: 22.700000000000003
+        inclusion: 'true'
+        pos:
+        - 60.0
+        - -0.1
+        - 93.5
+        r: 1.5
+        rot:
+        - -90
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - -60.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - -60.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - -60.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - -45.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - -45.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - -45.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - -30.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - -30.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - -30.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - -15.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - -15.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - -15.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - 0.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - 0.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - 0.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - 15.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - 15.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - 15.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - 30.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - 30.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - 30.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - 45.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - 45.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - 45.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    - - depth: 12.1
+        h: 12.1
+        inclusion: laser
+        pos:
+        - 60.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 3dpr
+        pos:
+        - 60.0
+        - 15
+        - 89.0
+        r: 1.8
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+      - depth: 12.1
+        h: 12.1
+        inclusion: 'true'
+        pos:
+        - 60.0
+        - 15
+        - 89.0
+        r: 1.5
+        rot:
+        - 0
+        - 0
+        - 0
+        shape: cylinder
+        type: negative
+    pos:
+    - 0
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+    typetype: p
+  - inclusion: laser
+    objects: *id001
+    pos:
+    - 0
+    - 0
+    - 0
+    rot:
+    - 0
+    - 0
+    - 0
+    type: rotation
+    typetype: p
+  - inclusion: 3dpr
+    objects: *id001
+    pos:
+    - 0
+    - 50.5
+    - 0
+    rot:
+    - 90
+    - 0
+    - 0
+    type: rotation
+    typetype: p
+  components_objects: []
+  components_string: []
+  cut_stock: false
+  description: default power supply face plate 0x0x0
+  description_extra: ''
+  description_main: ''
+  directory: parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  display_name: ATX power supply faceplate with M6 and M3 top rail
+  evidence: Existing computer component CAD recipe and mounting data. Physical fit
+    unverified.
+  geometry:
+    bolt_floor_mm: 1.5
+    border_mm: 6.0
+    corner_radius_mm: 7.0
+    edge_clearance_mm: 1.5
+    edge_radius_mm: 1.5
+    face_depth_mm: 3.0
+    front_x_mm:
+    - -67.5
+    - -37.5
+    - -7.5
+    - 22.5
+    - 52.5
+    front_z_mm: 93.5
+    height_mm: 101
+    m3_x_mm:
+    - -60.0
+    - -45.0
+    - -30.0
+    - -15.0
+    - 0.0
+    - 15.0
+    - 30.0
+    - 45.0
+    - 60.0
+    mount_pad_radius_mm: 6.0
+    mounts:
+    - label: A
+      x_mm: -69.0
+      z_mm: 80
+    - label: B
+      x_mm: 69.0
+      z_mm: 80
+    - label: C
+      x_mm: -69.0
+      z_mm: 16
+    - label: D
+      x_mm: 45.0
+      z_mm: 6
+    nut_depth_mm: 5.5
+    nut_floor_mm: 2.5
+    pitch_mm: 15
+    psu_height_mm: 86
+    rail_bottom_mm: 87.5
+    rail_depth_mm: 22.5
+    rail_height_mm: 13.5
+    screw_clearance_mm: 4.0
+    slot_width_3dpr_mm: 10.2438
+    stations: 10
+    top_x_mm:
+    - -52.5
+    - -22.5
+    - 7.5
+    - 37.5
+    - 67.5
+    top_y_mm: 15
+    width_mm: 150
+  guide:
+    hardware:
+      nut:
+        extension: .glb
+        id: hardware_nut_m6
+        material: steel
+        name: M6 hex nut
+        quantity: 5
+        repo: oomp_hardware_bolt_version_5
+      screw:
+        extension: .glb
+        id: hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length
+        material: steel
+        name: "#6-32 \xD7 6 mm flange"
+        quantity: 4
+        repo: oomp_hardware_screw_version_5
+      supply:
+        extension: .stl
+        id: computer_component_power_supply_atx
+        material: black
+        name: ATX power supply
+        quantity: 1
+        repo: oomp_computer_version_5
+    steps:
+    - action: Place the open frame with the long mounting rail above the asymmetric
+        screw pattern.
+      add:
+      - power_supply_face_plate
+      move: {}
+      title: Orient the frame
+    - action: Push each nut along its slot from the rear edge. Seat the flats fully
+        before fitting the frame.
+      add:
+      - nut_1
+      - nut_2
+      - nut_3
+      - nut_4
+      - nut_5
+      eye:
+      - 1.15
+      - 1.55
+      - 1.2
+      move:
+        nut_1:
+        - 0
+        - 22
+        - 0
+        nut_2:
+        - 0
+        - 22
+        - 0
+        nut_3:
+        - 0
+        - 22
+        - 0
+        nut_4:
+        - 0
+        - 22
+        - 0
+        nut_5:
+        - 0
+        - 22
+        - 0
+      title: Load the captive nuts
+    - action: Align the four asymmetric holes to the rear panel. Keep the rail clear
+        of the supply housing.
+      add:
+      - supply
+      move:
+        supply:
+        - 0
+        - 50
+        - 0
+      title: Match the power supply
+    - action: 'Fit four #6-32 screws from the outside. The illustrated 6 mm length
+        is an example. Check the permitted engagement for your supply before fitting.'
+      add:
+      - screw_1
+      - screw_2
+      - screw_3
+      - screw_4
+      move:
+        screw_1:
+        - 0
+        - -21
+        - 0
+        screw_2:
+        - 0
+        - -21
+        - 0
+        screw_3:
+        - 0
+        - -21
+        - 0
+        screw_4:
+        - 0
+        - -21
+        - 0
+      title: Fit the frame
+    subtitle: Top rail
+    title: ATX power supply plate
+  id: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  id_no_class: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  id_no_size: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  id_no_type: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  kwargs:
+    border_mm: 6.0
+    corner_radius_mm: 7.0
+    edge_clearance_mm: 1.5
+    edge_radius_mm: 1.5
+    face_depth_mm: 3.0
+    filter: ''
+    modes:
+    - 'true'
+    - 3dpr
+    navigation: false
+    oomp_mode: project
+    oomp_run: true
+    overhang: true
+    overwrite: true
+    part_filter: ''
+    power_supply:
+      depth_mm: 140
+      fan_face: rear
+      fan_size_mm: 80
+      height_mm: 86
+      marker_depth_mm: 4
+      marker_diameter_mm: 3.5
+      mounts:
+      - label: A
+        x_from_left_mm: 6
+        z_from_base_mm: 80
+      - label: B
+        x_from_left_mm: 144
+        z_from_base_mm: 80
+      - label: C
+        x_from_left_mm: 6
+        z_from_base_mm: 16
+      - label: D
+        x_from_left_mm: 120
+        z_from_base_mm: 6
+      thread: '#6-32 UNC-2B'
+      width_mm: 150
+    printed_pieces:
+    - index: 1
+      name: Power supply face plate
+      plate: 1
+      role: power_supply_face_plate
+      source: 3dpr
+    resolution: 48
+    save_type: none
+    screw_clearance_mm: 4.0
+    slice_profiles: true
+    typ: all
+  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  manufacturer: ''
+  md5: a2f47363aea5753f39a850150385a608
+  md5_10: a2f47363ae
+  md5_10_upper: A2F47363AE
+  md5_5: a2f47
+  md5_5_upper: A2F47
+  md5_6: a2f473
+  md5_6_alpha: 6cwabs
+  md5_6_alpha_legacy: 6cwab
+  md5_6_alpha_upper: 6CWABS
+  md5_6_upper: A2F473
+  mounting_sources:
+    ATX/ATX12V Power Supply Design Guide v1.1, Figure 4, page 23: https://xdevs.com/doc/Standards/ATX/ATX12V_Power_Supply_Design_Guide_Rev1.1.pdf#page=23
+  name: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10 Width 1
+    Height 22 5 Depth
+  name_no_class: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10
+    Width 1 Height 22 5 Depth
+  name_no_size: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10
+    Width 1 Height 22 5 Depth
+  name_no_type: Oobb Part Holder Computer Component Power Supply Atx Face Plate 10
+    Width 1 Height 22 5 Depth
+  name_proper: ATX power supply faceplate with M6 and M3 top rail
+  name_short: Default Power Supply Face Plate
+  name_text: Oobb Part Default Power Supply Face Plate
+  oobb_details:
+    border_mm: 6.0
+    corner_radius_mm: 7.0
+    edge_clearance_mm: 1.5
+    edge_radius_mm: 1.5
+    face_depth_mm: 3.0
+    oobb_type: power_supply_face_plate
+    overhang: true
+    power_supply:
+      depth_mm: 140
+      fan_face: rear
+      fan_size_mm: 80
+      height_mm: 86
+      marker_depth_mm: 4
+      marker_diameter_mm: 3.5
+      mounts:
+      - label: A
+        x_from_left_mm: 6
+        z_from_base_mm: 80
+      - label: B
+        x_from_left_mm: 144
+        z_from_base_mm: 80
+      - label: C
+        x_from_left_mm: 6
+        z_from_base_mm: 16
+      - label: D
+        x_from_left_mm: 120
+        z_from_base_mm: 6
+      thread: '#6-32 UNC-2B'
+      width_mm: 150
+    printed_pieces:
+    - index: 1
+      name: Power supply face plate
+      plate: 1
+      role: power_supply_face_plate
+      source: 3dpr
+    resolution: 48
+    run_scad: true
+    run_solidcraft: false
+    screw_clearance_mm: 4.0
+  oobb_name: power_supply_face_plate
+  oobb_type: power_supply_face_plate
+  oomp_key: oomp_oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+  part_number: ''
+  power_supply_oomp_id: computer_component_power_supply_atx
+  short_name: ''
+  size: default_power_supply_face_plate
+  taxonomy_1: oobb
+  taxonomy_10: 1_height
+  taxonomy_10_capital: 1 Height
+  taxonomy_10_first_letter: '1'
+  taxonomy_10_first_letter_upper: '1'
+  taxonomy_10_length_1: '1'
+  taxonomy_10_length_2: '1_'
+  taxonomy_10_length_3: 1_h
+  taxonomy_10_length_4: 1_he
+  taxonomy_10_length_5: 1_hei
+  taxonomy_10_upper: 1_HEIGHT
+  taxonomy_10_upper_length_1: '1'
+  taxonomy_10_upper_length_2: '1_'
+  taxonomy_10_upper_length_3: 1_H
+  taxonomy_10_upper_length_4: 1_HE
+  taxonomy_10_upper_length_5: 1_HEI
+  taxonomy_11: 22_5_depth
+  taxonomy_11_capital: 22.5 Depth
+  taxonomy_11_first_letter: '2'
+  taxonomy_11_first_letter_upper: '2'
+  taxonomy_11_length_1: '2'
+  taxonomy_11_length_2: '22'
+  taxonomy_11_length_3: '22_'
+  taxonomy_11_length_4: '22_5'
+  taxonomy_11_length_5: '22_5_'
+  taxonomy_11_upper: 22_5_DEPTH
+  taxonomy_11_upper_length_1: '2'
+  taxonomy_11_upper_length_2: '22'
+  taxonomy_11_upper_length_3: '22_'
+  taxonomy_11_upper_length_4: '22_5'
+  taxonomy_11_upper_length_5: '22_5_'
+  taxonomy_12: ''
+  taxonomy_13: ''
+  taxonomy_14: ''
+  taxonomy_15: ''
+  taxonomy_1_capital: Oobb
+  taxonomy_1_first_letter: o
+  taxonomy_1_first_letter_upper: O
+  taxonomy_1_length_1: o
+  taxonomy_1_length_2: oo
+  taxonomy_1_length_3: oob
+  taxonomy_1_length_4: oobb
+  taxonomy_1_length_5: oobb
+  taxonomy_1_upper: OOBB
+  taxonomy_1_upper_length_1: O
+  taxonomy_1_upper_length_2: OO
+  taxonomy_1_upper_length_3: OOB
+  taxonomy_1_upper_length_4: OOBB
+  taxonomy_1_upper_length_5: OOBB
+  taxonomy_2: part
+  taxonomy_2_capital: Part
+  taxonomy_2_first_letter: p
+  taxonomy_2_first_letter_upper: P
+  taxonomy_2_length_1: p
+  taxonomy_2_length_2: pa
+  taxonomy_2_length_3: par
+  taxonomy_2_length_4: part
+  taxonomy_2_length_5: part
+  taxonomy_2_upper: PART
+  taxonomy_2_upper_length_1: P
+  taxonomy_2_upper_length_2: PA
+  taxonomy_2_upper_length_3: PAR
+  taxonomy_2_upper_length_4: PART
+  taxonomy_2_upper_length_5: PART
+  taxonomy_3: holder
+  taxonomy_3_capital: Holder
+  taxonomy_3_first_letter: h
+  taxonomy_3_first_letter_upper: H
+  taxonomy_3_length_1: h
+  taxonomy_3_length_2: ho
+  taxonomy_3_length_3: hol
+  taxonomy_3_length_4: hold
+  taxonomy_3_length_5: holde
+  taxonomy_3_upper: HOLDER
+  taxonomy_3_upper_length_1: H
+  taxonomy_3_upper_length_2: HO
+  taxonomy_3_upper_length_3: HOL
+  taxonomy_3_upper_length_4: HOLD
+  taxonomy_3_upper_length_5: HOLDE
+  taxonomy_4: computer
+  taxonomy_4_capital: Computer
+  taxonomy_4_first_letter: c
+  taxonomy_4_first_letter_upper: C
+  taxonomy_4_length_1: c
+  taxonomy_4_length_2: co
+  taxonomy_4_length_3: com
+  taxonomy_4_length_4: comp
+  taxonomy_4_length_5: compu
+  taxonomy_4_upper: COMPUTER
+  taxonomy_4_upper_length_1: C
+  taxonomy_4_upper_length_2: CO
+  taxonomy_4_upper_length_3: COM
+  taxonomy_4_upper_length_4: COMP
+  taxonomy_4_upper_length_5: COMPU
+  taxonomy_5: component
+  taxonomy_5_capital: Component
+  taxonomy_5_first_letter: c
+  taxonomy_5_first_letter_upper: C
+  taxonomy_5_length_1: c
+  taxonomy_5_length_2: co
+  taxonomy_5_length_3: com
+  taxonomy_5_length_4: comp
+  taxonomy_5_length_5: compo
+  taxonomy_5_upper: COMPONENT
+  taxonomy_5_upper_length_1: C
+  taxonomy_5_upper_length_2: CO
+  taxonomy_5_upper_length_3: COM
+  taxonomy_5_upper_length_4: COMP
+  taxonomy_5_upper_length_5: COMPO
+  taxonomy_6: power_supply
+  taxonomy_6_capital: Power Supply
+  taxonomy_6_first_letter: p
+  taxonomy_6_first_letter_upper: P
+  taxonomy_6_length_1: p
+  taxonomy_6_length_2: po
+  taxonomy_6_length_3: pow
+  taxonomy_6_length_4: powe
+  taxonomy_6_length_5: power
+  taxonomy_6_upper: POWER_SUPPLY
+  taxonomy_6_upper_length_1: P
+  taxonomy_6_upper_length_2: PO
+  taxonomy_6_upper_length_3: POW
+  taxonomy_6_upper_length_4: POWE
+  taxonomy_6_upper_length_5: POWER
+  taxonomy_7: atx
+  taxonomy_7_capital: Atx
+  taxonomy_7_first_letter: a
+  taxonomy_7_first_letter_upper: A
+  taxonomy_7_length_1: a
+  taxonomy_7_length_2: at
+  taxonomy_7_length_3: atx
+  taxonomy_7_length_4: atx
+  taxonomy_7_length_5: atx
+  taxonomy_7_upper: ATX
+  taxonomy_7_upper_length_1: A
+  taxonomy_7_upper_length_2: AT
+  taxonomy_7_upper_length_3: ATX
+  taxonomy_7_upper_length_4: ATX
+  taxonomy_7_upper_length_5: ATX
+  taxonomy_8: face_plate
+  taxonomy_8_capital: Face Plate
+  taxonomy_8_first_letter: f
+  taxonomy_8_first_letter_upper: F
+  taxonomy_8_length_1: f
+  taxonomy_8_length_2: fa
+  taxonomy_8_length_3: fac
+  taxonomy_8_length_4: face
+  taxonomy_8_length_5: face_
+  taxonomy_8_upper: FACE_PLATE
+  taxonomy_8_upper_length_1: F
+  taxonomy_8_upper_length_2: FA
+  taxonomy_8_upper_length_3: FAC
+  taxonomy_8_upper_length_4: FACE
+  taxonomy_8_upper_length_5: FACE_
+  taxonomy_9: 10_width
+  taxonomy_9_capital: 10 Width
+  taxonomy_9_first_letter: '1'
+  taxonomy_9_first_letter_upper: '1'
+  taxonomy_9_length_1: '1'
+  taxonomy_9_length_2: '10'
+  taxonomy_9_length_3: '10_'
+  taxonomy_9_length_4: 10_w
+  taxonomy_9_length_5: 10_wi
+  taxonomy_9_upper: 10_WIDTH
+  taxonomy_9_upper_length_1: '1'
+  taxonomy_9_upper_length_2: '10'
+  taxonomy_9_upper_length_3: '10_'
+  taxonomy_9_upper_length_4: 10_W
+  taxonomy_9_upper_length_5: 10_WI
+  type: part

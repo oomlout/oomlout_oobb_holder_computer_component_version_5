@@ -1,3 +1,4 @@
+assembly_required: true
 bip_39_2_word_array:
 - jungle
 - hair
@@ -11,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: junglehairstool
 bip_39_3_word_space: jungle hair stool
 bip_39_3_word_underscore: jungle_hair_stool
+bip_39_4_word_array:
+- jungle
+- hair
+- stool
+- march
+bip_39_4_word_no_space: junglehairstoolmarch
+bip_39_4_word_space: jungle hair stool march
+bip_39_4_word_underscore: jungle_hair_stool_march
 bip_39_full_array:
 - jungle
 - hair
@@ -28,8 +37,10 @@ bip_39_full_no_space: junglehairstoolmarchlavamediatoddleroffenginetrustinnerfol
 bip_39_full_space: jungle hair stool march lava media toddler off engine trust inner
   follow
 bip_39_full_underscore: jungle_hair_stool_march_lava_media_toddler_off_engine_trust_inner_follow
+cut_stock: false
 directory: parts/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
 display_name: MicroATX full-height expansion card adapter, 4 slots
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 geometry:
   ear_front_mm: 122.12
   foot:
@@ -109,6 +120,53 @@ geometry:
   - 140.5
   - 113.52
   - 119.52
+guide:
+  hardware:
+    nut:
+      extension: .glb
+      id: hardware_nut_m3
+      material: steel
+      name: M3 hex nut
+      quantity: 4
+      repo: oomp_hardware_bolt_version_5
+  steps:
+  - action: Lay the carrier with the top screw rail accessible and identify the four
+      lower bracket slots.
+    add:
+    - expansion_card_adapter
+    move: {}
+    title: Orient the carrier
+  - action: Press four M3 nuts into the underside pockets. Keep the flats aligned
+      with the walls of each recess.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    eye:
+    - 1.0
+    - -1.4
+    - -0.75
+    move:
+      nut_1:
+      - 0
+      - 0
+      - -21
+      nut_2:
+      - 0
+      - 0
+      - -21
+      nut_3:
+      - 0
+      - 0
+      - -21
+      nut_4:
+      - 0
+      - 0
+      - -21
+    title: Load the bracket nuts
+  subtitle: MicroATX / four full-height slots / 10 mm standoffs
+  title: Expansion card carrier
 id: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
 id_no_class: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
 id_no_size: oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff
@@ -159,7 +217,14 @@ kwargs:
   oomp_run: true
   overhang: true
   overwrite: true
-  part_filter: adapter_expansion_card_micro_atx
+  part_filter: ''
+  printed_pieces:
+  - index: 1
+    name: Expansion card adapter
+    plate: 1
+    role: expansion_card_adapter
+    source: 3dpr
+  slice_profiles: true
   slot_count: 4
   standoff_height_mm: 10.0
   typ: all
@@ -172,8 +237,9 @@ md5_10_upper: 790D0B59C3
 md5_5: 790d0
 md5_5_upper: 790D0
 md5_6: 790d0b
-md5_6_alpha: 4q1aj
-md5_6_alpha_upper: 4Q1AJ
+md5_6_alpha: 4q1ajj
+md5_6_alpha_legacy: 4q1aj
+md5_6_alpha_upper: 4Q1AJJ
 md5_6_upper: 790D0B
 mother_board_oomp_id: computer_component_mother_board_micro_atx
 mounting_sources:
@@ -227,6 +293,12 @@ oobb_details:
   frame_width: 18
   oobb_type: expansion_card_adapter
   overhang: true
+  printed_pieces:
+  - index: 1
+    name: Expansion card adapter
+    plate: 1
+    role: expansion_card_adapter
+    source: 3dpr
   run_scad: true
   run_solidcraft: false
   slot_count: 4

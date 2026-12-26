@@ -1,0 +1,1305 @@
+assembly_required: true
+cut_stock: false
+depth: 10.0
+display_name: ATX and MicroATX skeleton motherboard mounting plate, four piece
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+geometry:
+  atx_mounts:
+  - A
+  - C
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - M
+  bed_size_mm: 256.0
+  depth_mm: 10.0
+  half_x_mm: 164.5
+  half_y_mm: 134.5
+  head_z_mm: 9.6
+  joining_screw_length_mm: 6.0
+  joint_nut_depth_mm: 6.0
+  joints:
+  - centre:
+    - 9.0
+    - 30.0
+    direction:
+    - 1
+    - 0
+    lower: north_east
+    receiver_centre:
+    - 9.1
+    - 30.0
+    receiver_size:
+    - 17.8
+    - 14.0
+    recess_centre: &id001
+    - 8.0
+    - 30.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 20.7
+    - 14.7
+    tongue_centre: *id001
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 20.0
+    - 14.0
+    upper: north_west
+  - centre:
+    - 9.0
+    - 65.0
+    direction:
+    - 1
+    - 0
+    lower: north_east
+    receiver_centre:
+    - 9.1
+    - 65.0
+    receiver_size:
+    - 17.8
+    - 14.0
+    recess_centre: &id002
+    - 8.0
+    - 65.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 20.7
+    - 14.7
+    tongue_centre: *id002
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 20.0
+    - 14.0
+    upper: north_west
+  - centre:
+    - 9.0
+    - 100.0
+    direction:
+    - 1
+    - 0
+    lower: north_east
+    receiver_centre:
+    - 9.1
+    - 100.0
+    receiver_size:
+    - 17.8
+    - 14.0
+    recess_centre: &id003
+    - 8.0
+    - 100.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 20.7
+    - 14.7
+    tongue_centre: *id003
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 20.0
+    - 14.0
+    upper: north_west
+  - centre:
+    - -34.95
+    - -9.0
+    direction:
+    - 0
+    - -1
+    lower: south_west
+    receiver_centre:
+    - -34.95
+    - -9.1
+    receiver_size:
+    - 14.0
+    - 17.8
+    recess_centre: &id004
+    - -34.95
+    - -8.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 14.7
+    - 20.7
+    tongue_centre: *id004
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 14.0
+    - 20.0
+    upper: north_west
+  - centre:
+    - -85.55000000000001
+    - -9.0
+    direction:
+    - 0
+    - -1
+    lower: south_west
+    receiver_centre:
+    - -85.55000000000001
+    - -9.1
+    receiver_size:
+    - 14.0
+    - 17.8
+    recess_centre: &id005
+    - -85.55000000000001
+    - -8.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 14.7
+    - 20.7
+    tongue_centre: *id005
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 14.0
+    - 20.0
+    upper: north_west
+  - centre:
+    - -136.15
+    - -9.0
+    direction:
+    - 0
+    - -1
+    lower: south_west
+    receiver_centre:
+    - -136.15
+    - -9.1
+    receiver_size:
+    - 14.0
+    - 17.8
+    recess_centre: &id006
+    - -136.15
+    - -8.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 14.7
+    - 20.7
+    tongue_centre: *id006
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 14.0
+    - 20.0
+    upper: north_west
+  - centre:
+    - -9.0
+    - -30.0
+    direction:
+    - -1
+    - 0
+    lower: south_west
+    receiver_centre:
+    - -9.1
+    - -30.0
+    receiver_size:
+    - 17.8
+    - 14.0
+    recess_centre: &id007
+    - -8.0
+    - -30.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 20.7
+    - 14.7
+    tongue_centre: *id007
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 20.0
+    - 14.0
+    upper: south_east
+  - centre:
+    - -9.0
+    - -65.0
+    direction:
+    - -1
+    - 0
+    lower: south_west
+    receiver_centre:
+    - -9.1
+    - -65.0
+    receiver_size:
+    - 17.8
+    - 14.0
+    recess_centre: &id008
+    - -8.0
+    - -65.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 20.7
+    - 14.7
+    tongue_centre: *id008
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 20.0
+    - 14.0
+    upper: south_east
+  - centre:
+    - -9.0
+    - -100.0
+    direction:
+    - -1
+    - 0
+    lower: south_west
+    receiver_centre:
+    - -9.1
+    - -100.0
+    receiver_size:
+    - 17.8
+    - 14.0
+    recess_centre: &id009
+    - -8.0
+    - -100.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 20.7
+    - 14.7
+    tongue_centre: *id009
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 20.0
+    - 14.0
+    upper: south_east
+  - centre:
+    - 34.95
+    - 9.0
+    direction:
+    - 0
+    - 1
+    lower: north_east
+    receiver_centre:
+    - 34.95
+    - 9.1
+    receiver_size:
+    - 14.0
+    - 17.8
+    recess_centre: &id010
+    - 34.95
+    - 8.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 14.7
+    - 20.7
+    tongue_centre: *id010
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 14.0
+    - 20.0
+    upper: south_east
+  - centre:
+    - 85.55000000000001
+    - 9.0
+    direction:
+    - 0
+    - 1
+    lower: north_east
+    receiver_centre:
+    - 85.55000000000001
+    - 9.1
+    receiver_size:
+    - 14.0
+    - 17.8
+    recess_centre: &id011
+    - 85.55000000000001
+    - 8.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 14.7
+    - 20.7
+    tongue_centre: *id011
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 14.0
+    - 20.0
+    upper: south_east
+  - centre:
+    - 136.15
+    - 9.0
+    direction:
+    - 0
+    - 1
+    lower: north_east
+    receiver_centre:
+    - 136.15
+    - 9.1
+    receiver_size:
+    - 14.0
+    - 17.8
+    recess_centre: &id012
+    - 136.15
+    - 8.0
+    recess_radius_mm: 7.35
+    recess_size:
+    - 14.7
+    - 20.7
+    tongue_centre: *id012
+    tongue_radius_mm: 7.0
+    tongue_size:
+    - 14.0
+    - 20.0
+    upper: south_east
+  lip_z_mm: 7.2
+  marker_depth_mm: 0.6
+  marker_radius_mm: 2.0
+  micro_atx_mounts:
+  - B
+  - C
+  - F
+  - H
+  - J
+  - L
+  - M
+  - R
+  - S
+  perimeter:
+    m3:
+    - - -157.5
+      - -120.0
+    - - -157.5
+      - -105.0
+    - - -157.5
+      - -90.0
+    - - -157.5
+      - -75.0
+    - - -157.5
+      - -60.0
+    - - -157.5
+      - -45.0
+    - - -157.5
+      - -30.0
+    - - -157.5
+      - -15.0
+    - - -157.5
+      - 15.0
+    - - -157.5
+      - 30.0
+    - - -157.5
+      - 45.0
+    - - -157.5
+      - 60.0
+    - - -157.5
+      - 75.0
+    - - -157.5
+      - 90.0
+    - - -157.5
+      - 105.0
+    - - -157.5
+      - 120.0
+    - - -150.0
+      - -127.5
+    - - -150.0
+      - 127.5
+    - - -135.0
+      - -127.5
+    - - -135.0
+      - 127.5
+    - - -120.0
+      - -127.5
+    - - -120.0
+      - 127.5
+    - - -105.0
+      - -127.5
+    - - -105.0
+      - 127.5
+    - - -90.0
+      - -127.5
+    - - -90.0
+      - 127.5
+    - - -75.0
+      - -127.5
+    - - -75.0
+      - 127.5
+    - - -60.0
+      - -127.5
+    - - -60.0
+      - 127.5
+    - - -45.0
+      - -127.5
+    - - -45.0
+      - 127.5
+    - - -30.0
+      - -127.5
+    - - -30.0
+      - 127.5
+    - - -15.0
+      - -127.5
+    - - -15.0
+      - 127.5
+    - - 15.0
+      - -127.5
+    - - 15.0
+      - 127.5
+    - - 30.0
+      - -127.5
+    - - 30.0
+      - 127.5
+    - - 45.0
+      - -127.5
+    - - 45.0
+      - 127.5
+    - - 60.0
+      - -127.5
+    - - 60.0
+      - 127.5
+    - - 75.0
+      - -127.5
+    - - 75.0
+      - 127.5
+    - - 90.0
+      - -127.5
+    - - 90.0
+      - 127.5
+    - - 105.0
+      - -127.5
+    - - 105.0
+      - 127.5
+    - - 120.0
+      - -127.5
+    - - 120.0
+      - 127.5
+    - - 135.0
+      - -127.5
+    - - 135.0
+      - 127.5
+    - - 150.0
+      - -127.5
+    - - 150.0
+      - 127.5
+    - - 157.5
+      - -120.0
+    - - 157.5
+      - -105.0
+    - - 157.5
+      - -90.0
+    - - 157.5
+      - -75.0
+    - - 157.5
+      - -60.0
+    - - 157.5
+      - -45.0
+    - - 157.5
+      - -30.0
+    - - 157.5
+      - -15.0
+    - - 157.5
+      - 15.0
+    - - 157.5
+      - 30.0
+    - - 157.5
+      - 45.0
+    - - 157.5
+      - 60.0
+    - - 157.5
+      - 75.0
+    - - 157.5
+      - 90.0
+    - - 157.5
+      - 105.0
+    - - 157.5
+      - 120.0
+    m6:
+    - - -157.5
+      - -127.5
+    - - -157.5
+      - -112.5
+    - - -157.5
+      - -97.5
+    - - -157.5
+      - -82.5
+    - - -157.5
+      - -67.5
+    - - -157.5
+      - -52.5
+    - - -157.5
+      - -37.5
+    - - -157.5
+      - -22.5
+    - - -157.5
+      - -7.5
+    - - -157.5
+      - 7.5
+    - - -157.5
+      - 22.5
+    - - -157.5
+      - 37.5
+    - - -157.5
+      - 52.5
+    - - -157.5
+      - 67.5
+    - - -157.5
+      - 82.5
+    - - -157.5
+      - 97.5
+    - - -157.5
+      - 112.5
+    - - -157.5
+      - 127.5
+    - - -142.5
+      - -127.5
+    - - -142.5
+      - 127.5
+    - - -127.5
+      - -127.5
+    - - -127.5
+      - 127.5
+    - - -112.5
+      - -127.5
+    - - -112.5
+      - 127.5
+    - - -97.5
+      - -127.5
+    - - -97.5
+      - 127.5
+    - - -82.5
+      - -127.5
+    - - -82.5
+      - 127.5
+    - - -67.5
+      - -127.5
+    - - -67.5
+      - 127.5
+    - - -52.5
+      - -127.5
+    - - -52.5
+      - 127.5
+    - - -37.5
+      - -127.5
+    - - -37.5
+      - 127.5
+    - - -22.5
+      - -127.5
+    - - -22.5
+      - 127.5
+    - - -7.5
+      - -127.5
+    - - -7.5
+      - 127.5
+    - - 7.5
+      - -127.5
+    - - 7.5
+      - 127.5
+    - - 22.5
+      - -127.5
+    - - 22.5
+      - 127.5
+    - - 37.5
+      - -127.5
+    - - 37.5
+      - 127.5
+    - - 52.5
+      - -127.5
+    - - 52.5
+      - 127.5
+    - - 67.5
+      - -127.5
+    - - 67.5
+      - 127.5
+    - - 82.5
+      - -127.5
+    - - 82.5
+      - 127.5
+    - - 97.5
+      - -127.5
+    - - 97.5
+      - 127.5
+    - - 112.5
+      - -127.5
+    - - 112.5
+      - 127.5
+    - - 127.5
+      - -127.5
+    - - 127.5
+      - 127.5
+    - - 142.5
+      - -127.5
+    - - 142.5
+      - 127.5
+    - - 157.5
+      - -127.5
+    - - 157.5
+      - -112.5
+    - - 157.5
+      - -97.5
+    - - 157.5
+      - -82.5
+    - - 157.5
+      - -67.5
+    - - 157.5
+      - -52.5
+    - - 157.5
+      - -37.5
+    - - 157.5
+      - -22.5
+    - - 157.5
+      - -7.5
+    - - 157.5
+      - 7.5
+    - - 157.5
+      - 22.5
+    - - 157.5
+      - 37.5
+    - - 157.5
+      - 52.5
+    - - 157.5
+      - 67.5
+    - - 157.5
+      - 82.5
+    - - 157.5
+      - 97.5
+    - - 157.5
+      - 112.5
+    - - 157.5
+      - 127.5
+  print_gap_mm: 8.0
+  seam_gap_mm: 0.4
+  shelf_z_mm: 7.1000000000000005
+  skeleton:
+    joint_corner_radius_mm: 7.0
+    joint_perimeter_gap_mm: 7.0
+    perimeter_band_mm: 14.0
+    perimeter_nut_depth_mm: 5.5
+    perimeter_nuts:
+    - centre:
+      - -157.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -127.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -97.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -67.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -37.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - -7.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 22.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 52.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 82.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 112.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 142.5
+      - 127.5
+      rotation_deg: 0
+    - centre:
+      - 157.5
+      - 112.5
+      rotation_deg: 90
+    - centre:
+      - 157.5
+      - 82.5
+      rotation_deg: 90
+    - centre:
+      - 157.5
+      - 52.5
+      rotation_deg: 90
+    - centre:
+      - 157.5
+      - 22.5
+      rotation_deg: 90
+    - centre:
+      - 157.5
+      - -7.5
+      rotation_deg: 90
+    - centre:
+      - 157.5
+      - -37.5
+      rotation_deg: 90
+    - centre:
+      - 157.5
+      - -67.5
+      rotation_deg: 90
+    - centre:
+      - 157.5
+      - -97.5
+      rotation_deg: 90
+    - centre:
+      - 157.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 127.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 97.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 67.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 37.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - 7.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -22.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -52.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -82.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -112.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -142.5
+      - -127.5
+      rotation_deg: 0
+    - centre:
+      - -157.5
+      - -112.5
+      rotation_deg: 90
+    - centre:
+      - -157.5
+      - -82.5
+      rotation_deg: 90
+    - centre:
+      - -157.5
+      - -52.5
+      rotation_deg: 90
+    - centre:
+      - -157.5
+      - -22.5
+      rotation_deg: 90
+    - centre:
+      - -157.5
+      - 7.5
+      rotation_deg: 90
+    - centre:
+      - -157.5
+      - 37.5
+      rotation_deg: 90
+    - centre:
+      - -157.5
+      - 67.5
+      rotation_deg: 90
+    - centre:
+      - -157.5
+      - 97.5
+      rotation_deg: 90
+    quadrants:
+      north_east:
+        frame:
+        - - 150.5
+          - 0.2
+          - 164.5
+          - 134.5
+        - - 0.2
+          - 120.5
+          - 164.5
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 14.2
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 164.5
+          - 14.2
+        ribs:
+        - - 139.05
+          - 81.9
+          - 164.5
+          - 95.9
+      north_west:
+        frame:
+        - - 150.5
+          - 0.2
+          - 164.5
+          - 134.5
+        - - 0.2
+          - 120.5
+          - 164.5
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 14.2
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 164.5
+          - 14.2
+        ribs:
+        - - 128.89
+          - 104.76
+          - 142.89
+          - 134.5
+        - - 0.20000000000000018
+          - 104.76
+          - 18.43
+          - 118.76
+        - - 50.15
+          - 104.76
+          - 64.15
+          - 134.5
+      south_east:
+        frame:
+        - - 150.5
+          - 0.2
+          - 164.5
+          - 134.5
+        - - 0.2
+          - 120.5
+          - 164.5
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 14.2
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 164.5
+          - 14.2
+        ribs:
+        - - 139.05
+          - 36.18
+          - 164.5
+          - 50.18
+        - - 139.05
+          - 108.57
+          - 164.5
+          - 122.57
+      south_west:
+        frame:
+        - - 150.5
+          - 0.2
+          - 164.5
+          - 134.5
+        - - 0.2
+          - 120.5
+          - 164.5
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 14.2
+          - 134.5
+        - - 0.2
+          - 0.2
+          - 164.5
+          - 14.2
+        ribs:
+        - - 0.20000000000000018
+          - 36.18
+          - 164.5
+          - 50.18
+        - - 128.89
+          - 108.57
+          - 142.89
+          - 134.5
+        - - 0.20000000000000018
+          - 108.57
+          - 18.43
+          - 122.57
+        - - 70.47
+          - 0.20000000000000018
+          - 84.47
+          - 50.18
+        - - 50.15
+          - 0.20000000000000018
+          - 64.15
+          - 50.18
+    rib_width_mm: 14.0
+    tongue_width_mm: 14.0
+  standoff_nut_depth_mm: 8.0
+  standoffs:
+  - label: A
+    x_mm: -135.89
+    y_mm: 111.76
+  - label: C
+    triangle_centre:
+    - -6.43
+    - 111.76
+    x_mm: -11.43
+    y_mm: 111.76
+  - label: F
+    triangle_centre:
+    - 141.05
+    - 88.9
+    x_mm: 146.05
+    y_mm: 88.9
+  - label: G
+    x_mm: -135.89
+    y_mm: -43.18
+  - label: H
+    triangle_centre:
+    - -6.43
+    - -43.18
+    x_mm: -11.43
+    y_mm: -43.18
+  - label: J
+    triangle_centre:
+    - 141.05
+    - -43.18
+    x_mm: 146.05
+    y_mm: -43.18
+  - label: K
+    x_mm: -135.89
+    y_mm: -115.57
+  - label: L
+    triangle_centre:
+    - -6.43
+    - -115.57
+    x_mm: -11.43
+    y_mm: -115.57
+  - label: M
+    triangle_centre:
+    - 141.05
+    - -115.57
+    x_mm: 146.05
+    y_mm: -115.57
+  - label: B
+    triangle_centre:
+    - -52.15
+    - 111.76
+    x_mm: -57.15
+    y_mm: 111.76
+  - label: R
+    triangle_centre:
+    - -72.47
+    - -43.18
+    x_mm: -77.47
+    y_mm: -43.18
+  - label: S
+    triangle_centre:
+    - -52.15
+    - -43.18
+    x_mm: -57.15
+    y_mm: -43.18
+  thread_reach_mm: 2.4
+  tongue_reach_mm: 18.0
+guide:
+  eye:
+  - 1.15
+  - -1.55
+  - 2.8
+  hardware:
+    nut:
+      id: hardware_nut_m3
+      name: M3 hex nut
+      quantity: 12
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length
+      name: M3 × 6 mm countersunk
+      quantity: 12
+      repo: oomp_hardware_screw_version_5
+  steps:
+  - action: Place the north-east and south-west quadrants opposite each other. Keep
+      the rear I/O edge at the top of the layout.
+    add:
+    - north_east
+    - south_west
+    move: {}
+    title: Arrange the receivers
+  - action: Fit 12 M3 nuts into the underside lap pockets. Hold the nuts in their
+      seats while returning the plates to the bench.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    - nut_6
+    - nut_7
+    - nut_8
+    - nut_9
+    - nut_10
+    - nut_11
+    - nut_12
+    eye:
+    - 1.15
+    - -1.55
+    - -2.8
+    move:
+      nut_1:
+      - 0
+      - 0
+      - -27
+      nut_10:
+      - 0
+      - 0
+      - -27
+      nut_11:
+      - 0
+      - 0
+      - -27
+      nut_12:
+      - 0
+      - 0
+      - -27
+      nut_2:
+      - 0
+      - 0
+      - -27
+      nut_3:
+      - 0
+      - 0
+      - -27
+      nut_4:
+      - 0
+      - 0
+      - -27
+      nut_5:
+      - 0
+      - 0
+      - -27
+      nut_6:
+      - 0
+      - 0
+      - -27
+      nut_7:
+      - 0
+      - 0
+      - -27
+      nut_8:
+      - 0
+      - 0
+      - -27
+      nut_9:
+      - 0
+      - 0
+      - -27
+    title: Load the joint nuts
+  - action: Turn the north-west and south-east prints over so their tabs face up.
+      Lower the tabs into the recesses and align each countersink.
+    add:
+    - north_west
+    - south_east
+    move:
+      north_west:
+      - 0
+      - 0
+      - 48
+      south_east:
+      - 0
+      - 0
+      - 48
+    title: Lower the tabs
+  - action: Fit the 12 M3 × 6 mm countersunk screws from above. Start all screws before
+      tightening them evenly across the seams.
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    - screw_5
+    - screw_6
+    - screw_7
+    - screw_8
+    - screw_9
+    - screw_10
+    - screw_11
+    - screw_12
+    move:
+      screw_1:
+      - 0
+      - 0
+      - 26
+      screw_10:
+      - 0
+      - 0
+      - 26
+      screw_11:
+      - 0
+      - 0
+      - 26
+      screw_12:
+      - 0
+      - 0
+      - 26
+      screw_2:
+      - 0
+      - 0
+      - 26
+      screw_3:
+      - 0
+      - 0
+      - 26
+      screw_4:
+      - 0
+      - 0
+      - 26
+      screw_5:
+      - 0
+      - 0
+      - 26
+      screw_6:
+      - 0
+      - 0
+      - 26
+      screw_7:
+      - 0
+      - 0
+      - 26
+      screw_8:
+      - 0
+      - 0
+      - 26
+      screw_9:
+      - 0
+      - 0
+      - 26
+    title: Fasten all four seams
+  subtitle: 22 × 18 / four quadrants / 10 mm thick
+  title: ATX and MicroATX mounting plate
+height: 18
+micro_board_oomp_id: computer_component_mother_board_micro_atx
+mother_board_oomp_id: computer_component_mother_board_atx
+mounting_sources:
+  ATX Specification v2.2, Figures 2 and 3: https://analytika.sk/fileadmin/user_upload/developer_specs_atx2_2.PDF#page=10
+  microATX Motherboard Interface Specification v1.2, Figures 2 and 3: https://xdevs.com/doc/_PC_HW/Form_factors/matxspe1.2.pdf#page=12
+oobb_details:
+  board:
+    depth_mm: 243.84
+    hole_diameter_mm: 3.96
+    mounts:
+    - label: A
+      x_from_left_mm: 16.51
+      y_from_rear_mm: 10.16
+    - label: C
+      x_from_left_mm: 140.97
+      y_from_rear_mm: 10.16
+    - label: F
+      x_from_left_mm: 298.45
+      y_from_rear_mm: 33.02
+    - label: G
+      x_from_left_mm: 16.51
+      y_from_rear_mm: 165.1
+    - label: H
+      x_from_left_mm: 140.97
+      y_from_rear_mm: 165.1
+    - label: J
+      x_from_left_mm: 298.45
+      y_from_rear_mm: 165.1
+    - label: K
+      x_from_left_mm: 16.51
+      y_from_rear_mm: 237.49
+    - label: L
+      x_from_left_mm: 140.97
+      y_from_rear_mm: 237.49
+    - label: M
+      x_from_left_mm: 298.45
+      y_from_rear_mm: 237.49
+    width_mm: 304.8
+  depth: 10.0
+  height: 18
+  joint_corner_radius_mm: 7.0
+  joint_offsets_mm:
+    y:
+    - 30.0
+    - 65.0
+    - 100.0
+  joint_perimeter_gap_mm: 7.0
+  marker_depth_mm: 0.6
+  marker_offset_mm: 5.0
+  marker_radius_mm: 2.0
+  micro_board:
+    depth_mm: 243.84
+    hole_diameter_mm: 3.96
+    mounts:
+    - label: B
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 10.16
+    - label: C
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 10.16
+    - label: F
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 33.02
+    - label: H
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 165.1
+    - label: J
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 165.1
+    - label: L
+      x_from_left_mm: 80.01
+      y_from_rear_mm: 237.49
+    - label: M
+      x_from_left_mm: 237.49
+      y_from_rear_mm: 237.49
+    - label: R
+      x_from_left_mm: 13.97
+      y_from_rear_mm: 165.1
+    - label: S
+      x_from_left_mm: 34.29
+      y_from_rear_mm: 165.1
+    thickness_mm: 1.57
+    width_mm: 243.84
+  oobb_type: mother_board_plate
+  overhang: true
+  perimeter_band_mm: 14.0
+  printed_pieces:
+  - index: 1
+    name: North west quadrant
+    plate: 1
+    role: north_west
+    source: 3dpr_north_west
+  - index: 2
+    name: North east quadrant
+    plate: 2
+    role: north_east
+    source: 3dpr_north_east
+  - index: 3
+    name: South west quadrant
+    plate: 3
+    role: south_west
+    source: 3dpr_south_west
+  - index: 4
+    name: South east quadrant
+    plate: 4
+    role: south_east
+    source: 3dpr_south_east
+  rib_width_mm: 14.0
+  run_scad: true
+  run_solidcraft: false
+  style: skeleton
+  tongue_width_mm: 14.0
+  width: 22
+oobb_type: mother_board_plate
+taxonomy_1: oobb
+taxonomy_10: style_skeleton
+taxonomy_11: 22_width
+taxonomy_12: 18_height
+taxonomy_13: 10_depth
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: mother_board
+taxonomy_7: atx
+taxonomy_8: mounting_plate
+taxonomy_9: four_piece
+width: 22

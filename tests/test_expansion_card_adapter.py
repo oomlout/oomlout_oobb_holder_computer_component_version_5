@@ -19,8 +19,10 @@ class ExpansionCardAdapterTests(unittest.TestCase):
         data = adapter["geometry"]
         self.assertEqual(data["frame_mounts"], [[-127.5, 127.5], [-22.5, 127.5]])
         self.assertEqual(data["frame_mount_indices"], [1, 8])
-        for plate in working_populate_mother_board_plate.main():
-            self.assertEqual(adapter["mother_board_oomp_id"], plate["mother_board_oomp_id"])
+        plates = [plate for plate in working_populate_mother_board_plate.main()
+                  if plate["mother_board_oomp_id"] == adapter["mother_board_oomp_id"]]
+        self.assertEqual(len(plates), 2)
+        for plate in plates:
             for mount in data["frame_mounts"]:
                 self.assertIn(mount, plate["geometry"]["perimeter"]["m6"])
 

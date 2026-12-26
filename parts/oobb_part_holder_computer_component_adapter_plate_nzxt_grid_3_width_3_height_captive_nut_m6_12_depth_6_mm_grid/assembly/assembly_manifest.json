@@ -1,0 +1,633 @@
+{
+  "configuration_title": "NZXT captive nut plate",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "NZXT captive nut plate",
+    "cover_subtitle": "3 \u00d7 3 / screw-together option",
+    "project_name": "oomlout_oobb_holder_computer_component_version_5",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Print plates 2 and 3. Fit M3 nuts into the underside pockets in the base. Keep the four M4 corners clear.",
+      "Set one M6 nut into each working pocket from above. Check all nuts sit below the top surface.",
+      "Align the four corner holes and lower the cover onto the base.",
+      "Insert the M3 countersunk screws from the cover side. Tighten evenly, then check the M4 mounting pattern against the case.",
+      "The single-body pause print is a separate option. Follow the part README if using plate 1.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "base": {
+      "key": "base",
+      "id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_2",
+      "name": "Screw-together base",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "8wnuxn_2",
+      "short_url": "https://oom.lt/a/8wnuxn_2",
+      "short_label": "oom.lt/a/8wnuxn_2",
+      "links": {
+        "a": "https://oom.lt/a/8wnuxn_2",
+        "bip": "https://oom.lt/bip/tone_edge_easily_approve_2",
+        "md5": "https://oom.lt/md5/e448c9_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_2"
+    },
+    "face": {
+      "key": "face",
+      "id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_3",
+      "name": "Retaining cover",
+      "quantity": 1,
+      "index": 3,
+      "md5_6_alpha": "8wnuxn_3",
+      "short_url": "https://oom.lt/a/8wnuxn_3",
+      "short_label": "oom.lt/a/8wnuxn_3",
+      "links": {
+        "a": "https://oom.lt/a/8wnuxn_3",
+        "bip": "https://oom.lt/bip/tone_edge_easily_approve_3",
+        "md5": "https://oom.lt/md5/e448c9_3",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_3"
+    },
+    "join": {
+      "extension": ".glb",
+      "id": "hardware_nut_m3",
+      "material": "steel",
+      "name": "M3 hex nut",
+      "quantity": 4,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "join",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    },
+    "nut": {
+      "extension": ".glb",
+      "id": "hardware_nut_m6",
+      "material": "steel",
+      "name": "M6 hex nut",
+      "quantity": 5,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "nut",
+      "md5": "0c5aa07f0758332d210758db9c5a2270",
+      "md5_6_alpha": "hcpsye",
+      "short_url": "https://oom.lt/a/hcpsye",
+      "short_label": "oom.lt/a/hcpsye",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6"
+    },
+    "screw": {
+      "extension": ".glb",
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+      "material": "steel",
+      "name": "M3 \u00d7 12 mm countersunk",
+      "quantity": 4,
+      "repo": "oomp_hardware_screw_version_5",
+      "key": "screw",
+      "md5": "2c6fb230ab08b4e2319686abe673d7e1",
+      "md5_6_alpha": "1qf1ul",
+      "short_url": "https://oom.lt/a/1qf1ul",
+      "short_label": "oom.lt/a/1qf1ul",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length"
+    }
+  },
+  "steps": [
+    {
+      "action": "Print plates 2 and 3. Fit M3 nuts into the underside pockets in the base. Keep the four M4 corners clear.",
+      "add": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4"
+      ],
+      "eye": [
+        1.15,
+        -1.55,
+        -2.2
+      ],
+      "move": {
+        "join_1": [
+          0,
+          0,
+          -14
+        ],
+        "join_2": [
+          0,
+          0,
+          -14
+        ],
+        "join_3": [
+          0,
+          0,
+          -14
+        ],
+        "join_4": [
+          0,
+          0,
+          -14
+        ]
+      },
+      "title": "Load the joining nuts",
+      "key": "step_01",
+      "loose_parts": {
+        "base": 1,
+        "join": 4
+      },
+      "cumulative": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4"
+      ]
+    },
+    {
+      "action": "Set one M6 nut into each working pocket from above. Check all nuts sit below the top surface.",
+      "add": [
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5"
+      ],
+      "move": {
+        "nut_1": [
+          0,
+          0,
+          16
+        ],
+        "nut_2": [
+          0,
+          0,
+          16
+        ],
+        "nut_3": [
+          0,
+          0,
+          16
+        ],
+        "nut_4": [
+          0,
+          0,
+          16
+        ],
+        "nut_5": [
+          0,
+          0,
+          16
+        ]
+      },
+      "title": "Fill the working pockets",
+      "key": "step_02",
+      "loose_parts": {
+        "nut": 5
+      },
+      "cumulative": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5"
+      ]
+    },
+    {
+      "action": "Align the four corner holes and lower the cover onto the base.",
+      "add": [
+        "face"
+      ],
+      "move": {
+        "face": [
+          0,
+          0,
+          24
+        ]
+      },
+      "title": "Fit the face",
+      "key": "step_03",
+      "loose_parts": {
+        "face": 1
+      },
+      "cumulative": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "face"
+      ]
+    },
+    {
+      "action": "Insert the M3 countersunk screws from the cover side. Tighten evenly, then check the M4 mounting pattern against the case.",
+      "add": [
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ],
+      "move": {
+        "screw_1": [
+          0,
+          0,
+          24
+        ],
+        "screw_2": [
+          0,
+          0,
+          24
+        ],
+        "screw_3": [
+          0,
+          0,
+          24
+        ],
+        "screw_4": [
+          0,
+          0,
+          24
+        ]
+      },
+      "title": "Secure the cover",
+      "key": "step_04",
+      "loose_parts": {
+        "screw": 4
+      },
+      "cumulative": [
+        "base",
+        "join_1",
+        "join_2",
+        "join_3",
+        "join_4",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "face",
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4"
+      ]
+    }
+  ],
+  "placements": {
+    "base": [
+      "base",
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "face": [
+      "face",
+      [
+        0,
+        0,
+        9.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_1": [
+      "nut",
+      [
+        -15.0,
+        0.0,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_2": [
+      "nut",
+      [
+        0.0,
+        -15.0,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_3": [
+      "nut",
+      [
+        0.0,
+        0.0,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_4": [
+      "nut",
+      [
+        0.0,
+        15.0,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_5": [
+      "nut",
+      [
+        15.0,
+        0.0,
+        3.5
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_1": [
+      "join",
+      [
+        -7.5,
+        -7.5,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_1": [
+      "screw",
+      [
+        -7.5,
+        -7.5,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_2": [
+      "join",
+      [
+        -7.5,
+        7.5,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_2": [
+      "screw",
+      [
+        -7.5,
+        7.5,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_3": [
+      "join",
+      [
+        7.5,
+        -7.5,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_3": [
+      "screw",
+      [
+        7.5,
+        -7.5,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "join_4": [
+      "join",
+      [
+        7.5,
+        7.5,
+        0.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_4": [
+      "screw",
+      [
+        7.5,
+        7.5,
+        0.0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "base",
+    "face"
+  ],
+  "physical_item_count": 15,
+  "print_layout_sha256": "a426b0743ff60c59d971144e2bf3dbad2e7a4ccdc95b49fb28c2bf6bd5ac3121",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "base",
+        "id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_2",
+        "name": "Screw-together base",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "8wnuxn_2",
+        "short_url": "https://oom.lt/a/8wnuxn_2",
+        "short_label": "oom.lt/a/8wnuxn_2",
+        "links": {
+          "a": "https://oom.lt/a/8wnuxn_2",
+          "bip": "https://oom.lt/bip/tone_edge_easily_approve_2",
+          "md5": "https://oom.lt/md5/e448c9_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_2"
+      },
+      {
+        "key": "face",
+        "id": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_3",
+        "name": "Retaining cover",
+        "quantity": 1,
+        "index": 3,
+        "md5_6_alpha": "8wnuxn_3",
+        "short_url": "https://oom.lt/a/8wnuxn_3",
+        "short_label": "oom.lt/a/8wnuxn_3",
+        "links": {
+          "a": "https://oom.lt/a/8wnuxn_3",
+          "bip": "https://oom.lt/bip/tone_edge_easily_approve_3",
+          "md5": "https://oom.lt/md5/e448c9_3",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid/part_3"
+      }
+    ],
+    "hardware": [
+      {
+        "extension": ".glb",
+        "id": "hardware_nut_m3",
+        "material": "steel",
+        "name": "M3 hex nut",
+        "quantity": 4,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "join",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_nut_m6",
+        "material": "steel",
+        "name": "M6 hex nut",
+        "quantity": 5,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "nut",
+        "md5": "0c5aa07f0758332d210758db9c5a2270",
+        "md5_6_alpha": "hcpsye",
+        "short_url": "https://oom.lt/a/hcpsye",
+        "short_label": "oom.lt/a/hcpsye",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6"
+      },
+      {
+        "extension": ".glb",
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length",
+        "material": "steel",
+        "name": "M3 \u00d7 12 mm countersunk",
+        "quantity": 4,
+        "repo": "oomp_hardware_screw_version_5",
+        "key": "screw",
+        "md5": "2c6fb230ab08b4e2319686abe673d7e1",
+        "md5_6_alpha": "1qf1ul",
+        "short_url": "https://oom.lt/a/1qf1ul",
+        "short_label": "oom.lt/a/1qf1ul",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

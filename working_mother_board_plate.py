@@ -14,6 +14,10 @@ QUADRANTS = {
 
 def layout(**kwargs):
     board = kwargs["board"]
+    micro_board = kwargs.get("micro_board")
+    marker_radius = kwargs.get("marker_radius_mm", 2.0)
+    marker_offset = kwargs.get("marker_offset_mm", 5.0)
+    marker_depth = kwargs.get("marker_depth_mm", 0.6)
     width = kwargs.get("width", 18)
     height = kwargs.get("height", width)
     depth = kwargs.get("depth", 7.0)
@@ -30,6 +34,7 @@ def layout(**kwargs):
     tongue_depth = kwargs.get("tongue_depth_mm", 2.8)
     joint_side_clearance = kwargs.get("joint_side_clearance_mm", 0.35)
     joint_vertical_clearance = kwargs.get("joint_vertical_clearance_mm", 0.1)
+    joint_perimeter_gap = kwargs.get("joint_perimeter_gap_mm", 7.0)
     joint_offsets = kwargs.get("joint_offsets_mm")
     joining_screw_length = kwargs.get("joining_screw_length_mm", 6.0)
     joint_head_recess = kwargs.get("joint_head_recess_mm", 0.4)
@@ -61,6 +66,8 @@ def layout(**kwargs):
         raise ValueError("Tab dimensions and print clearances must be positive")
     if style == "skeleton" and not 0 < 2 * joint_corner_radius <= min(tongue_reach - seam_gap / 2, tongue_width):
         raise ValueError("The lap corner radius must fit the tongue")
+    if style == "skeleton" and joint_perimeter_gap < 0:
+        raise ValueError("The lap pocket cannot overlap the perimeter band")
     lip_z = depth - tongue_depth
     shelf_z = lip_z - joint_vertical_clearance
     head_z = depth - joint_head_recess
@@ -75,15 +82,17 @@ def layout(**kwargs):
     joint_half_width = max(tongue_width, joint_spacing_width) / 2 + joint_side_clearance
     min_offset = tongue_reach + joint_side_clearance + joint_half_width
     offsets_by_axis = {}
-    for axis, edge in (("x", edge_x), ("y", edge_y)):
+    for axis, edge, half_span in (("x", edge_x, half_x), ("y", edge_y, half_y)):
         max_offset = edge - joint_half_width - min_web
-        if joint_offsets is not None:
-            offsets = joint_offsets[axis] if isinstance(joint_offsets, dict) else joint_offsets
-        elif style == "solid":
+        perimeter_limit = max_offset
+        if style == "skeleton":
+            perimeter_limit = half_span - perimeter_band - joint_perimeter_gap - tongue_width / 2 - joint_side_clearance
+        offsets = joint_offsets.get(axis) if isinstance(joint_offsets, dict) else joint_offsets
+        if offsets is None and style == "solid":
             offsets = [35.0, 75.0, 110.0]
-        else:
+        elif offsets is None:
             first = min_offset + min_web + pitch / 4
-            last = max_offset - pitch / 4
+            last = min(max_offset - pitch / 4, perimeter_limit)
             if first > last:
                 raise ValueError("The skeleton quadrant is too small for a lap joint")
             count = min(3, 1 + math.floor((last - first) / (2 * joint_half_width + min_web)))
@@ -91,6 +100,7 @@ def layout(**kwargs):
                 first + index * (last - first) / (count - 1) for index in range(count)
             ]
         if (not offsets or not min_offset < min(offsets) <= max(offsets) < max_offset
+                or max(offsets) > perimeter_limit
                 or any(b - a <= 2 * joint_half_width for a, b in zip(offsets, offsets[1:]))):
             raise ValueError(f"Lap joints along {axis} need ordered offsets clear of each other and the perimeter")
         offsets_by_axis[axis] = offsets
@@ -111,8 +121,27 @@ def layout(**kwargs):
                     locations.add((coordinate, along) if swap else (along, coordinate))
         perimeter[radius_name] = [list(point) for point in sorted(locations)]
 
+    # Both layouts use the rear and right (I/O) edges as the common datum.
+    mounts = {mount["label"]: mount for mount in board["mounts"]}
+    micro_labels = set()
+    if micro_board:
+        if (marker_radius <= 0 or marker_offset - marker_radius <= m3_radius
+                or math.hypot(marker_offset + marker_radius / 2, marker_radius * math.sqrt(3) / 2) >= rib_width / 2
+                or not 0 < marker_depth <= depth - standoff_nut_depth - min_nut_roof):
+            raise ValueError("MicroATX triangles must fit on the rib clear of the bore and nut roof")
+        shift = board["width_mm"] - micro_board["width_mm"]
+        for mount in micro_board["mounts"]:
+            label = mount["label"]
+            micro_labels.add(label)
+            aligned = dict(mount, x_from_left_mm=round(mount["x_from_left_mm"] + shift, 4))
+            if label in mounts:
+                if any(not math.isclose(mounts[label][key], aligned[key], abs_tol=0.001)
+                       for key in ("x_from_left_mm", "y_from_rear_mm")):
+                    raise ValueError(f"Conflicting ATX and MicroATX positions for mount {label}")
+            else:
+                mounts[label] = aligned
     ddict_standoffs = []
-    for mount in board["mounts"]:
+    for mount in mounts.values():
         x = round(mount["x_from_left_mm"] - board["width_mm"] / 2, 4)
         y = round(board["depth_mm"] / 2 - mount["y_from_rear_mm"], 4)
         seam_keepout = seam_gap / 2 if style == "skeleton" else tongue_reach + joint_side_clearance
@@ -123,7 +152,10 @@ def layout(**kwargs):
         if any(math.hypot(x - px, y - py) < nut_radius + radius + min_web
                for key, radius in (("m6", m6_radius), ("m3", m3_radius)) for px, py in perimeter[key]):
             raise ValueError(f'Motherboard mount {mount["label"]} is too close to a perimeter hole')
-        ddict_standoffs.append({"label": mount["label"], "x_mm": x, "y_mm": y})
+        standoff = {"label": mount["label"], "x_mm": x, "y_mm": y}
+        if mount["label"] in micro_labels:
+            standoff["triangle_centre"] = [round(x - math.copysign(marker_offset, x), 4), y]
+        ddict_standoffs.append(standoff)
 
     ddict_joints = []
     names = {signs: name for name, signs in QUADRANTS.items()}
@@ -178,6 +210,11 @@ def layout(**kwargs):
         "standoffs": ddict_standoffs,
         "joints": ddict_joints,
     }
+    if micro_board:
+        data["atx_mounts"] = [mount["label"] for mount in board["mounts"]]
+        data["micro_atx_mounts"] = [mount["label"] for mount in micro_board["mounts"]]
+        data["marker_radius_mm"] = marker_radius
+        data["marker_depth_mm"] = marker_depth
     if style == "skeleton":
         if (perimeter_band < perimeter_edge_margin + m6_radius + min_web
                 or rib_width < 2 * (nut_radius + min_web)
@@ -207,6 +244,7 @@ def layout(**kwargs):
             "rib_width_mm": rib_width,
             "joint_corner_radius_mm": joint_corner_radius,
             "tongue_width_mm": tongue_width,
+            "joint_perimeter_gap_mm": joint_perimeter_gap,
             "perimeter_nut_depth_mm": perimeter_nut_depth,
             "perimeter_nuts": ddict_perimeter_nuts,
             "quadrants": {name: skeleton_sections(data=data, quadrant=name, perimeter_band_mm=perimeter_band,
@@ -338,6 +376,12 @@ def draw_quadrant(thing, **kwargs):
         x, y = mount["x_mm"], mount["y_mm"]
         if sx * x > 0 and sy * y > 0:
             nut_mount(x, y, data["standoff_nut_depth_mm"], depth)
+            if "triangle_centre" in mount:
+                # The triangle points towards its standoff on the board face.
+                oobb.append_full(thing, type="negative", shape="polyg", sides=3, r=data["marker_radius_mm"],
+                                 height=data["marker_depth_mm"] + overlap,
+                                 pos=[*mount["triangle_centre"], depth - data["marker_depth_mm"]],
+                                 rot=[0, 0, 180 if x < 0 else 0], overhang=overhang)
 
     lip_z = data["lip_z_mm"]
     shelf_z = data["shelf_z_mm"]

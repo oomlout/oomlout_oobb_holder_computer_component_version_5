@@ -1,0 +1,192 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: power_supply
+taxonomy_7: atx
+taxonomy_8: face_plate
+taxonomy_9: 12_width
+taxonomy_10: 6_height
+taxonomy_11: 22_5_depth
+display_name: ATX power supply faceplate with M6 and M3 top and side rails
+power_supply_oomp_id: computer_component_power_supply_atx
+mounting_sources:
+  ATX/ATX12V Power Supply Design Guide v1.1, Figure 4, page 23: https://xdevs.com/doc/Standards/ATX/ATX12V_Power_Supply_Design_Guide_Rev1.1.pdf#page=23
+oobb_type: power_supply_face_plate
+oobb_details:
+  oobb_type: power_supply_face_plate
+  power_supply:
+    depth_mm: 140
+    fan_face: rear
+    fan_size_mm: 80
+    height_mm: 86
+    marker_depth_mm: 4
+    marker_diameter_mm: 3.5
+    mounts:
+    - label: A
+      x_from_left_mm: 6
+      z_from_base_mm: 80
+    - label: B
+      x_from_left_mm: 144
+      z_from_base_mm: 80
+    - label: C
+      x_from_left_mm: 6
+      z_from_base_mm: 16
+    - label: D
+      x_from_left_mm: 120
+      z_from_base_mm: 6
+    thread: '#6-32 UNC-2B'
+    width_mm: 150
+  face_depth_mm: 3.0
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_radius_mm: 1.5
+  resolution: 48
+  screw_clearance_mm: 4.0
+  edge_clearance_mm: 1.5
+  overhang: true
+  run_scad: true
+  run_solidcraft: false
+  side_rails: true
+  side_clearance_mm: 0.5
+  printed_pieces:
+  - index: 1
+    role: power_supply_face_plate
+    name: Power supply face plate
+    source: 3dpr
+    plate: 1
+cut_stock: false
+assembly_required: true
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+guide:
+  hardware:
+    supply:
+      name: ATX power supply
+      id: computer_component_power_supply_atx
+      repo: oomp_computer_version_5
+      quantity: 1
+      extension: .stl
+      material: black
+    screw:
+      name: '#6-32 × 6 mm flange'
+      id: hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length
+      repo: oomp_hardware_screw_version_5
+      quantity: 4
+      extension: .glb
+      material: steel
+    nut:
+      name: M6 hex nut
+      id: hardware_nut_m6
+      repo: oomp_hardware_bolt_version_5
+      quantity: 11
+      extension: .glb
+      material: steel
+  steps:
+  - title: Orient the frame
+    action: Place the open frame with the long mounting rail above the asymmetric
+      screw pattern.
+    add:
+    - power_supply_face_plate
+    move: {}
+  - title: Load the captive nuts
+    action: Push each nut along its slot from the rear edge. Seat the flats fully
+      before fitting the frame.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    - nut_6
+    - nut_7
+    - nut_8
+    - nut_9
+    - nut_10
+    - nut_11
+    move:
+      nut_1:
+      - 0
+      - 22
+      - 0
+      nut_2:
+      - 0
+      - 22
+      - 0
+      nut_3:
+      - 0
+      - 22
+      - 0
+      nut_4:
+      - 0
+      - 22
+      - 0
+      nut_5:
+      - 0
+      - 22
+      - 0
+      nut_6:
+      - 0
+      - 22
+      - 0
+      nut_7:
+      - 0
+      - 22
+      - 0
+      nut_8:
+      - 0
+      - 22
+      - 0
+      nut_9:
+      - 0
+      - 22
+      - 0
+      nut_10:
+      - 0
+      - 22
+      - 0
+      nut_11:
+      - 0
+      - 22
+      - 0
+    eye:
+    - 1.15
+    - 1.55
+    - 1.2
+  - title: Match the power supply
+    action: Align the four asymmetric holes to the rear panel. Keep the rail clear
+      of the supply housing.
+    add:
+    - supply
+    move:
+      supply:
+      - 0
+      - 50
+      - 0
+  - title: Fit the frame
+    action: 'Fit four #6-32 screws from the outside. The illustrated 6 mm length is
+      an example. Check the permitted engagement for your supply before fitting.'
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    move:
+      screw_1:
+      - 0
+      - -21
+      - 0
+      screw_2:
+      - 0
+      - -21
+      - 0
+      screw_3:
+      - 0
+      - -21
+      - 0
+      screw_4:
+      - 0
+      - -21
+      - 0
+  title: ATX power supply plate
+  subtitle: Top and side rails

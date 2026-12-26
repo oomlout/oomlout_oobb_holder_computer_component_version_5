@@ -1,0 +1,55 @@
+project: ATX power supply faceplate with M6 and M3 top rail
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 8e3df6b6ff8408e61abd75ccc7fd1a38928419107b54ee1e5a3549c4d2b5c0de
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth
+    name: ATX power supply faceplate with M6 and M3 top rail
+    source_stls:
+    - parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_10_width_1_height_22_5_depth/part_1/3dpr.stl
+    source_sha256:
+    - 4b47d6b6efa84c600d6ab2f8192e1a9400e5f1f88bf358b19517c8fc3c06412e
+    objects:
+    - name: Power supply face plate
+      filament: 1
+    printed_pieces: 1
+    notes: Print one copy in its supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: 8e3df6b6ff8408e61abd75ccc7fd1a38928419107b54ee1e5a3549c4d2b5c0de
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 4308535
+    warnings: ''
+    pause_after_mm: []

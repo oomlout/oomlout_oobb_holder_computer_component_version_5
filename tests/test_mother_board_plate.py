@@ -1,4 +1,4 @@
-"""Check the printed MicroATX quadrants and joint stack against the drawing."""
+"""Check the printed motherboard quadrants and joint stacks against the drawings."""
 from pathlib import Path
 import unittest
 
@@ -52,7 +52,8 @@ class MotherBoardPlateTests(unittest.TestCase):
             self.assertTrue(assembled.contains([[x + 4, y, 3.8], [x + 4, y, 6.4]]).all())
 
     def test_skeleton_exports_preserve_hardware_and_open_areas(self):
-        solid, skeleton = working_populate_mother_board_plate.main()
+        solid, skeleton = (part for part in working_populate_mother_board_plate.main()
+                           if part["mother_board_oomp_id"] == "computer_component_mother_board_micro_atx")
         data = skeleton["geometry"]
         folder = ROOT / "parts" / build_oomp_id(skeleton)
         assembled = trimesh.load_mesh(folder / "3dpr_assembled.stl")
@@ -118,6 +119,45 @@ class MotherBoardPlateTests(unittest.TestCase):
             x, y = joint["centre"]
             self.assertFalse(assembled.contains([[x, y, z] for z in (.5, 6.6, 7.3, 9.9)]).any())
             self.assertTrue(assembled.contains([[x + 4, y, 6.8], [x + 4, y, 9.4]]).all())
+            tangent = 1 if joint["direction"][0] else 0
+            outer_edge = abs(joint["recess_centre"][tangent]) + joint["recess_size"][tangent] / 2
+            self.assertLessEqual(outer_edge, 120.5 - 7.0 + 1e-6)
+
+    def test_atx_carrier_has_both_patterns_and_recessed_micro_atx_triangles(self):
+        part = next(part for part in working_populate_mother_board_plate.main()
+                    if part["mother_board_oomp_id"] == "computer_component_mother_board_atx")
+        folder = ROOT / "parts" / build_oomp_id(part)
+        data = part["geometry"]
+        self.assertEqual(part["micro_board_oomp_id"], "computer_component_mother_board_micro_atx")
+        self.assertEqual(set(data["atx_mounts"]), set("ACFGHJKLM"))
+        self.assertEqual(set(data["micro_atx_mounts"]), set("BCFHJLMRS"))
+        self.assertEqual(len(data["standoffs"]), 12)
+        self.assertEqual(len(data["skeleton"]["perimeter_nuts"]), 38)
+        # ATX 2.2 figures 2 and 3, with MicroATX registered to the I/O edge.
+        expected = {
+            "A": (-135.89, 111.76), "B": (-57.15, 111.76), "C": (-11.43, 111.76),
+            "F": (146.05, 88.9), "G": (-135.89, -43.18), "H": (-11.43, -43.18),
+            "J": (146.05, -43.18), "K": (-135.89, -115.57), "L": (-11.43, -115.57),
+            "M": (146.05, -115.57), "R": (-77.47, -43.18), "S": (-57.15, -43.18),
+        }
+        self.assertEqual({m["label"]: (m["x_mm"], m["y_mm"]) for m in data["standoffs"]}, expected)
+        for mode in ("true", "3dpr"):
+            with self.subTest(mode=mode):
+                mesh = trimesh.load_mesh(folder / f"{mode}_assembled.stl")
+                self.assertTrue(mesh.is_watertight)
+                self.assertEqual(len(mesh.split()), 4)
+                np.testing.assert_allclose(mesh.extents, [329, 269, 10], atol=.03)
+                holes = [[x, y, z] for x, y in expected.values() for z in (.5, 8.7, 9.9)]
+                self.assertFalse(mesh.contains(holes).any())
+                self.assertFalse(mesh.contains([[x + 2.8, y, 5] for x, y in expected.values()]).any())
+                self.assertTrue(mesh.contains([[x + 2.8, y, 9] for x, y in expected.values()]).all())
+                # Each triangular floor sits 0.6 mm below the board face.
+                floors = mesh.triangles[np.all(np.isclose(mesh.triangles[:, :, 2], 9.4), axis=1)]
+                self.assertEqual(len(floors), 9)
+                marks = [[x - np.sign(x) * 5, y] for label, (x, y) in expected.items() if label in "BCFHJLMRS"]
+                np.testing.assert_allclose(sorted(floors.mean(axis=1)[:, :2].round(3).tolist()), sorted(marks), atol=.001)
+                self.assertTrue(mesh.contains([[expected[label][0] + 5, expected[label][1], 9.8]
+                                              for label in "AGK"]).all())
 
     def test_skeleton_layout_accepts_a_rectangular_board(self):
         ddict_mounts = []

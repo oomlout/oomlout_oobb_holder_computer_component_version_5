@@ -1,3 +1,4 @@
+assembly_required: true
 bip_39_2_word_array:
 - tone
 - edge
@@ -11,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: toneedgeeasily
 bip_39_3_word_space: tone edge easily
 bip_39_3_word_underscore: tone_edge_easily
+bip_39_4_word_array:
+- tone
+- edge
+- easily
+- approve
+bip_39_4_word_no_space: toneedgeeasilyapprove
+bip_39_4_word_space: tone edge easily approve
+bip_39_4_word_underscore: tone_edge_easily_approve
 bip_39_full_array:
 - tone
 - edge
@@ -28,11 +37,13 @@ bip_39_full_no_space: toneedgeeasilyapprovekitchendawnreplacebudgetmixturephrase
 bip_39_full_space: tone edge easily approve kitchen dawn replace budget mixture phrase
   collect business
 bip_39_full_underscore: tone_edge_easily_approve_kitchen_dawn_replace_budget_mixture_phrase_collect_business
+cut_stock: false
 depth: 12.0
 design_reference: oomlout_oobb_part_plate_captive_nut_version_5/plate_layout.py and
   working_scad.py
 directory: parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
 display_name: NZXT grid adapter plate, 3 x 3, M6 captive nuts
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 geometry:
   assembly_depth: 12.0
   base_depth: 9.0
@@ -78,6 +89,128 @@ geometry:
     - 15.0
   width: 3
   width_mm: 44
+guide:
+  alternatives:
+  - pause
+  hardware:
+    join:
+      extension: .glb
+      id: hardware_nut_m3
+      material: steel
+      name: M3 hex nut
+      quantity: 4
+      repo: oomp_hardware_bolt_version_5
+    nut:
+      extension: .glb
+      id: hardware_nut_m6
+      material: steel
+      name: M6 hex nut
+      quantity: 5
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      extension: .glb
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length
+      material: steel
+      name: "M3 \xD7 12 mm countersunk"
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+  steps:
+  - action: Print plates 2 and 3. Fit M3 nuts into the underside pockets in the base.
+      Keep the four M4 corners clear.
+    add:
+    - base
+    - join_1
+    - join_2
+    - join_3
+    - join_4
+    eye:
+    - 1.15
+    - -1.55
+    - -2.2
+    move:
+      join_1:
+      - 0
+      - 0
+      - -14
+      join_2:
+      - 0
+      - 0
+      - -14
+      join_3:
+      - 0
+      - 0
+      - -14
+      join_4:
+      - 0
+      - 0
+      - -14
+    title: Load the joining nuts
+  - action: Set one M6 nut into each working pocket from above. Check all nuts sit
+      below the top surface.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    move:
+      nut_1:
+      - 0
+      - 0
+      - 16
+      nut_2:
+      - 0
+      - 0
+      - 16
+      nut_3:
+      - 0
+      - 0
+      - 16
+      nut_4:
+      - 0
+      - 0
+      - 16
+      nut_5:
+      - 0
+      - 0
+      - 16
+    title: Fill the working pockets
+  - action: Align the four corner holes and lower the cover onto the base.
+    add:
+    - face
+    move:
+      face:
+      - 0
+      - 0
+      - 24
+    title: Fit the face
+  - action: Insert the M3 countersunk screws from the cover side. Tighten evenly,
+      then check the M4 mounting pattern against the case.
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    move:
+      screw_1:
+      - 0
+      - 0
+      - 24
+      screw_2:
+      - 0
+      - 0
+      - 24
+      screw_3:
+      - 0
+      - 0
+      - 24
+      screw_4:
+      - 0
+      - 0
+      - 24
+    title: Secure the cover
+  subtitle: "3 \xD7 3 / screw-together option"
+  title: NZXT captive nut plate
 height: 3
 id: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
 id_no_class: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
@@ -98,9 +231,26 @@ kwargs:
   oomp_run: true
   overhang: true
   overwrite: true
+  part_filter: ''
   piece: assembled
+  printed_pieces:
+  - index: 1
+    name: Pause-print plate
+    plate: 1
+    role: pause
+    source: 3dpr_pause
+  - index: 2
+    name: Screw-together base
+    plate: 2
+    role: base
+    source: 3dpr_base
+  - index: 3
+    name: Retaining cover
+    plate: 3
+    role: face
+    source: 3dpr_face
   radius_name: m6
-  render_previews: false
+  slice_profiles: true
   typ: all
   width: 3
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
@@ -112,8 +262,9 @@ md5_10_upper: E448C91605
 md5_5: e448c
 md5_5_upper: E448C
 md5_6: e448c9
-md5_6_alpha: 8wnux
-md5_6_alpha_upper: 8WNUX
+md5_6_alpha: 8wnuxn
+md5_6_alpha_legacy: 8wnux
+md5_6_alpha_upper: 8WNUXN
 md5_6_upper: E448C9
 name: Oobb Part Holder Computer Component Adapter Plate Nzxt Grid 3 Width 3 Height
   Captive Nut M6 12 Depth 6 Mm Grid
@@ -132,6 +283,22 @@ oobb_details:
   oobb_type: nzxt_grid_adapter_plate
   overhang: true
   piece: assembled
+  printed_pieces:
+  - index: 1
+    name: Pause-print plate
+    plate: 1
+    role: pause
+    source: 3dpr_pause
+  - index: 2
+    name: Screw-together base
+    plate: 2
+    role: base
+    source: 3dpr_base
+  - index: 3
+    name: Retaining cover
+    plate: 3
+    role: face
+    source: 3dpr_face
   radius_name: m6
   run_scad: true
   run_solidcraft: false
@@ -379,6 +546,7 @@ taxonomy_9_upper_length_3: 3_H
 taxonomy_9_upper_length_4: 3_HE
 taxonomy_9_upper_length_5: 3_HEI
 thing:
+  assembly_required: true
   bip_39_2_word_array:
   - tone
   - edge
@@ -392,6 +560,14 @@ thing:
   bip_39_3_word_no_space: toneedgeeasily
   bip_39_3_word_space: tone edge easily
   bip_39_3_word_underscore: tone_edge_easily
+  bip_39_4_word_array:
+  - tone
+  - edge
+  - easily
+  - approve
+  bip_39_4_word_no_space: toneedgeeasilyapprove
+  bip_39_4_word_space: tone edge easily approve
+  bip_39_4_word_underscore: tone_edge_easily_approve
   bip_39_full_array:
   - tone
   - edge
@@ -2700,6 +2876,7 @@ thing:
   - oobb_screw_countersunk_shape_n_type_m4_radius_name_12.2_depth_-15.0_15.0_12.0_pos_top_zz_true_hole_false_nut_include_true_overhang
   - oobb_screw_countersunk_shape_n_type_m4_radius_name_12.2_depth_15.0_-15.0_12.0_pos_top_zz_true_hole_false_nut_include_true_overhang
   - oobb_screw_countersunk_shape_n_type_m4_radius_name_12.2_depth_15.0_15.0_12.0_pos_top_zz_true_hole_false_nut_include_true_overhang
+  cut_stock: false
   depth: 12.0
   description: default nzxt grid adapter plate 3x3x0
   description_extra: m6_radius_name_12.0_depth
@@ -2708,6 +2885,8 @@ thing:
     and working_scad.py
   directory: parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
   display_name: NZXT grid adapter plate, 3 x 3, M6 captive nuts
+  evidence: Existing computer component CAD recipe and mounting data. Physical fit
+    unverified.
   geometry:
     assembly_depth: 12.0
     base_depth: 9.0
@@ -2753,6 +2932,128 @@ thing:
       - 15.0
     width: 3
     width_mm: 44
+  guide:
+    alternatives:
+    - pause
+    hardware:
+      join:
+        extension: .glb
+        id: hardware_nut_m3
+        material: steel
+        name: M3 hex nut
+        quantity: 4
+        repo: oomp_hardware_bolt_version_5
+      nut:
+        extension: .glb
+        id: hardware_nut_m6
+        material: steel
+        name: M6 hex nut
+        quantity: 5
+        repo: oomp_hardware_bolt_version_5
+      screw:
+        extension: .glb
+        id: hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length
+        material: steel
+        name: "M3 \xD7 12 mm countersunk"
+        quantity: 4
+        repo: oomp_hardware_screw_version_5
+    steps:
+    - action: Print plates 2 and 3. Fit M3 nuts into the underside pockets in the
+        base. Keep the four M4 corners clear.
+      add:
+      - base
+      - join_1
+      - join_2
+      - join_3
+      - join_4
+      eye:
+      - 1.15
+      - -1.55
+      - -2.2
+      move:
+        join_1:
+        - 0
+        - 0
+        - -14
+        join_2:
+        - 0
+        - 0
+        - -14
+        join_3:
+        - 0
+        - 0
+        - -14
+        join_4:
+        - 0
+        - 0
+        - -14
+      title: Load the joining nuts
+    - action: Set one M6 nut into each working pocket from above. Check all nuts sit
+        below the top surface.
+      add:
+      - nut_1
+      - nut_2
+      - nut_3
+      - nut_4
+      - nut_5
+      move:
+        nut_1:
+        - 0
+        - 0
+        - 16
+        nut_2:
+        - 0
+        - 0
+        - 16
+        nut_3:
+        - 0
+        - 0
+        - 16
+        nut_4:
+        - 0
+        - 0
+        - 16
+        nut_5:
+        - 0
+        - 0
+        - 16
+      title: Fill the working pockets
+    - action: Align the four corner holes and lower the cover onto the base.
+      add:
+      - face
+      move:
+        face:
+        - 0
+        - 0
+        - 24
+      title: Fit the face
+    - action: Insert the M3 countersunk screws from the cover side. Tighten evenly,
+        then check the M4 mounting pattern against the case.
+      add:
+      - screw_1
+      - screw_2
+      - screw_3
+      - screw_4
+      move:
+        screw_1:
+        - 0
+        - 0
+        - 24
+        screw_2:
+        - 0
+        - 0
+        - 24
+        screw_3:
+        - 0
+        - 0
+        - 24
+        screw_4:
+        - 0
+        - 0
+        - 24
+      title: Secure the cover
+    subtitle: "3 \xD7 3 / screw-together option"
+    title: NZXT captive nut plate
   height: 3
   height_mm: 44
   id: oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
@@ -2773,10 +3074,27 @@ thing:
     oomp_run: true
     overhang: true
     overwrite: true
+    part_filter: ''
     piece: assembled
+    printed_pieces:
+    - index: 1
+      name: Pause-print plate
+      plate: 1
+      role: pause
+      source: 3dpr_pause
+    - index: 2
+      name: Screw-together base
+      plate: 2
+      role: base
+      source: 3dpr_base
+    - index: 3
+      name: Retaining cover
+      plate: 3
+      role: face
+      source: 3dpr_face
     radius_name: m6
-    render_previews: false
     save_type: none
+    slice_profiles: true
     typ: all
     width: 3
   link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_3_width_3_height_captive_nut_m6_12_depth_6_mm_grid
@@ -2789,8 +3107,9 @@ thing:
   md5_5: e448c
   md5_5_upper: E448C
   md5_6: e448c9
-  md5_6_alpha: 8wnux
-  md5_6_alpha_upper: 8WNUX
+  md5_6_alpha: 8wnuxn
+  md5_6_alpha_legacy: 8wnux
+  md5_6_alpha_upper: 8WNUXN
   md5_6_upper: E448C9
   name: Oobb Part Holder Computer Component Adapter Plate Nzxt Grid 3 Width 3 Height
     Captive Nut M6 12 Depth 6 Mm Grid
@@ -2812,6 +3131,22 @@ thing:
     oobb_type: nzxt_grid_adapter_plate
     overhang: true
     piece: assembled
+    printed_pieces:
+    - index: 1
+      name: Pause-print plate
+      plate: 1
+      role: pause
+      source: 3dpr_pause
+    - index: 2
+      name: Screw-together base
+      plate: 2
+      role: base
+      source: 3dpr_base
+    - index: 3
+      name: Retaining cover
+      plate: 3
+      role: face
+      source: 3dpr_face
     radius_name: m6
     run_scad: true
     run_solidcraft: false

@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth
+index: 10
+role: carrier_1
+name: Rear nut carrier 1
+folder: part_10
+plate: 1
+links:
+  a: https://oom.lt/a/3bpc6t_10
+  bip: https://oom.lt/bip/festival_scan_pledge_attack_10
+  md5: https://oom.lt/md5/553806_10
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_10

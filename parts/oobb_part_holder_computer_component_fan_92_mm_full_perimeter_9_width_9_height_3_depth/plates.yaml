@@ -1,0 +1,104 @@
+project: 92 mm fan plate, full perimeter, 9 × 9 OOBB
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: ed258594c8d33019fc363b22bdb8da958002b5c08bb86b30d21dbc33176869c9
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth
+    name: 92 mm fan plate, full perimeter, 9 × 9 OOBB
+    source_stls:
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_1/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_2/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_3/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_4/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_5/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_6/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_7/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_8/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_9/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_10/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_11/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_12/3dpr.stl
+    - parts/oobb_part_holder_computer_component_fan_92_mm_full_perimeter_9_width_9_height_3_depth/part_13/3dpr.stl
+    source_sha256:
+    - 20296c80d42e24bd977f957c0d5161cd0b8fc86969ec339cd10d3a982b713823
+    - 502991301e5cdd36bf8a3f0e40a4d0e5a85010aba2d72b223b1439b7bf1b3227
+    - aa72a3bf69e95eb47cae71fa3d9af6eb709ae3dc395881c6fa8e52613098219e
+    - 6fbcf4c06c2fb1dd4c805d0b5f58e6e7866aca89cc5698d682f66ba69e92348c
+    - 9d3167790a67dafc18f007a6a77d8674a81423666ffd1ba2961b6779821adc52
+    - c66d36127db9dbb1712cb293bd414ee419fd24ccfa747d0cf2d156e765e5661c
+    - 4d8a7ff666d0d66287445ea6ce6b10bef4fb3e9cc7b6988f29720c47bde8221e
+    - 11a712262f44ea5196412a8188b5a6de1e5da473682b16b91f1da9c55469ebfa
+    - 12be4354382cfc1850093fc63d673ffe2922cd99e4e1b6e1585a5560ccc28e02
+    - 6d00fcea69c0b52cfd37eb95a2cb1f60e7689d795fb146dc5b77cdcfd4e23de7
+    - 0372984c44e84a05344a0027c3d8a2353c75e972318e4350c8caae0f55ace3c4
+    - 486ce5a34e7c049862160faea52529a468b70e0bccd07bdbc163faf93cacef73
+    - 9b7d193ea5a80dfb722fc88e6cf2755d98ed76704858730c0beb40a5d760990a
+    objects:
+    - name: Fan plate
+      filament: 1
+    - name: Countersunk insert 1
+      filament: 1
+    - name: Countersunk insert 2
+      filament: 1
+    - name: Countersunk insert 3
+      filament: 1
+    - name: Countersunk insert 4
+      filament: 1
+    - name: Socket insert 1
+      filament: 1
+    - name: Socket insert 2
+      filament: 1
+    - name: Socket insert 3
+      filament: 1
+    - name: Socket insert 4
+      filament: 1
+    - name: Rear nut carrier 1
+      filament: 1
+    - name: Rear nut carrier 2
+      filament: 1
+    - name: Rear nut carrier 3
+      filament: 1
+    - name: Rear nut carrier 4
+      filament: 1
+    printed_pieces: 13
+    notes: Use either four countersunk or four socket inserts, plus the four rear
+      nut carriers.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+format: oobb-print-projects-v1
+scope: part
+template: source_file/print_profiles/default.3mf
+template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
+slice_validation:
+- file: working.3mf
+  sha256: ed258594c8d33019fc363b22bdb8da958002b5c08bb86b30d21dbc33176869c9
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 13
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3577664
+    warnings: ''
+    pause_after_mm: []

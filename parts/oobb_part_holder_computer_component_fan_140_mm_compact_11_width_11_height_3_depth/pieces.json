@@ -1,0 +1,184 @@
+[
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 1,
+    "role": "plate",
+    "name": "Fan plate",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_1",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_1",
+      "md5": "https://oom.lt/md5/553806_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_1"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 2,
+    "role": "countersunk_1",
+    "name": "Countersunk insert 1",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_2",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_2",
+      "md5": "https://oom.lt/md5/553806_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_2"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 3,
+    "role": "countersunk_2",
+    "name": "Countersunk insert 2",
+    "folder": "part_3",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_3",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_3",
+      "md5": "https://oom.lt/md5/553806_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_3"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 4,
+    "role": "countersunk_3",
+    "name": "Countersunk insert 3",
+    "folder": "part_4",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_4",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_4",
+      "md5": "https://oom.lt/md5/553806_4",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_4"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 5,
+    "role": "countersunk_4",
+    "name": "Countersunk insert 4",
+    "folder": "part_5",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_5",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_5",
+      "md5": "https://oom.lt/md5/553806_5",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_5"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 6,
+    "role": "socket_1",
+    "name": "Socket insert 1",
+    "folder": "part_6",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_6",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_6",
+      "md5": "https://oom.lt/md5/553806_6",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_6"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 7,
+    "role": "socket_2",
+    "name": "Socket insert 2",
+    "folder": "part_7",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_7",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_7",
+      "md5": "https://oom.lt/md5/553806_7",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_7"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 8,
+    "role": "socket_3",
+    "name": "Socket insert 3",
+    "folder": "part_8",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_8",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_8",
+      "md5": "https://oom.lt/md5/553806_8",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_8"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 9,
+    "role": "socket_4",
+    "name": "Socket insert 4",
+    "folder": "part_9",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_9",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_9",
+      "md5": "https://oom.lt/md5/553806_9",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_9"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 10,
+    "role": "carrier_1",
+    "name": "Rear nut carrier 1",
+    "folder": "part_10",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_10",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_10",
+      "md5": "https://oom.lt/md5/553806_10",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_10"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 11,
+    "role": "carrier_2",
+    "name": "Rear nut carrier 2",
+    "folder": "part_11",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_11",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_11",
+      "md5": "https://oom.lt/md5/553806_11",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_11"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 12,
+    "role": "carrier_3",
+    "name": "Rear nut carrier 3",
+    "folder": "part_12",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_12",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_12",
+      "md5": "https://oom.lt/md5/553806_12",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_12"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth",
+    "index": 13,
+    "role": "carrier_4",
+    "name": "Rear nut carrier 4",
+    "folder": "part_13",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/3bpc6t_13",
+      "bip": "https://oom.lt/bip/festival_scan_pledge_attack_13",
+      "md5": "https://oom.lt/md5/553806_13",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_13"
+    }
+  }
+]

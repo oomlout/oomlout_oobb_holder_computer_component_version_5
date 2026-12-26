@@ -1,0 +1,37 @@
+# ATX 2.2 Figure 3 dimensions in inches, converted to mm from the left and rear edges.
+# The drawing datum A is 0.650 in from the left and 0.400 in from the rear.
+id: computer_component_mother_board_atx
+mother_board_dimensions:
+  width_mm: 304.80
+  depth_mm: 243.84
+  hole_diameter_mm: 3.96
+  mounts:
+  - label: A
+    x_from_left_mm: 16.51
+    y_from_rear_mm: 10.16
+  - label: C
+    x_from_left_mm: 140.97
+    y_from_rear_mm: 10.16
+  - label: F
+    x_from_left_mm: 298.45
+    y_from_rear_mm: 33.02
+  - label: G
+    x_from_left_mm: 16.51
+    y_from_rear_mm: 165.10
+  - label: H
+    x_from_left_mm: 140.97
+    y_from_rear_mm: 165.10
+  - label: J
+    x_from_left_mm: 298.45
+    y_from_rear_mm: 165.10
+  - label: K
+    x_from_left_mm: 16.51
+    y_from_rear_mm: 237.49
+  - label: L
+    x_from_left_mm: 140.97
+    y_from_rear_mm: 237.49
+  - label: M
+    x_from_left_mm: 298.45
+    y_from_rear_mm: 237.49
+sources:
+  ATX Specification v2.2, Figures 2 and 3: https://analytika.sk/fileadmin/user_upload/developer_specs_atx2_2.PDF#page=10

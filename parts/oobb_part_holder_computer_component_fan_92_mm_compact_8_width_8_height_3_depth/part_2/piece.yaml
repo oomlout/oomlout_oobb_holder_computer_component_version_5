@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth
+index: 2
+role: countersunk_1
+name: Countersunk insert 1
+folder: part_2
+plate: 1
+links:
+  a: https://oom.lt/a/2u914n_2
+  bip: https://oom.lt/bip/emotion_flush_circle_drink_2
+  md5: https://oom.lt/md5/48cb38_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_92_mm_compact_8_width_8_height_3_depth_2

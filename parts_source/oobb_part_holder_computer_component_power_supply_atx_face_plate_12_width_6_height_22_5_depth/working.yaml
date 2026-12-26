@@ -1,0 +1,274 @@
+assembly_required: true
+cut_stock: false
+display_name: ATX power supply faceplate with M6 and M3 top and side rails
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
+geometry:
+  bolt_floor_mm: 1.5
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_clearance_mm: 1.5
+  edge_radius_mm: 1.5
+  face_depth_mm: 3.0
+  front_x_mm:
+  - -67.5
+  - -37.5
+  - -7.5
+  - 22.5
+  - 52.5
+  front_z_mm: 93.5
+  height_mm: 101
+  m3_x_mm:
+  - -60.0
+  - -45.0
+  - -30.0
+  - -15.0
+  - 0.0
+  - 15.0
+  - 30.0
+  - 45.0
+  - 60.0
+  mount_pad_radius_mm: 6.0
+  mounts:
+  - label: A
+    x_mm: -69.0
+    z_mm: 80
+  - label: B
+    x_mm: 69.0
+    z_mm: 80
+  - label: C
+    x_mm: -69.0
+    z_mm: 16
+  - label: D
+    x_mm: 45.0
+    z_mm: 6
+  nut_depth_mm: 5.5
+  nut_floor_mm: 2.5
+  pitch_mm: 15
+  psu_height_mm: 86
+  rail_bottom_mm: 87.5
+  rail_depth_mm: 22.5
+  rail_height_mm: 13.5
+  screw_clearance_mm: 4.0
+  side_rails:
+    centre_x_mm: 82.5
+    clearance_mm: 2.0
+    front_z_mm:
+    - 93.5
+    - 63.5
+    - 33.5
+    inner_x_mm: 77.0
+    m3_z_mm:
+    - 86.0
+    - 71.0
+    - 56.0
+    - 41.0
+    - 26.0
+    outer_width_mm: 180
+    rail_width_mm: 13.0
+    side_z_mm:
+    - 78.5
+    - 48.5
+    - 18.5
+    stations: 6
+  slot_width_3dpr_mm: 10.2438
+  stations: 10
+  top_x_mm:
+  - -52.5
+  - -22.5
+  - 7.5
+  - 37.5
+  - 67.5
+  top_y_mm: 15
+  width_mm: 150
+guide:
+  hardware:
+    nut:
+      extension: .glb
+      id: hardware_nut_m6
+      material: steel
+      name: M6 hex nut
+      quantity: 11
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      extension: .glb
+      id: hardware_computer_screw_hex_flange_head_philips_metal_number_6_32_unc_6_mm_length
+      material: steel
+      name: '#6-32 × 6 mm flange'
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+    supply:
+      extension: .stl
+      id: computer_component_power_supply_atx
+      material: black
+      name: ATX power supply
+      quantity: 1
+      repo: oomp_computer_version_5
+  steps:
+  - action: Place the open frame with the long mounting rail above the asymmetric
+      screw pattern.
+    add:
+    - power_supply_face_plate
+    move: {}
+    title: Orient the frame
+  - action: Push each nut along its slot from the rear edge. Seat the flats fully
+      before fitting the frame.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    - nut_6
+    - nut_7
+    - nut_8
+    - nut_9
+    - nut_10
+    - nut_11
+    eye:
+    - 1.15
+    - 1.55
+    - 1.2
+    move:
+      nut_1:
+      - 0
+      - 22
+      - 0
+      nut_10:
+      - 0
+      - 22
+      - 0
+      nut_11:
+      - 0
+      - 22
+      - 0
+      nut_2:
+      - 0
+      - 22
+      - 0
+      nut_3:
+      - 0
+      - 22
+      - 0
+      nut_4:
+      - 0
+      - 22
+      - 0
+      nut_5:
+      - 0
+      - 22
+      - 0
+      nut_6:
+      - 0
+      - 22
+      - 0
+      nut_7:
+      - 0
+      - 22
+      - 0
+      nut_8:
+      - 0
+      - 22
+      - 0
+      nut_9:
+      - 0
+      - 22
+      - 0
+    title: Load the captive nuts
+  - action: Align the four asymmetric holes to the rear panel. Keep the rail clear
+      of the supply housing.
+    add:
+    - supply
+    move:
+      supply:
+      - 0
+      - 50
+      - 0
+    title: Match the power supply
+  - action: 'Fit four #6-32 screws from the outside. The illustrated 6 mm length is
+      an example. Check the permitted engagement for your supply before fitting.'
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    move:
+      screw_1:
+      - 0
+      - -21
+      - 0
+      screw_2:
+      - 0
+      - -21
+      - 0
+      screw_3:
+      - 0
+      - -21
+      - 0
+      screw_4:
+      - 0
+      - -21
+      - 0
+    title: Fit the frame
+  subtitle: Top and side rails
+  title: ATX power supply plate
+mounting_sources:
+  ATX/ATX12V Power Supply Design Guide v1.1, Figure 4, page 23: https://xdevs.com/doc/Standards/ATX/ATX12V_Power_Supply_Design_Guide_Rev1.1.pdf#page=23
+oobb_details:
+  border_mm: 6.0
+  corner_radius_mm: 7.0
+  edge_clearance_mm: 1.5
+  edge_radius_mm: 1.5
+  face_depth_mm: 3.0
+  oobb_type: power_supply_face_plate
+  overhang: true
+  power_supply:
+    depth_mm: 140
+    fan_face: rear
+    fan_size_mm: 80
+    height_mm: 86
+    marker_depth_mm: 4
+    marker_diameter_mm: 3.5
+    mounts:
+    - label: A
+      x_from_left_mm: 6
+      z_from_base_mm: 80
+    - label: B
+      x_from_left_mm: 144
+      z_from_base_mm: 80
+    - label: C
+      x_from_left_mm: 6
+      z_from_base_mm: 16
+    - label: D
+      x_from_left_mm: 120
+      z_from_base_mm: 6
+    thread: '#6-32 UNC-2B'
+    width_mm: 150
+  printed_pieces:
+  - index: 1
+    name: Power supply face plate
+    plate: 1
+    role: power_supply_face_plate
+    source: 3dpr
+  resolution: 48
+  run_scad: true
+  run_solidcraft: false
+  screw_clearance_mm: 4.0
+  side_clearance_mm: 0.5
+  side_rails: true
+oobb_type: power_supply_face_plate
+power_supply_oomp_id: computer_component_power_supply_atx
+taxonomy_1: oobb
+taxonomy_10: 6_height
+taxonomy_11: 22_5_depth
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: holder
+taxonomy_4: computer
+taxonomy_5: component
+taxonomy_6: power_supply
+taxonomy_7: atx
+taxonomy_8: face_plate
+taxonomy_9: 12_width

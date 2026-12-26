@@ -11,6 +11,8 @@ def main(**kwargs):
     depth = kwargs.get("fan_plate_depth_mm", 3.0)
     head_clearance_radius = kwargs.get("fan_plate_m6_head_clearance_mm", 6.5)
     fan_screw_hole_diameter = kwargs.get("fan_plate_screw_hole_diameter_mm", 5.5)
+    socket_cap_diameter = kwargs.get("socket_cap_diameter_mm", 8.0)
+    socket_cap_depth = kwargs.get("socket_cap_depth_mm", 1.5)
     screw_reference = kwargs.get("fan_plate_screw_reference", "https://media.startech.com/cms/pdfs/fanscrew_datasheet.pdf")
     min_web = kwargs.get("fan_plate_min_web_mm", 1.6)
     pitch = oobb.gv("osp")
@@ -55,6 +57,8 @@ def main(**kwargs):
                     "variant": variant,
                     "m6_head_clearance_mm": head_clearance_radius,
                     "fan_screw_hole_diameter_mm": fan_screw_hole_diameter,
+                    "socket_cap_diameter_mm": socket_cap_diameter,
+                    "socket_cap_depth_mm": socket_cap_depth,
                     "min_web_mm": min_web,
                     "overhang": True,
                     "run_scad": True,

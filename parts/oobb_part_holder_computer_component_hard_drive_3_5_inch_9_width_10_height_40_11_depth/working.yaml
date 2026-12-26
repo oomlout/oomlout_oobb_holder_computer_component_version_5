@@ -1,3 +1,4 @@
+assembly_required: true
 bip_39_2_word_array:
 - stone
 - obvious
@@ -11,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: stoneobviouscrouch
 bip_39_3_word_space: stone obvious crouch
 bip_39_3_word_underscore: stone_obvious_crouch
+bip_39_4_word_array:
+- stone
+- obvious
+- crouch
+- spy
+bip_39_4_word_no_space: stoneobviouscrouchspy
+bip_39_4_word_space: stone obvious crouch spy
+bip_39_4_word_underscore: stone_obvious_crouch_spy
 bip_39_full_array:
 - stone
 - obvious
@@ -28,6 +37,7 @@ bip_39_full_no_space: stoneobviouscrouchspydismisspilotlicensemarchuncleclapostr
 bip_39_full_space: stone obvious crouch spy dismiss pilot license march uncle clap
   ostrich reform
 bip_39_full_underscore: stone_obvious_crouch_spy_dismiss_pilot_license_march_uncle_clap_ostrich_reform
+cut_stock: false
 depth: 40.11
 directory: parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
 display_name: 3.5-inch drive tray with OOBB side flanges
@@ -57,7 +67,72 @@ drive: &id001
   width_max_mm: 101.85
   width_mm: 101.6
 drive_oomp_id: computer_component_hard_drive_3_5_inch
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 extra: 3_5_inch
+guide:
+  hardware:
+    drive:
+      extension: .stl
+      id: computer_component_hard_drive_3_5_inch
+      material: black
+      name: 3.5 inch drive
+      quantity: 1
+      repo: oomp_computer_version_5
+    screw:
+      extension: .glb
+      id: hardware_computer_screw_flat_head_philips_metal_number_6_32_unc_6_mm_length
+      material: steel
+      name: "#6-32 \xD7 6 mm flat head"
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+  steps:
+  - action: Clear the four countersinks and check the support pads. Keep the cable
+      end open.
+    add:
+    - drive_tray
+    move: {}
+    title: Prepare the holder
+  - action: Seat the drive on the four raised pads. Match the underside pattern before
+      inserting screws. The black block shows the reference envelope.
+    add:
+    - drive
+    move:
+      drive:
+      - 0
+      - 0
+      - 32
+    title: Align the drive
+  - action: "Insert four #6-32 \xD7 6 mm flat head screws from below. Confirm the\
+      \ actual thread depth and check the cable opening before tightening."
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    eye:
+    - 1.1
+    - -1.55
+    - -2
+    move:
+      screw_1:
+      - 0
+      - 0
+      - -20
+      screw_2:
+      - 0
+      - 0
+      - -20
+      screw_3:
+      - 0
+      - 0
+      - -20
+      screw_4:
+      - 0
+      - 0
+      - -20
+    title: Fit the drive screws
+  subtitle: Four underside fasteners / SATA edge at the rear
+  title: 3.5-inch drive tray
 height: 10
 id: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
 id_no_class: oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth
@@ -104,7 +179,14 @@ kwargs:
   overhang: true
   overwrite: true
   pad_height_mm: 1.0
-  render_previews: false
+  part_filter: ''
+  printed_pieces:
+  - index: 1
+    name: Drive tray
+    plate: 1
+    role: drive_tray
+    source: 3dpr
+  slice_profiles: true
   stack_air_gap_mm: 10.0
   typ: all
   wall_mm: 3.0
@@ -118,8 +200,9 @@ md5_10_upper: D65314D0E9
 md5_5: d6531
 md5_5_upper: D6531
 md5_6: d65314
-md5_6_alpha: 8d1xw
-md5_6_alpha_upper: 8D1XW
+md5_6_alpha: 8d1xwm
+md5_6_alpha_legacy: 8d1xw
+md5_6_alpha_upper: 8D1XWM
 md5_6_upper: D65314
 name: Oobb Part Holder Computer Component Hard Drive 3 5 Inch 9 Width 10 Height 40
   11 Depth
@@ -139,6 +222,12 @@ oobb_details:
   oobb_type: drive_tray
   overhang: true
   pad_height_mm: 1.0
+  printed_pieces:
+  - index: 1
+    name: Drive tray
+    plate: 1
+    role: drive_tray
+    source: 3dpr
   run_scad: true
   run_solidcraft: false
   stack_air_gap_mm: 10.0

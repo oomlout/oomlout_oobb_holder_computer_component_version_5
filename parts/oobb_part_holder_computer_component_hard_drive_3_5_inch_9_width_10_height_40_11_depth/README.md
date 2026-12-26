@@ -1,5 +1,9 @@
 # 3.5-inch drive tray with OOBB side flanges
 
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_computer_component_version_5/parts/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf)
+
+[Print project](working.3mf) · [Production STL](3dpr.stl) · [OpenSCAD](3dpr.scad) · [Design definition](../../config/part_details/oobb_part_holder_computer_component_hard_drive_3_5_inch_9_width_10_height_40_11_depth/working.yaml) · [Build notes](README_AI.md)
+
 AI-generated CAD and instructions. Physical fit has not been tested.
 
 ## Summary
@@ -9,6 +13,28 @@ AI-generated CAD and instructions. Physical fit has not been tested.
 OOBB grid 9 x 10; outside footprint 134 x 149 mm. Clearance is 1 mm per side beyond the maximum-width envelope. Front and rear remain open.
 
 ## Parts
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | 3.5-inch drive tray with OOBB side flanges | 1 | Print one copy in its supplied orientation. |
+
+[Plate details (YAML)](plates.yaml)
+
+### Individual pieces
+
+Select a picture or name for the piece files. The printed codes depend on the external oom.lt directory. If a code does not resolve, use the name instead.
+
+| Preview | Piece | Plate | Downloads | Code |
+| --- | --- | ---: | --- | --- |
+| [<img src="part_1/3dpr.png" width="96" alt="Piece 1">](part_1/) | [1. Drive tray](part_1/) | 1 | [STL](part_1/3dpr.stl) · [SCAD](part_1/3dpr.scad) | [8d1xwm_1](https://oom.lt/a/8d1xwm_1) |
+
+### Components and fit
 
 Drive OOMP ID: [`computer_component_hard_drive_3_5_inch`](https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_hard_drive_3_5_inch/).
 
@@ -37,4 +63,32 @@ Bottom-hole X centres: [-47.625, 47.625] mm about the drive centreline. Y centre
 
 [Mounting drawing](https://www.seagate.com/www-content/product-content/video_3_5_pipeline-fam/pipeline-hd/video-3-5-hdd/en-us/docs/100805921a.pdf). 100805921 Rev A, Figure 2, printed p.22 (PDF p.23). Four-hole legacy bottom pattern; not a universal high-capacity-drive pattern.
 
-Regenerate from the project root with `python action_make_all.py`. Editable declarations are in `working_populate_drive.py`; sourced drive datums are in `working_drive_dimensions.py`; geometry is in `working_scad.py`. Individual nominal and print-adjusted SCAD/STL files live here. Native CAD/STEP export is disabled for these parts because the configured helper rejects the underside countersink Booleans.
+Regenerate from the project root with `python action_make_all.py`. Editable declarations are in the linked design definition; sourced drive datums are in `working_drive_dimensions.py`; geometry is in `working_scad.py`. Individual nominal and print-adjusted SCAD/STL files live here. Native CAD/STEP export is disabled for these parts because the configured helper rejects the underside countersink Booleans.
+
+## Illustrated assembly
+
+Check the [inventory](assembly/parts.csv) and clear the printed holes and pockets before fitting the hardware.
+
+### 1. Prepare the holder
+
+Clear the four countersinks and check the support pads. Keep the cable end open.
+
+[Drive tray](part_1/) ([8d1xwm_1](https://oom.lt/a/8d1xwm_1))
+
+[<img src="assembly/cards/step_01.png" width="520" alt="Step 1">](assembly/cards/step_01.png)
+
+### 2. Align the drive
+
+Seat the drive on the four raised pads. Match the underside pattern before inserting screws. The black block shows the reference envelope.
+
+[3.5 inch drive](https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/computer_component_hard_drive_3_5_inch) ([r9glal](https://oom.lt/a/r9glal))
+
+[<img src="assembly/cards/step_02.png" width="520" alt="Step 2">](assembly/cards/step_02.png)
+
+### 3. Fit the drive screws
+
+Insert four #6-32 × 6 mm flat head screws from below. Confirm the actual thread depth and check the cable opening before tightening.
+
+[4 × #6-32 × 6 mm flat head](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_computer_screw_flat_head_philips_metal_number_6_32_unc_6_mm_length) ([kx1bsp](https://oom.lt/a/kx1bsp))
+
+[<img src="assembly/cards/step_03.png" width="520" alt="Step 3">](assembly/cards/step_03.png)

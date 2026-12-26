@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth
+index: 1
+role: plate
+name: Fan plate
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/20bqxj_1
+  bip: https://oom.lt/bip/accident_illness_material_code_1
+  md5: https://oom.lt/md5/016e26_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_120_mm_compact_10_width_10_height_3_depth_1

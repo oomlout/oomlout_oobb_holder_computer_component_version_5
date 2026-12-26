@@ -1,6 +1,6 @@
 """Deterministic exports, mesh checks, studio previews and part instructions."""
 import working_export
-import working_documentation
+
 
 
 def main(**kwargs):
@@ -10,7 +10,16 @@ def main(**kwargs):
     settings["render_previews"] = render_previews
     working_export.main(**settings)
     if write_documentation:
-        working_documentation.main(**settings)
+        import working_pieces
+        import working_3mf
+        import working_assembly
+        import working_catalogue
+        working_pieces.main(**settings)
+        working_3mf.main(**settings)
+        working_assembly.main(**settings)
+        working_catalogue.main(**settings)
+        import working_verify
+        working_verify.main(**settings)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,26 @@
+# Refresh from the computer catalogue with python working_populate_power_supply.py.
+id: computer_component_power_supply_atx
+power_supply_dimensions:
+  depth_mm: 140
+  fan_face: rear
+  fan_size_mm: 80
+  height_mm: 86
+  marker_depth_mm: 4
+  marker_diameter_mm: 3.5
+  mounts:
+  - label: A
+    x_from_left_mm: 6
+    z_from_base_mm: 80
+  - label: B
+    x_from_left_mm: 144
+    z_from_base_mm: 80
+  - label: C
+    x_from_left_mm: 6
+    z_from_base_mm: 16
+  - label: D
+    x_from_left_mm: 120
+    z_from_base_mm: 6
+  thread: '#6-32 UNC-2B'
+  width_mm: 150
+sources:
+  ATX/ATX12V Power Supply Design Guide v1.1, Figure 4, page 23: https://xdevs.com/doc/Standards/ATX/ATX12V_Power_Supply_Design_Guide_Rev1.1.pdf#page=23

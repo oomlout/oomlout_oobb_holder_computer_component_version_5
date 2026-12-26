@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth
+index: 7
+role: socket_2
+name: Socket insert 2
+folder: part_7
+plate: 1
+links:
+  a: https://oom.lt/a/bx0fbx_7
+  bip: https://oom.lt/bip/anchor_ten_tag_cheese_7
+  md5: https://oom.lt/md5/087bdf_7
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_80_mm_full_perimeter_8_width_8_height_3_depth_7

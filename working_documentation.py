@@ -23,7 +23,7 @@ AI-generated CAD and instructions. Physical fit has not been tested.
 - One {data["radius_name"].upper()} captive-nut plate, with {len(data["nuts"])} working nut pockets.
 - {len(data["nuts"])} matching hex nuts, captured beneath a {data["face_depth"]:g} mm cover.
 - Four countersunk M4 mounting screws, with length chosen for the plate, case panel and receiving hardware.
-- For the screw-together version: {len(screw_data["fasteners"])} M3 countersunk assembly screws and {len(screw_data["fasteners"])} M3 hex nuts. M3 x 12 mm suits the 12 mm M6 plate.
+- For the screw-together version use {len(screw_data["fasteners"])} M3 × {part.get("guide", {}).get("screw_length_mm", 12)} mm countersunk assembly screws and {len(screw_data["fasteners"])} M3 hex nuts. Check rear clearance.
 
 The grid pitch is the user's measurement, not a manufacturer-verified NZXT specification. X/Y coordinates share the plate's centre as their origin. A 6 mm pitch does not mean a fixed 6 x 6 mm mounting square.
 
@@ -41,7 +41,7 @@ Design adapted from [the version-five captive-nut plate](https://github.com/ooml
 
 The four original corner nuts are removed even when the corresponding M4 hole shifts inward. Additional pockets omitted to retain a wall around an M4 shaft: {data["omitted_interfering_nuts"] or "none"}. This can occur with M3 half-grid nuts on even plate sizes.
 
-Add a size with `python action_add_nzxt_grid.py --width 5 --height 4 --nut m6`. Use `--nut m3` for the half-grid version. `--no-build` saves the declaration only. Sizes persist in `working_nzxt_grid.yaml`; `python action_make_all.py` regenerates all declared plates. Width and height can be any integer at least 2; a one-unit width cannot accommodate four separate M4 countersunk corners.
+Add a size with `python action_add_nzxt_grid.py --width 5 --height 4 --nut m6`. Use `--nut m3` for the half-grid version. `--no-build` saves the declaration only. Sizes persist under `config/part_details/`; `python action_make_all.py` regenerates all declared plates. Width and height can be any integer at least 2; a one-unit width cannot accommodate four separate M4 countersunk corners.
 
 SCAD and STL files are supplied individually: `3dpr` and `true` are single-body pause prints; `_base` and `_face` are the screw-together pieces; `_pair` contains both. Only the screw-together version has the additional joining holes. Joining screw centres: {screw_data["fasteners"]} mm.
 
@@ -89,7 +89,7 @@ The inner plate has {len(data["m6_locations"])} M6 and {len(data["m3_locations"]
 
 The lower recess is {outer["bolt_socket_depth_mm"]:g} mm deep at the seat. Use a bolt head {outer["bolt_head_min_height_mm"]:g}–{outer["bolt_head_max_height_mm"]:g} mm tall.
 
-Regenerate with `python action_make_all.py`. Declarations are in `working_graphics_card_support.py`. Geometry and limits are in `components/graphics_card_support/working.py`. [M6 hex-head bolt dimensions](https://www.asmc.net/m6-x-1-00-x-100-mm-ft-coarse-thread-din-933-iso-4017-class-8-8-hex-cap-screw-bolt-medium-carbon-steel-zinc-plated/)
+Regenerate with `python action_make_all.py`. Source dimensions are in the linked design definition. Geometry and limits are in `components/graphics_card_support/working.py`. [M6 hex-head bolt dimensions](https://www.asmc.net/m6-x-1-00-x-100-mm-ft-coarse-thread-din-933-iso-4017-class-8-8-hex-cap-screw-bolt-medium-carbon-steel-zinc-plated/)
 '''
 
 
@@ -108,15 +108,35 @@ def mother_board_page(**kwargs):
     reuse_text = ""
     if skeleton:
         layout_text = (f'\n\nThe M3 and M6 hole rows sit in a {skeleton["perimeter_band_mm"]:g} mm perimeter band. '
-                       f'Alternate M6 holes have underside hex nut pockets with flats parallel to the edge and `overhang=True`. '
+                       'Alternate M6 holes have underside hex nut pockets with flats parallel to the edge and `overhang=True`. '
+                       'Print clearance joins the tips of those pockets to adjacent M3 holes near the underside. '
                        f'The {skeleton["rib_width_mm"]:g} mm standoff ribs meet the frame at right angles and have rounded free ends. '
                        f'Both halves of each lap are {skeleton["tongue_width_mm"]:g} mm wide, with square roots and '
                        f'R{skeleton["joint_corner_radius_mm"]:g} tips. '
+                       f'The lap pockets stop at least {skeleton["joint_perimeter_gap_mm"]:g} mm short of the perimeter band. '
                        'The open areas give access to the underside of the board.')
         reuse_text = ('\n\nFor another board size, pass its catalogue record and OOBB grid width and height to '
                       '`make_part` in [working_populate_mother_board_plate.py](../../working_populate_mother_board_plate.py). '
-                      'Set the plate thickness, perimeter band, rib width and lap width in the same declaration.')
-    source_title, source_url = next(iter(part["mounting_sources"].items()))
+                      'Set the plate thickness, perimeter band, rib width, lap width and lap clearance to the perimeter in the same declaration.')
+    sources = " ".join(f"[{title}]({url})" for title, url in part["mounting_sources"].items())
+    catalogue = f'https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/{part["mother_board_oomp_id"]}'
+    reference = f"The board follows the [generic computer catalogue record]({catalogue}). {sources}"
+    if part.get("micro_board_oomp_id"):
+        micro_catalogue = f'https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/{part["micro_board_oomp_id"]}'
+        reference = (f'[ATX]({catalogue}) and [MicroATX]({micro_catalogue}) share a rear and right edge. '
+                     f'The [ATX mounting data](../../source_file/atx_mounting.yaml) comes from Figure 3. {sources}')
+        layout_text += f'''
+
+## Choosing the standoffs
+
+View the board face with the rear I/O edge at the top, as in the plan view. Each recessed triangle points to a MicroATX hole. Six of these holes also fit ATX. Fit standoffs only where the actual PCB has mounting holes.
+
+| Board | Standoff positions | How to find them |
+| --- | --- | --- |
+| ATX | {", ".join(data["atx_mounts"])} | Use the unmarked left column and the two rightmost columns. |
+| MicroATX | {", ".join(data["micro_atx_mounts"])} | Use the nine holes marked with triangles. |
+
+For ATX, leave B, R and S empty. These are the three marked holes between the left column and the centre seam, away from the seam rail.'''
     return f'''# {part["display_name"]}
 
 ![Assembled plate](3dpr.png)
@@ -139,9 +159,9 @@ The underside joint and standoff nut pockets use `overhang=True`. The nominal sc
 
 ## Source and regeneration
 
-The board follows the [generic computer catalogue record](https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/{part["mother_board_oomp_id"]}). [{source_title}]({source_url})
+{reference}
 
-Run `python action_make_all.py` to regenerate the assembly and the individual quadrants. To refresh the mounting pattern after a computer catalogue edit, rebuild the computer record and run `python working_populate_mother_board_plate.py` here before make-all.{reuse_text}
+Run `python action_make_all.py` to regenerate the assembly and the individual quadrants. To refresh the mounting pattern after a computer catalogue edit, rebuild the computer record and run `python working_populate_mother_board_plate.py` here, then transfer the checked dimensions to the design definition before make-all.{reuse_text}
 '''
 
 
@@ -168,21 +188,69 @@ The screw rail is {data["screw_rail_z_mm"]:g} mm above the frame. Verify that ea
 
 ## Regeneration and dimensions
 
-Run `python action_make_all.py` to regenerate the SCAD, STL and preview. Adjust the standoff height in [working_populate_expansion_card_adapter.py](../../working_populate_expansion_card_adapter.py). The slot and fastener datums are in [working_expansion_card_adapter.py](../../working_expansion_card_adapter.py) and are referenced to the board's left and rear edges.
+Run `python action_make_all.py` to regenerate the SCAD, STL and preview. Adjust the standoff height in the linked design definition. The slot and fastener datums are in [working_expansion_card_adapter.py](../../working_expansion_card_adapter.py) and are referenced to the board's left and rear edges.
 
 {sources}
 '''
 
 
+def power_supply_page(**kwargs):
+    part = kwargs["part"]
+    data = part["geometry"]
+    psu = part["oobb_details"]["power_supply"]
+    sources = " ".join(f"[{title}]({url})" for title, url in part["mounting_sources"].items())
+    sides = data.get("side_rails")
+    side_text = ""
+    top_start = "from the left"
+    if sides:
+        top_start = "from the left, excluding the two corner holes"
+        side_text = f'''
+
+## Side rails
+
+The frame is {sides["outer_width_mm"]:g} mm wide. The rails leave {sides["clearance_mm"]:g} mm clearance on each side of the PSU. Each side has {sides["stations"]} M6 positions on {data["pitch_mm"]:g} mm centres, starting at the top corner.
+
+Count down from either corner. Odd positions take front-to-back bolts. Even positions take bolts from the side through the full rail width and a captive M6 nut. Slide the nuts in from the rear edge with their flats against the slot walls. Keep bolt tips clear of the PSU.
+
+The {len(sides["m3_z_mm"])} intermediate M3 positions on each side accept a screw from the front or the side. The two M3 holes where the top row joins the side rails accept front screws only.'''
+    return f'''# {part["display_name"]}
+
+![ATX faceplate in installed orientation](3dpr.png)
+
+The open frame fits the {data["width_mm"]:g} × {data["psu_height_mm"]:g} mm mounting face. Its lower edge sits level with the PSU base. The top rail projects {data["rail_depth_mm"] - data["face_depth_mm"]:g} mm over the housing with {data["edge_clearance_mm"]:g} mm clearance underneath. The top edge sits {data["height_mm"] - data["psu_height_mm"]:g} mm above the housing.
+
+The frame and window have R{data["corner_radius_mm"]:g} corners. Exposed rims have R{data["edge_radius_mm"]:g} roundovers. The mounting face sits flat against the PSU.{side_text}
+
+## Print and fit
+
+1. Print [3dpr.stl](3dpr.stl) with the outer face on the bed. [true.stl](true.stl) shows the installed orientation with the table at Z = 0.
+2. Match the four asymmetric holes to the PSU. Fit {psu["thread"].split("-2B")[0]} screws through the straight {data["screw_clearance_mm"]:g} mm clearance holes. The heads sit on the outside of the {data["face_depth_mm"]:g} mm faceplate. Choose the length for the permitted engagement of your PSU.
+3. Slide M6 nuts into the slots from the edge above the housing. Push each nut to the closed hex end. The printed channels are {data["slot_width_3dpr_mm"]:.2f} mm across the flats and use `clearance="side"` and `overhang=True`.
+4. Count top stations {top_start} while facing the mounting screws. Odd stations take front-to-back M6 bolts. Even stations take M6 bolts from above, {data["top_y_mm"]:g} mm in from the outer face. These holes pass through the captive nuts and the full {data["rail_height_mm"]:g} mm rail. Size the bolts so their tips clear the PSU housing.
+5. The {len(data["m3_x_mm"])} intermediate positions take M3 screws from the front or the top. Each pair of bores intersects, so use one direction at a time per position. The vertical M3 holes stop {data["bolt_floor_mm"]:g} mm above the underside of the top rail.
+
+## Dimensions and regeneration
+
+The [generic ATX PSU](https://github.com/oomlout/oomp_computer_version_5/tree/main/parts/{part["power_supply_oomp_id"]}) supplies the housing dimensions and mounting pattern. The window clears the reference vents, switch and inlet. Physical fit has yet to be tested. {sources}
+
+Run `python action_make_all.py` to rebuild the files. To refresh the [mounting data](../../source_file/atx_power_supply_mounting.yaml) from the sibling computer catalogue, run `python working_populate_power_supply.py` and transfer the reviewed dimensions to the design definition.
+'''
+
+
 def main(**kwargs):
     parts_root = Path(kwargs.get("parts_root", "parts"))
-    ddict_parts = []
+    part_filter = kwargs.get("part_filter", kwargs.get("filter", ""))
     for path in sorted(parts_root.glob("*/working.yaml")):
+        if part_filter not in path.parent.name:
+            continue
         part = yaml.safe_load(path.read_text(encoding="utf-8"))
         if part.get("oobb_type") not in ("drive_adapter", "drive_tray", "nzxt_grid_adapter_plate",
-                                        "graphics_card_support", "mother_board_plate", "expansion_card_adapter"):
+                                        "graphics_card_support", "mother_board_plate", "expansion_card_adapter",
+                                        "power_supply_face_plate"):
             continue
-        ddict_parts.append(part)
+        if part["oobb_type"] == "power_supply_face_plate":
+            (path.parent / "README.md").write_text(power_supply_page(part=part), encoding="utf-8")
+            continue
         if part["oobb_type"] == "graphics_card_support":
             (path.parent / "README.md").write_text(graphics_card_page(part=part), encoding="utf-8")
             continue
@@ -247,22 +315,9 @@ Bottom-hole X centres: {drive["bottom_x_mm"]} mm about the drive centreline. Y c
 
 [Mounting drawing]({drive["source_url"]}). {drive["source_detail"]}
 
-Regenerate from the project root with `python action_make_all.py`. Editable declarations are in `working_populate_drive.py`; sourced drive datums are in `working_drive_dimensions.py`; geometry is in `working_scad.py`. Individual nominal and print-adjusted SCAD/STL files live here. Native CAD/STEP export is disabled for these parts because the configured helper rejects the underside countersink Booleans.
+Regenerate from the project root with `python action_make_all.py`. Editable declarations are in the linked design definition; sourced drive datums are in `working_drive_dimensions.py`; geometry is in `working_scad.py`. Individual nominal and print-adjusted SCAD/STL files live here. Native CAD/STEP export is disabled for these parts because the configured helper rejects the underside countersink Booleans.
 '''
         (path.parent / "README.md").write_text(text, encoding="utf-8")
-    lines = ["# Computer component holders", "", "AI-generated CAD and instructions. Physical fit has not been tested.", "", "## Summary", "", "Drive adapters, open-ended drive trays, NZXT-grid captive-nut adapter plates, a four-piece MicroATX mounting plate and adjustable graphics-card supports. Built with the shared OOBB primitives and presentation style.", "", "## Parts", ""]
-    for part in ddict_parts:
-        lines.append(f'- [{part["display_name"]}](parts/{part["id"]}/)')
-    lines.extend(["", "## Assembly", "", "Follow the instructions in the selected part folder. M3 fits 2.5-inch drives; 6-32 UNC fits standard 3.5-inch drives. The adapter bay holes require tapping. Check your drive's mounting pattern and screw penetration before use.", "", "## Details", "", "Run `python action_make_all.py` from this folder. The populate → working_oomp → working_scad → working_action pipeline regenerates individual SCAD, STL, PNG and instruction files without an AI or GUI session. OpenSCAD, Blender and the shared OOBB/OOMP Python libraries must be installed. The make-all entry also calls the configured SolidCraft helper; these parts disable that route because the helper rejects their underside countersink Booleans. Pass `action_make_all.main(run_solidcraft=False)` to omit the native launcher entirely.", "", "All drive mounting datums and source URLs are in [working_drive_dimensions.py](working_drive_dimensions.py). Edit the top-of-routine kwargs defaults in [working_populate_drive.py](working_populate_drive.py). The adapter is labelled 1 x 1; trays are 7 x 7 and 9 x 10. The OOBB side walls extend above the drive to form an adjustable front-to-back airflow channel when stacked. M6 and intermediate M3 holes run through the full wall height. `parts/drive_build.json` records mesh checks and hashes.", ""])
-    Path("README.md").write_text("\n".join(lines), encoding="utf-8")
-    with Path("README.md").open("a", encoding="utf-8") as handle:
-        handle.write("\nAdd an NZXT captive-nut size with `python action_add_nzxt_grid.py --width 5 --height 4 --nut m6`. Sizes persist in [working_nzxt_grid.yaml](working_nzxt_grid.yaml). The four countersunk M4 mounting holes snap inward to the measured 6 mm grid; other compatible captive nuts remain on their OOBB grid. Each part includes single-body pause-print and separate base/cover files.\n")
-        handle.write("\nGPU supports use a 14 mm inner-piece bore and 3 mm sleeve walls. The sleeve's bottom plate sits at its capped end, which clamps the M6 bolt between the round underside recess and an internal M6 nut. Both 3 × 3 OOBB pieces are included in each size's `3dpr.stl`. Physical fit and load capacity have not been tested.\n\n")
-        handle.write("| M6 bolt length | Contact-height range | Parts folder |\n| --- | --- | --- |\n")
-        gpu_pairs = [part for part in ddict_parts if part["oobb_type"] == "graphics_card_support"]
-        for pair in sorted(gpu_pairs, key=lambda part: part["geometry"]["inner"]["screw_length_mm"]):
-            data = pair["geometry"]["inner"]
-            handle.write(f'| {data["screw_length_mm"]} mm | {data["minimum_height_mm"]:g}–{data["maximum_height_mm"]:g} mm | [Pair](parts/{pair["id"]}/) |\n')
 
 
 if __name__ == "__main__":

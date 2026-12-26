@@ -5,12 +5,40 @@ import shutil
 
 from oomp_populate_helper import build_oomp_id, write_extras
 
-import working_populate_drive
-import working_populate_fan_plate
-import working_populate_mother_board_plate
-import working_populate_expansion_card_adapter
-import working_nzxt_grid
+from part_details import load_definitions
+import working_expansion_card_adapter
 import working_graphics_card_support
+import working_mother_board_plate
+import working_nzxt_grid
+import working_power_supply
+
+
+def resolve_design(part):
+    """Derive layouts from editable dimensions, never from a saved build."""
+    details = part["oobb_details"]
+    kind = part["oobb_type"]
+    if details["oobb_type"] != kind:
+        raise ValueError(f"Inconsistent CAD type in {part['display_name']}")
+    for key in ("width", "height", "depth", "drive", "target_drive", "adapter_height_mm"):
+        if key in details and key in part:
+            part[key] = details[key]
+    if kind == "graphics_card_support":
+        recipe = working_graphics_card_support.component()
+        part["geometry"] = {
+            "inner": recipe.layout(**dict(details, piece="inner")),
+            "outer": recipe.layout(**dict(details, piece="outer")),
+        }
+    elif kind == "nzxt_grid_adapter_plate":
+        component = working_nzxt_grid.component()
+        part["geometry"] = component.layout(**details)
+        part["screw_together_geometry"] = component.layout(**dict(details, joining=True))
+    elif kind == "mother_board_plate":
+        part["geometry"] = working_mother_board_plate.layout(**details)
+    elif kind == "expansion_card_adapter":
+        part["geometry"] = working_expansion_card_adapter.layout(**details)
+    elif kind == "power_supply_face_plate":
+        part["geometry"] = working_power_supply.layout(**details)
+    return part
 
 
 def migrate_superseded_taxonomy(**kwargs):
@@ -42,61 +70,31 @@ def migrate_superseded_taxonomy(**kwargs):
             shutil.move(str(source), str(target))
 
 
-def manual_part(option, index):
-    def slugify(value):
-        return re.sub(r"[^a-z0-9]+", "_", str(value).lower()).strip("_")
-    part = dict(option)
-    keys = [f"taxonomy_{level}" for level in range(1, 16)]
-    for key in keys:
-        if part.get(key):
-            part[key] = slugify(part[key])
-    if not any(part.get(key) for key in keys):
-        segments = ["manual", f"entry_{index}"]
-        if part.get("type_name") == "hole_cover":
-            segments = ["oobb", "part", "hole_cover"]
-            for field in ("diameter", "depth", "hole_top_diameter"):
-                if part.get(field) is not None:
-                    segments.append(f"{slugify(part[field])}_mm_{field}")
-        part.update(zip(keys, segments))
-    if part.get("type_name") == "hole_cover":
-        part.setdefault("oobb_type", "hole_cover")
-    if part.get("oobb_type"):
-        details = {"run_scad": True, "run_solidcraft": False}
-        details.update({key: value for key, value in part.items() if key != "oobb_details"})
-        details.update(part.get("oobb_details", {}))
-        part["oobb_details"] = details
-    return part
-
-
 def main(**kwargs):
+    root = Path(kwargs.get("project_root", Path(__file__).resolve().parent))
+    part_filter = kwargs.get("part_filter", kwargs.get("filter", ""))
     manual_path = Path(kwargs.get("manual_path", "working_manual.yaml"))
     ddict_parts = []
-    for part in working_populate_drive.main(**kwargs):
-        ddict_parts.append(part)
-    for part in working_populate_fan_plate.main(**kwargs):
-        ddict_parts.append(part)
-    for part in working_populate_mother_board_plate.main(**kwargs):
-        ddict_parts.append(part)
-    for part in working_populate_expansion_card_adapter.main(**kwargs):
-        ddict_parts.append(part)
-    for part in working_nzxt_grid.main(**kwargs):
-        ddict_parts.append(part)
-    for part in working_graphics_card_support.main(**kwargs):
-        ddict_parts.append(part)
-    if manual_path.is_file():
-        import yaml
-        manual = yaml.safe_load(manual_path.read_text(encoding="utf-8")) or {}
-        for index, part in enumerate(manual.get("options", []), start=1):
-            ddict_parts.append(manual_part(part, index))
+    for part in load_definitions(root, manual_path=manual_path):
+        if part.get("oobb_details"):
+            ddict_parts.append(resolve_design(part))
+        else:
+            ddict_parts.append(part)
     seen = set()
+    selected = []
     for part in ddict_parts:
         part_id = build_oomp_id(part)
         if not part_id or part_id in seen:
             raise ValueError(f"Empty or duplicate printable part ID: {part_id}")
         seen.add(part_id)
-    write_extras(ddict_parts)
-    migrate_superseded_taxonomy(**kwargs)
-    return ddict_parts
+        if part_filter in part_id:
+            selected.append(part)
+    if not selected:
+        raise ValueError(f"No design matches {part_filter!r}")
+    write_extras(selected)
+    if not part_filter:
+        migrate_superseded_taxonomy(**kwargs)
+    return selected
 
 
 if __name__ == "__main__":

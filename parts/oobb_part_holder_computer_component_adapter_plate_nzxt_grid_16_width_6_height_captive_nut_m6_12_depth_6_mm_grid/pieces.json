@@ -1,0 +1,44 @@
+[
+  {
+    "parent": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid",
+    "index": 1,
+    "role": "pause",
+    "name": "Pause-print plate",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/6ebxtm_1",
+      "bip": "https://oom.lt/bip/physical_sort_install_feel_1",
+      "md5": "https://oom.lt/md5/a3f9f1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid_1"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid",
+    "index": 2,
+    "role": "base",
+    "name": "Screw-together base",
+    "folder": "part_2",
+    "plate": 2,
+    "links": {
+      "a": "https://oom.lt/a/6ebxtm_2",
+      "bip": "https://oom.lt/bip/physical_sort_install_feel_2",
+      "md5": "https://oom.lt/md5/a3f9f1_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid_2"
+    }
+  },
+  {
+    "parent": "oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid",
+    "index": 3,
+    "role": "face",
+    "name": "Retaining cover",
+    "folder": "part_3",
+    "plate": 3,
+    "links": {
+      "a": "https://oom.lt/a/6ebxtm_3",
+      "bip": "https://oom.lt/bip/physical_sort_install_feel_3",
+      "md5": "https://oom.lt/md5/a3f9f1_3",
+      "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_plate_nzxt_grid_16_width_6_height_captive_nut_m6_12_depth_6_mm_grid_3"
+    }
+  }
+]

@@ -1,3 +1,4 @@
+assembly_required: true
 bip_39_2_word_array:
 - cash
 - height
@@ -11,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: cashheightmember
 bip_39_3_word_space: cash height member
 bip_39_3_word_underscore: cash_height_member
+bip_39_4_word_array:
+- cash
+- height
+- member
+- toss
+bip_39_4_word_no_space: cashheightmembertoss
+bip_39_4_word_space: cash height member toss
+bip_39_4_word_underscore: cash_height_member_toss
 bip_39_full_array:
 - cash
 - height
@@ -28,9 +37,11 @@ bip_39_full_no_space: cashheightmembertosschiefolympichavealltotalactorlibrarybu
 bip_39_full_space: cash height member toss chief olympic have all total actor library
   burst
 bip_39_full_underscore: cash_height_member_toss_chief_olympic_have_all_total_actor_library_burst
+cut_stock: false
 depth: 10.0
 directory: parts/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth
 display_name: MicroATX skeleton motherboard mounting plate, four piece
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 geometry:
   bed_size_mm: 256.0
   depth_mm: 10.0
@@ -68,20 +79,20 @@ geometry:
     upper: north_west
   - centre:
     - 9.0
-    - 72.92500000000001
+    - 70.55000000000001
     direction:
     - 1
     - 0
     lower: north_east
     receiver_centre:
     - 9.1
-    - 72.92500000000001
+    - 70.55000000000001
     receiver_size:
     - 17.8
     - 14.0
     recess_centre: &id002
     - 8.0
-    - 72.92500000000001
+    - 70.55000000000001
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
@@ -94,20 +105,20 @@ geometry:
     upper: north_west
   - centre:
     - 9.0
-    - 110.9
+    - 106.15
     direction:
     - 1
     - 0
     lower: north_east
     receiver_centre:
     - 9.1
-    - 110.9
+    - 106.15
     receiver_size:
     - 17.8
     - 14.0
     recess_centre: &id003
     - 8.0
-    - 110.9
+    - 106.15
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
@@ -145,20 +156,20 @@ geometry:
     - 20.0
     upper: north_west
   - centre:
-    - -72.92500000000001
+    - -70.55000000000001
     - -9.0
     direction:
     - 0
     - -1
     lower: south_west
     receiver_centre:
-    - -72.92500000000001
+    - -70.55000000000001
     - -9.1
     receiver_size:
     - 14.0
     - 17.8
     recess_centre: &id005
-    - -72.92500000000001
+    - -70.55000000000001
     - -8.0
     recess_radius_mm: 7.35
     recess_size:
@@ -171,20 +182,20 @@ geometry:
     - 20.0
     upper: north_west
   - centre:
-    - -110.9
+    - -106.15
     - -9.0
     direction:
     - 0
     - -1
     lower: south_west
     receiver_centre:
-    - -110.9
+    - -106.15
     - -9.1
     receiver_size:
     - 14.0
     - 17.8
     recess_centre: &id006
-    - -110.9
+    - -106.15
     - -8.0
     recess_radius_mm: 7.35
     recess_size:
@@ -224,20 +235,20 @@ geometry:
     upper: south_east
   - centre:
     - -9.0
-    - -72.92500000000001
+    - -70.55000000000001
     direction:
     - -1
     - 0
     lower: south_west
     receiver_centre:
     - -9.1
-    - -72.92500000000001
+    - -70.55000000000001
     receiver_size:
     - 17.8
     - 14.0
     recess_centre: &id008
     - -8.0
-    - -72.92500000000001
+    - -70.55000000000001
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
@@ -250,20 +261,20 @@ geometry:
     upper: south_east
   - centre:
     - -9.0
-    - -110.9
+    - -106.15
     direction:
     - -1
     - 0
     lower: south_west
     receiver_centre:
     - -9.1
-    - -110.9
+    - -106.15
     receiver_size:
     - 17.8
     - 14.0
     recess_centre: &id009
     - -8.0
-    - -110.9
+    - -106.15
     recess_radius_mm: 7.35
     recess_size:
     - 20.7
@@ -301,20 +312,20 @@ geometry:
     - 20.0
     upper: south_east
   - centre:
-    - 72.92500000000001
+    - 70.55000000000001
     - 9.0
     direction:
     - 0
     - 1
     lower: north_east
     receiver_centre:
-    - 72.92500000000001
+    - 70.55000000000001
     - 9.1
     receiver_size:
     - 14.0
     - 17.8
     recess_centre: &id011
-    - 72.92500000000001
+    - 70.55000000000001
     - 8.0
     recess_radius_mm: 7.35
     recess_size:
@@ -327,20 +338,20 @@ geometry:
     - 20.0
     upper: south_east
   - centre:
-    - 110.9
+    - 106.15
     - 9.0
     direction:
     - 0
     - 1
     lower: north_east
     receiver_centre:
-    - 110.9
+    - 106.15
     - 9.1
     receiver_size:
     - 14.0
     - 17.8
     recess_centre: &id012
-    - 110.9
+    - 106.15
     - 8.0
     recess_radius_mm: 7.35
     recess_size:
@@ -625,6 +636,7 @@ geometry:
   shelf_z_mm: 7.1000000000000005
   skeleton:
     joint_corner_radius_mm: 7.0
+    joint_perimeter_gap_mm: 7.0
     perimeter_band_mm: 14.0
     perimeter_nut_depth_mm: 5.5
     perimeter_nuts:
@@ -906,6 +918,181 @@ geometry:
     y_mm: -43.18
   thread_reach_mm: 2.4
   tongue_reach_mm: 18.0
+guide:
+  eye:
+  - 1.15
+  - -1.55
+  - 2.8
+  hardware:
+    nut:
+      id: hardware_nut_m3
+      name: M3 hex nut
+      quantity: 12
+      repo: oomp_hardware_bolt_version_5
+    screw:
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length
+      name: "M3 \xD7 6 mm countersunk"
+      quantity: 12
+      repo: oomp_hardware_screw_version_5
+  steps:
+  - action: Place the north-east and south-west quadrants opposite each other. Keep
+      the rear I/O edge at the top of the layout.
+    add:
+    - north_east
+    - south_west
+    move: {}
+    title: Arrange the receivers
+  - action: Fit 12 M3 nuts into the underside lap pockets. Hold the nuts in their
+      seats while returning the plates to the bench.
+    add:
+    - nut_1
+    - nut_2
+    - nut_3
+    - nut_4
+    - nut_5
+    - nut_6
+    - nut_7
+    - nut_8
+    - nut_9
+    - nut_10
+    - nut_11
+    - nut_12
+    eye:
+    - 1.15
+    - -1.55
+    - -2.8
+    move:
+      nut_1:
+      - 0
+      - 0
+      - -27
+      nut_10:
+      - 0
+      - 0
+      - -27
+      nut_11:
+      - 0
+      - 0
+      - -27
+      nut_12:
+      - 0
+      - 0
+      - -27
+      nut_2:
+      - 0
+      - 0
+      - -27
+      nut_3:
+      - 0
+      - 0
+      - -27
+      nut_4:
+      - 0
+      - 0
+      - -27
+      nut_5:
+      - 0
+      - 0
+      - -27
+      nut_6:
+      - 0
+      - 0
+      - -27
+      nut_7:
+      - 0
+      - 0
+      - -27
+      nut_8:
+      - 0
+      - 0
+      - -27
+      nut_9:
+      - 0
+      - 0
+      - -27
+    title: Load the joint nuts
+  - action: Turn the north-west and south-east prints over so their tabs face up.
+      Lower the tabs into the recesses and align each countersink.
+    add:
+    - north_west
+    - south_east
+    move:
+      north_west:
+      - 0
+      - 0
+      - 48
+      south_east:
+      - 0
+      - 0
+      - 48
+    title: Lower the tabs
+  - action: "Fit the 12 M3 \xD7 6 mm countersunk screws from above. Start all screws\
+      \ before tightening them evenly across the seams."
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    - screw_5
+    - screw_6
+    - screw_7
+    - screw_8
+    - screw_9
+    - screw_10
+    - screw_11
+    - screw_12
+    move:
+      screw_1:
+      - 0
+      - 0
+      - 26
+      screw_10:
+      - 0
+      - 0
+      - 26
+      screw_11:
+      - 0
+      - 0
+      - 26
+      screw_12:
+      - 0
+      - 0
+      - 26
+      screw_2:
+      - 0
+      - 0
+      - 26
+      screw_3:
+      - 0
+      - 0
+      - 26
+      screw_4:
+      - 0
+      - 0
+      - 26
+      screw_5:
+      - 0
+      - 0
+      - 26
+      screw_6:
+      - 0
+      - 0
+      - 26
+      screw_7:
+      - 0
+      - 0
+      - 26
+      screw_8:
+      - 0
+      - 0
+      - 26
+      screw_9:
+      - 0
+      - 0
+      - 26
+    title: Fasten all four seams
+  subtitle: "18 \xD7 18 / four quadrants / 10 mm thick"
+  title: MicroATX mounting plate
 height: 18
 id: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth
 id_no_class: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_style_skeleton_18_width_18_height_10_depth
@@ -950,6 +1137,7 @@ kwargs:
   filter: ''
   height: 18
   joint_corner_radius_mm: 7.0
+  joint_perimeter_gap_mm: 7.0
   modes:
   - 'true'
   - 3dpr
@@ -958,9 +1146,31 @@ kwargs:
   oomp_run: true
   overhang: true
   overwrite: true
-  part_filter: style_skeleton
+  part_filter: ''
   perimeter_band_mm: 14.0
+  printed_pieces:
+  - index: 1
+    name: North west quadrant
+    plate: 1
+    role: north_west
+    source: 3dpr_north_west
+  - index: 2
+    name: North east quadrant
+    plate: 2
+    role: north_east
+    source: 3dpr_north_east
+  - index: 3
+    name: South west quadrant
+    plate: 3
+    role: south_west
+    source: 3dpr_south_west
+  - index: 4
+    name: South east quadrant
+    plate: 4
+    role: south_east
+    source: 3dpr_south_east
   rib_width_mm: 14.0
+  slice_profiles: true
   style: skeleton
   tongue_width_mm: 14.0
   typ: all
@@ -974,8 +1184,9 @@ md5_10_upper: 234D562B72
 md5_5: 234d5
 md5_5_upper: 234D5
 md5_6: 234d56
-md5_6_alpha: 1dl5i
-md5_6_alpha_upper: 1DL5I
+md5_6_alpha: 1dl5ib
+md5_6_alpha_legacy: 1dl5i
+md5_6_alpha_upper: 1DL5IB
 md5_6_upper: 234D56
 mother_board_oomp_id: computer_component_mother_board_micro_atx
 mounting_sources:
@@ -1026,9 +1237,31 @@ oobb_details:
   depth: 10.0
   height: 18
   joint_corner_radius_mm: 7.0
+  joint_perimeter_gap_mm: 7.0
   oobb_type: mother_board_plate
   overhang: true
   perimeter_band_mm: 14.0
+  printed_pieces:
+  - index: 1
+    name: North west quadrant
+    plate: 1
+    role: north_west
+    source: 3dpr_north_west
+  - index: 2
+    name: North east quadrant
+    plate: 2
+    role: north_east
+    source: 3dpr_north_east
+  - index: 3
+    name: South west quadrant
+    plate: 3
+    role: south_west
+    source: 3dpr_south_west
+  - index: 4
+    name: South east quadrant
+    plate: 4
+    role: south_east
+    source: 3dpr_south_east
   rib_width_mm: 14.0
   run_scad: true
   run_solidcraft: false

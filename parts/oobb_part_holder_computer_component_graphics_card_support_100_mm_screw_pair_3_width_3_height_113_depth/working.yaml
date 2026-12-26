@@ -1,3 +1,4 @@
+assembly_required: true
 bip_39_2_word_array:
 - tortoise
 - result
@@ -11,6 +12,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: tortoiseresultdice
 bip_39_3_word_space: tortoise result dice
 bip_39_3_word_underscore: tortoise_result_dice
+bip_39_4_word_array:
+- tortoise
+- result
+- dice
+- path
+bip_39_4_word_no_space: tortoiseresultdicepath
+bip_39_4_word_space: tortoise result dice path
+bip_39_4_word_underscore: tortoise_result_dice_path
 bip_39_full_array:
 - tortoise
 - result
@@ -28,9 +37,11 @@ bip_39_full_no_space: tortoiseresultdicepathwalkfiltercanyonwisebuzzinspireswear
 bip_39_full_space: tortoise result dice path walk filter canyon wise buzz inspire
   swear idle
 bip_39_full_underscore: tortoise_result_dice_path_walk_filter_canyon_wise_buzz_inspire_swear_idle
+cut_stock: false
 depth: 113.0
 directory: parts/oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth
 display_name: Graphics-card support pair, M6 x 100 mm screw
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 geometry:
   inner:
     bolt_head_max_height_mm: 4.15
@@ -154,6 +165,70 @@ geometry:
     sleeve_od_mm: 26.4
     sliding_clearance_mm: 0.4
     stem_length_mm: 110.0
+guide:
+  hardware:
+    bolt:
+      id: hardware_set_screw_m6_100_mm_length
+      name: "M6 \xD7 100 mm hex bolt"
+      quantity: 1
+      repo: oomp_hardware_bolt_version_5
+    nut:
+      id: hardware_nut_m6
+      name: M6 hex nut
+      quantity: 2
+      repo: oomp_hardware_bolt_version_5
+  steps:
+  - action: Clear the sleeve recess. Lower one M6 nut into the hexagonal pocket inside
+      the wide sleeve.
+    add:
+    - outer
+    - retainer
+    move:
+      retainer:
+      - 0
+      - 0
+      - 130
+    title: Seat the sleeve nut
+  - action: "Insert the M6 \xD7 100 mm bolt from below. Tighten with a 10 mm socket\
+      \ so the bolt stays fixed as the post turns."
+    add:
+    - bolt
+    move:
+      bolt:
+      - 0
+      - 0
+      - -104
+    title: Lock the bolt
+  - action: Seat the second M6 nut in the open end of the inner post. Keep the nut
+      captive as you turn the post upright.
+    add:
+    - inner
+    - adjuster
+    move:
+      adjuster:
+      - 0
+      - 0
+      - 130
+      inner:
+      - 0
+      - 0
+      - 155
+    title: Fit the adjustment nut
+  - action: Slide the post into the sleeve and turn it by hand onto the fixed bolt.
+      Set the height with the graphics card lifted clear.
+    add: []
+    move:
+      adjuster:
+      - 0
+      - 0
+      - 64.0
+      inner:
+      - 0
+      - 0
+      - 64.0
+    title: Engage the thread
+  subtitle: "M6 \xD7 100 mm bolt / 3 \xD7 3 mounting plates"
+  title: Graphics card support
 height: 3
 id: oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth
 id_no_class: oobb_part_holder_computer_component_graphics_card_support_100_mm_screw_pair_3_width_3_height_113_depth
@@ -179,12 +254,24 @@ kwargs:
   outer_wall_mm: 3.0
   overhang: true
   overwrite: true
-  part_filter: graphics_card_support
+  part_filter: ''
   piece: pair
   plate_depth_mm: 3.0
   print_gap_mm: 10.0
+  printed_pieces:
+  - index: 1
+    name: Threaded inner post
+    plate: 1
+    role: inner
+    source: 3dpr_inner
+  - index: 2
+    name: Outer sleeve and foot
+    plate: 1
+    role: outer
+    source: 3dpr_outer
   retaining_nut_depth_mm: 5.2
   screw_length_mm: 100
+  slice_profiles: true
   sliding_clearance_mm: 0.4
   stem_length_mm: 110.0
   typ: all
@@ -198,8 +285,9 @@ md5_10_upper: E596F8F5D0
 md5_5: e596f
 md5_5_upper: E596F
 md5_6: e596f8
-md5_6_alpha: 8yhvc
-md5_6_alpha_upper: 8YHVC
+md5_6_alpha: 8yhvck
+md5_6_alpha_legacy: 8yhvc
+md5_6_alpha_upper: 8YHVCK
 md5_6_upper: E596F8
 name: Oobb Part Holder Computer Component Graphics Card Support 100 Mm Screw Pair
   3 Width 3 Height 113 Depth
@@ -225,6 +313,17 @@ oobb_details:
   piece: pair
   plate_depth_mm: 3.0
   print_gap_mm: 10.0
+  printed_pieces:
+  - index: 1
+    name: Threaded inner post
+    plate: 1
+    role: inner
+    source: 3dpr_inner
+  - index: 2
+    name: Outer sleeve and foot
+    plate: 1
+    role: outer
+    source: 3dpr_outer
   retaining_nut_depth_mm: 5.2
   run_scad: true
   run_solidcraft: false

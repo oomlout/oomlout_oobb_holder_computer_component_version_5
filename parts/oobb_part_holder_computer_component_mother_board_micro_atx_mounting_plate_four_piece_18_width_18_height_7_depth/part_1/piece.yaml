@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth
+index: 1
+role: north_west
+name: North west quadrant
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/1pgfhv_1
+  bip: https://oom.lt/bip/cloth_address_hammer_nuclear_1
+  md5: https://oom.lt/md5/2bc06d_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth_1

@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth
+index: 2
+role: north_east
+name: North east quadrant
+folder: part_2
+plate: 2
+links:
+  a: https://oom.lt/a/1pgfhv_2
+  bip: https://oom.lt/bip/cloth_address_hammer_nuclear_2
+  md5: https://oom.lt/md5/2bc06d_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_micro_atx_mounting_plate_four_piece_18_width_18_height_7_depth_2

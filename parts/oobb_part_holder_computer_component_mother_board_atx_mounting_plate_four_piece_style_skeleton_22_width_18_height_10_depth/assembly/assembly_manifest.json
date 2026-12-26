@@ -1,0 +1,929 @@
+{
+  "configuration_title": "ATX and MicroATX mounting plate",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "ATX and MicroATX mounting plate",
+    "cover_subtitle": "22 \u00d7 18 / four quadrants / 10 mm thick",
+    "project_name": "oomlout_oobb_holder_computer_component_version_5",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Place the north-east and south-west quadrants opposite each other. Keep the rear I/O edge at the top of the layout.",
+      "Fit 12 M3 nuts into the underside lap pockets. Hold the nuts in their seats while returning the plates to the bench.",
+      "Turn the north-west and south-east prints over so their tabs face up. Lower the tabs into the recesses and align each countersink.",
+      "Fit the 12 M3 \u00d7 6 mm countersunk screws from above. Start all screws before tightening them evenly across the seams.",
+      "Use all four print plates. The assembled layout is a reference for orientation.",
+      "The joint hardware makes the frame. Choose standoffs separately to match the mounting holes on the actual PCB.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "north_west": {
+      "key": "north_west",
+      "id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_1",
+      "name": "North west quadrant",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "35xktz_1",
+      "short_url": "https://oom.lt/a/35xktz_1",
+      "short_label": "oom.lt/a/35xktz_1",
+      "links": {
+        "a": "https://oom.lt/a/35xktz_1",
+        "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_1",
+        "md5": "https://oom.lt/md5/511c3d_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_1"
+    },
+    "north_east": {
+      "key": "north_east",
+      "id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_2",
+      "name": "North east quadrant",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "35xktz_2",
+      "short_url": "https://oom.lt/a/35xktz_2",
+      "short_label": "oom.lt/a/35xktz_2",
+      "links": {
+        "a": "https://oom.lt/a/35xktz_2",
+        "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_2",
+        "md5": "https://oom.lt/md5/511c3d_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_2"
+    },
+    "south_west": {
+      "key": "south_west",
+      "id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_3",
+      "name": "South west quadrant",
+      "quantity": 1,
+      "index": 3,
+      "md5_6_alpha": "35xktz_3",
+      "short_url": "https://oom.lt/a/35xktz_3",
+      "short_label": "oom.lt/a/35xktz_3",
+      "links": {
+        "a": "https://oom.lt/a/35xktz_3",
+        "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_3",
+        "md5": "https://oom.lt/md5/511c3d_3",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_3"
+    },
+    "south_east": {
+      "key": "south_east",
+      "id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_4",
+      "name": "South east quadrant",
+      "quantity": 1,
+      "index": 4,
+      "md5_6_alpha": "35xktz_4",
+      "short_url": "https://oom.lt/a/35xktz_4",
+      "short_label": "oom.lt/a/35xktz_4",
+      "links": {
+        "a": "https://oom.lt/a/35xktz_4",
+        "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_4",
+        "md5": "https://oom.lt/md5/511c3d_4",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_4"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_4"
+    },
+    "nut": {
+      "id": "hardware_nut_m3",
+      "name": "M3 hex nut",
+      "quantity": 12,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "nut",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    },
+    "screw": {
+      "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length",
+      "name": "M3 \u00d7 6 mm countersunk",
+      "quantity": 12,
+      "repo": "oomp_hardware_screw_version_5",
+      "key": "screw",
+      "md5": "9b2fdc9a5f4148186f0d8cb93c4e7fa5",
+      "md5_6_alpha": "61zh8r",
+      "short_url": "https://oom.lt/a/61zh8r",
+      "short_label": "oom.lt/a/61zh8r",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length"
+    }
+  },
+  "steps": [
+    {
+      "action": "Place the north-east and south-west quadrants opposite each other. Keep the rear I/O edge at the top of the layout.",
+      "add": [
+        "north_east",
+        "south_west"
+      ],
+      "move": {},
+      "title": "Arrange the receivers",
+      "key": "step_01",
+      "loose_parts": {
+        "north_east": 1,
+        "south_west": 1
+      },
+      "cumulative": [
+        "north_east",
+        "south_west"
+      ]
+    },
+    {
+      "action": "Fit 12 M3 nuts into the underside lap pockets. Hold the nuts in their seats while returning the plates to the bench.",
+      "add": [
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "nut_6",
+        "nut_7",
+        "nut_8",
+        "nut_9",
+        "nut_10",
+        "nut_11",
+        "nut_12"
+      ],
+      "eye": [
+        1.15,
+        -1.55,
+        -2.8
+      ],
+      "move": {
+        "nut_1": [
+          0,
+          0,
+          -27
+        ],
+        "nut_10": [
+          0,
+          0,
+          -27
+        ],
+        "nut_11": [
+          0,
+          0,
+          -27
+        ],
+        "nut_12": [
+          0,
+          0,
+          -27
+        ],
+        "nut_2": [
+          0,
+          0,
+          -27
+        ],
+        "nut_3": [
+          0,
+          0,
+          -27
+        ],
+        "nut_4": [
+          0,
+          0,
+          -27
+        ],
+        "nut_5": [
+          0,
+          0,
+          -27
+        ],
+        "nut_6": [
+          0,
+          0,
+          -27
+        ],
+        "nut_7": [
+          0,
+          0,
+          -27
+        ],
+        "nut_8": [
+          0,
+          0,
+          -27
+        ],
+        "nut_9": [
+          0,
+          0,
+          -27
+        ]
+      },
+      "title": "Load the joint nuts",
+      "key": "step_02",
+      "loose_parts": {
+        "nut": 12
+      },
+      "cumulative": [
+        "north_east",
+        "south_west",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "nut_6",
+        "nut_7",
+        "nut_8",
+        "nut_9",
+        "nut_10",
+        "nut_11",
+        "nut_12"
+      ]
+    },
+    {
+      "action": "Turn the north-west and south-east prints over so their tabs face up. Lower the tabs into the recesses and align each countersink.",
+      "add": [
+        "north_west",
+        "south_east"
+      ],
+      "move": {
+        "north_west": [
+          0,
+          0,
+          48
+        ],
+        "south_east": [
+          0,
+          0,
+          48
+        ]
+      },
+      "title": "Lower the tabs",
+      "key": "step_03",
+      "loose_parts": {
+        "north_west": 1,
+        "south_east": 1
+      },
+      "cumulative": [
+        "north_east",
+        "south_west",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "nut_6",
+        "nut_7",
+        "nut_8",
+        "nut_9",
+        "nut_10",
+        "nut_11",
+        "nut_12",
+        "north_west",
+        "south_east"
+      ]
+    },
+    {
+      "action": "Fit the 12 M3 \u00d7 6 mm countersunk screws from above. Start all screws before tightening them evenly across the seams.",
+      "add": [
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4",
+        "screw_5",
+        "screw_6",
+        "screw_7",
+        "screw_8",
+        "screw_9",
+        "screw_10",
+        "screw_11",
+        "screw_12"
+      ],
+      "move": {
+        "screw_1": [
+          0,
+          0,
+          26
+        ],
+        "screw_10": [
+          0,
+          0,
+          26
+        ],
+        "screw_11": [
+          0,
+          0,
+          26
+        ],
+        "screw_12": [
+          0,
+          0,
+          26
+        ],
+        "screw_2": [
+          0,
+          0,
+          26
+        ],
+        "screw_3": [
+          0,
+          0,
+          26
+        ],
+        "screw_4": [
+          0,
+          0,
+          26
+        ],
+        "screw_5": [
+          0,
+          0,
+          26
+        ],
+        "screw_6": [
+          0,
+          0,
+          26
+        ],
+        "screw_7": [
+          0,
+          0,
+          26
+        ],
+        "screw_8": [
+          0,
+          0,
+          26
+        ],
+        "screw_9": [
+          0,
+          0,
+          26
+        ]
+      },
+      "title": "Fasten all four seams",
+      "key": "step_04",
+      "loose_parts": {
+        "screw": 12
+      },
+      "cumulative": [
+        "north_east",
+        "south_west",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4",
+        "nut_5",
+        "nut_6",
+        "nut_7",
+        "nut_8",
+        "nut_9",
+        "nut_10",
+        "nut_11",
+        "nut_12",
+        "north_west",
+        "south_east",
+        "screw_1",
+        "screw_2",
+        "screw_3",
+        "screw_4",
+        "screw_5",
+        "screw_6",
+        "screw_7",
+        "screw_8",
+        "screw_9",
+        "screw_10",
+        "screw_11",
+        "screw_12"
+      ]
+    }
+  ],
+  "placements": {
+    "north_west": [
+      "north_west",
+      [
+        -73.25,
+        58.25,
+        10.0
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "north_east": [
+      "north_east",
+      [
+        82.35,
+        67.35,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "south_west": [
+      "south_west",
+      [
+        -82.35,
+        -67.35,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "south_east": [
+      "south_east",
+      [
+        73.25,
+        -58.25,
+        10.0
+      ],
+      [
+        180,
+        0,
+        0
+      ]
+    ],
+    "nut_1": [
+      "nut",
+      [
+        9.0,
+        30.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_1": [
+      "screw",
+      [
+        9.0,
+        30.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_2": [
+      "nut",
+      [
+        9.0,
+        65.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_2": [
+      "screw",
+      [
+        9.0,
+        65.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_3": [
+      "nut",
+      [
+        9.0,
+        100.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_3": [
+      "screw",
+      [
+        9.0,
+        100.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_4": [
+      "nut",
+      [
+        -34.95,
+        -9.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_4": [
+      "screw",
+      [
+        -34.95,
+        -9.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_5": [
+      "nut",
+      [
+        -85.55000000000001,
+        -9.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_5": [
+      "screw",
+      [
+        -85.55000000000001,
+        -9.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_6": [
+      "nut",
+      [
+        -136.15,
+        -9.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_6": [
+      "screw",
+      [
+        -136.15,
+        -9.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_7": [
+      "nut",
+      [
+        -9.0,
+        -30.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_7": [
+      "screw",
+      [
+        -9.0,
+        -30.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_8": [
+      "nut",
+      [
+        -9.0,
+        -65.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_8": [
+      "screw",
+      [
+        -9.0,
+        -65.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_9": [
+      "nut",
+      [
+        -9.0,
+        -100.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_9": [
+      "screw",
+      [
+        -9.0,
+        -100.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_10": [
+      "nut",
+      [
+        34.95,
+        9.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_10": [
+      "screw",
+      [
+        34.95,
+        9.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_11": [
+      "nut",
+      [
+        85.55000000000001,
+        9.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_11": [
+      "screw",
+      [
+        85.55000000000001,
+        9.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_12": [
+      "nut",
+      [
+        136.15,
+        9.0,
+        3.6
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "screw_12": [
+      "screw",
+      [
+        136.15,
+        9.0,
+        3.5999999999999996
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "north_west",
+    "north_east",
+    "south_west",
+    "south_east"
+  ],
+  "physical_item_count": 28,
+  "print_layout_sha256": "156d16e0108b5649395081661099ba62fcf74b20d64a0eebf7867d04903ab4a2",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "north_west",
+        "id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_1",
+        "name": "North west quadrant",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "35xktz_1",
+        "short_url": "https://oom.lt/a/35xktz_1",
+        "short_label": "oom.lt/a/35xktz_1",
+        "links": {
+          "a": "https://oom.lt/a/35xktz_1",
+          "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_1",
+          "md5": "https://oom.lt/md5/511c3d_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_1"
+      },
+      {
+        "key": "north_east",
+        "id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_2",
+        "name": "North east quadrant",
+        "quantity": 1,
+        "index": 2,
+        "md5_6_alpha": "35xktz_2",
+        "short_url": "https://oom.lt/a/35xktz_2",
+        "short_label": "oom.lt/a/35xktz_2",
+        "links": {
+          "a": "https://oom.lt/a/35xktz_2",
+          "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_2",
+          "md5": "https://oom.lt/md5/511c3d_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_2"
+      },
+      {
+        "key": "south_west",
+        "id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_3",
+        "name": "South west quadrant",
+        "quantity": 1,
+        "index": 3,
+        "md5_6_alpha": "35xktz_3",
+        "short_url": "https://oom.lt/a/35xktz_3",
+        "short_label": "oom.lt/a/35xktz_3",
+        "links": {
+          "a": "https://oom.lt/a/35xktz_3",
+          "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_3",
+          "md5": "https://oom.lt/md5/511c3d_3",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_3"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_3"
+      },
+      {
+        "key": "south_east",
+        "id": "oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_4",
+        "name": "South east quadrant",
+        "quantity": 1,
+        "index": 4,
+        "md5_6_alpha": "35xktz_4",
+        "short_url": "https://oom.lt/a/35xktz_4",
+        "short_label": "oom.lt/a/35xktz_4",
+        "links": {
+          "a": "https://oom.lt/a/35xktz_4",
+          "bip": "https://oom.lt/bip/extra_tiger_enforce_pass_4",
+          "md5": "https://oom.lt/md5/511c3d_4",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth_4"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_mother_board_atx_mounting_plate_four_piece_style_skeleton_22_width_18_height_10_depth/part_4"
+      }
+    ],
+    "hardware": [
+      {
+        "id": "hardware_nut_m3",
+        "name": "M3 hex nut",
+        "quantity": 12,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "nut",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+      },
+      {
+        "id": "hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length",
+        "name": "M3 \u00d7 6 mm countersunk",
+        "quantity": 12,
+        "repo": "oomp_hardware_screw_version_5",
+        "key": "screw",
+        "md5": "9b2fdc9a5f4148186f0d8cb93c4e7fa5",
+        "md5_6_alpha": "61zh8r",
+        "short_url": "https://oom.lt/a/61zh8r",
+        "short_label": "oom.lt/a/61zh8r",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 4
+}

@@ -1,4 +1,6 @@
 adapter_height_mm: 12.7
+assembly_required: true
+cut_stock: false
 depth: 3.0
 display_name: 2.5-inch to 3.5-inch drive adapter
 drive: &id001
@@ -23,7 +25,72 @@ drive: &id001
   width_max_mm: 70.1
   width_mm: 69.85
 drive_oomp_id: computer_component_hard_drive_2_5_inch
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 extra: 2_5_inch_to_3_5_inch
+guide:
+  hardware:
+    drive:
+      extension: .stl
+      id: computer_component_hard_drive_2_5_inch
+      material: black
+      name: 2.5 inch drive
+      quantity: 1
+      repo: oomp_computer_version_5
+    screw:
+      extension: .glb
+      id: hardware_screw_countersunk_hex_head_black_m3_diameter_6_mm_length
+      material: steel
+      name: M3 × 6 mm countersunk
+      quantity: 4
+      repo: oomp_hardware_screw_version_5
+  steps:
+  - action: Clear the four countersinks and check the support pads. Keep the cable
+      end open.
+    add:
+    - drive_adapter
+    move: {}
+    title: Prepare the holder
+  - action: Seat the drive on the four raised pads. Match the underside pattern before
+      inserting screws. The black block shows the reference envelope.
+    add:
+    - drive
+    move:
+      drive:
+      - 0
+      - 0
+      - 32
+    title: Align the drive
+  - action: Insert four M3 × 6 mm countersunk screws from below. Confirm the actual
+      thread depth and check the cable opening before tightening.
+    add:
+    - screw_1
+    - screw_2
+    - screw_3
+    - screw_4
+    eye:
+    - 1.1
+    - -1.55
+    - -2
+    move:
+      screw_1:
+      - 0
+      - 0
+      - -20
+      screw_2:
+      - 0
+      - 0
+      - -20
+      screw_3:
+      - 0
+      - 0
+      - -20
+      screw_4:
+      - 0
+      - 0
+      - -20
+    title: Fit the drive screws
+  subtitle: Four underside fasteners / SATA edge at the rear
+  title: 2.5-inch to 3.5-inch drive adapter
 height: 1
 oobb_details:
   adapter_height_mm: 12.7
@@ -35,6 +102,12 @@ oobb_details:
   oobb_type: drive_adapter
   overhang: true
   pad_height_mm: 1.0
+  printed_pieces:
+  - index: 1
+    name: Drive adapter
+    plate: 1
+    role: drive_adapter
+    source: 3dpr
   run_scad: true
   run_solidcraft: false
   target_drive: &id002

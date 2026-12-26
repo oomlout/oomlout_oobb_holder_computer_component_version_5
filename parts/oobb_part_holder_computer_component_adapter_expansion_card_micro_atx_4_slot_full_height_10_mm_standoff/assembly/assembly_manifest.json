@@ -1,0 +1,285 @@
+{
+  "configuration_title": "Expansion card carrier",
+  "style": {
+    "border": "000000",
+    "border_radius_mm": 3,
+    "border_width_pt": 3,
+    "component_border_width_pt": 1.1,
+    "columns": 2,
+    "rows": 2,
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "gutter_mm": 4,
+    "margin_mm": 6,
+    "page_mm": [
+      297,
+      210
+    ],
+    "quantity_pt": 5.8,
+    "quantity_shift_mm": 1,
+    "thumbnail_height_mm": 8.5
+  },
+  "book": {
+    "cover_title": "Expansion card carrier",
+    "cover_subtitle": "MicroATX / four full-height slots / 10 mm standoffs",
+    "project_name": "oomlout_oobb_holder_computer_component_version_5",
+    "project_url": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5",
+    "logo_svg": "source_file/assembly/oomlout-LOGO-unshaded-vector.svg",
+    "logo_symbol_subpaths": 3,
+    "details_title": "Print and assembly",
+    "details": [
+      "Lay the carrier with the top screw rail accessible and identify the four lower bracket slots.",
+      "Press four M3 nuts into the underside pockets. Keep the flats aligned with the walls of each recess.",
+      "The carrier is ready to mount. See the installation notes for rear-row holes 1 and 8, card brackets and standoff height.",
+      "AI-generated illustrations and instructions. Physical fit remains untested."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Hardware",
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "summary_step": true,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "parts": {
+    "expansion_card_adapter": {
+      "key": "expansion_card_adapter",
+      "id": "oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff/part_1",
+      "name": "Expansion card adapter",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "4q1ajj_1",
+      "short_url": "https://oom.lt/a/4q1ajj_1",
+      "short_label": "oom.lt/a/4q1ajj_1",
+      "links": {
+        "a": "https://oom.lt/a/4q1ajj_1",
+        "bip": "https://oom.lt/bip/jungle_hair_stool_march_1",
+        "md5": "https://oom.lt/md5/790d0b_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff/part_1"
+    },
+    "nut": {
+      "extension": ".glb",
+      "id": "hardware_nut_m3",
+      "material": "steel",
+      "name": "M3 hex nut",
+      "quantity": 4,
+      "repo": "oomp_hardware_bolt_version_5",
+      "key": "nut",
+      "md5": "632d2f1cf592d38bafebf6dcced02499",
+      "md5_6_alpha": "3vb5bz",
+      "short_url": "https://oom.lt/a/3vb5bz",
+      "short_label": "oom.lt/a/3vb5bz",
+      "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+    }
+  },
+  "steps": [
+    {
+      "action": "Lay the carrier with the top screw rail accessible and identify the four lower bracket slots.",
+      "add": [
+        "expansion_card_adapter"
+      ],
+      "move": {},
+      "title": "Orient the carrier",
+      "key": "step_01",
+      "loose_parts": {
+        "expansion_card_adapter": 1
+      },
+      "cumulative": [
+        "expansion_card_adapter"
+      ]
+    },
+    {
+      "action": "Press four M3 nuts into the underside pockets. Keep the flats aligned with the walls of each recess.",
+      "add": [
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4"
+      ],
+      "eye": [
+        1.0,
+        -1.4,
+        -0.75
+      ],
+      "move": {
+        "nut_1": [
+          0,
+          0,
+          -21
+        ],
+        "nut_2": [
+          0,
+          0,
+          -21
+        ],
+        "nut_3": [
+          0,
+          0,
+          -21
+        ],
+        "nut_4": [
+          0,
+          0,
+          -21
+        ]
+      },
+      "title": "Load the bracket nuts",
+      "key": "step_02",
+      "loose_parts": {
+        "nut": 4
+      },
+      "cumulative": [
+        "expansion_card_adapter",
+        "nut_1",
+        "nut_2",
+        "nut_3",
+        "nut_4"
+      ]
+    }
+  ],
+  "placements": {
+    "expansion_card_adapter": [
+      "expansion_card_adapter",
+      [
+        -75.0,
+        140.5,
+        59.76
+      ],
+      [
+        90,
+        0,
+        0
+      ]
+    ],
+    "nut_1": [
+      "nut",
+      [
+        -99.436,
+        128.143,
+        114.11999999999999
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_2": [
+      "nut",
+      [
+        -79.11600000000001,
+        128.143,
+        114.11999999999999
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_3": [
+      "nut",
+      [
+        -58.79600000000001,
+        128.143,
+        114.11999999999999
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "nut_4": [
+      "nut",
+      [
+        -38.476000000000006,
+        128.143,
+        114.11999999999999
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "printed_keys": [
+    "expansion_card_adapter"
+  ],
+  "physical_item_count": 5,
+  "print_layout_sha256": "c3e72b25f923ed93076e18de008580ff28f1d23782031fd33a4192c2dda3f67c",
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "expansion_card_adapter",
+        "id": "oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff/part_1",
+        "name": "Expansion card adapter",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "4q1ajj_1",
+        "short_url": "https://oom.lt/a/4q1ajj_1",
+        "short_label": "oom.lt/a/4q1ajj_1",
+        "links": {
+          "a": "https://oom.lt/a/4q1ajj_1",
+          "bip": "https://oom.lt/bip/jungle_hair_stool_march_1",
+          "md5": "https://oom.lt/md5/790d0b_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_holder_computer_component_version_5/tree/main/parts/oobb_part_holder_computer_component_adapter_expansion_card_micro_atx_4_slot_full_height_10_mm_standoff/part_1"
+      }
+    ],
+    "hardware": [
+      {
+        "extension": ".glb",
+        "id": "hardware_nut_m3",
+        "material": "steel",
+        "name": "M3 hex nut",
+        "quantity": 4,
+        "repo": "oomp_hardware_bolt_version_5",
+        "key": "nut",
+        "md5": "632d2f1cf592d38bafebf6dcced02499",
+        "md5_6_alpha": "3vb5bz",
+        "short_url": "https://oom.lt/a/3vb5bz",
+        "short_label": "oom.lt/a/3vb5bz",
+        "identity_source": "https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 3
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 1
+}

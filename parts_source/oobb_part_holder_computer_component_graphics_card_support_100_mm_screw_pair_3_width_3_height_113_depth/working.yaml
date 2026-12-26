@@ -1,5 +1,8 @@
+assembly_required: true
+cut_stock: false
 depth: 113.0
 display_name: Graphics-card support pair, M6 x 100 mm screw
+evidence: Existing computer component CAD recipe and mounting data. Physical fit unverified.
 geometry:
   inner:
     bolt_head_max_height_mm: 4.15
@@ -123,6 +126,70 @@ geometry:
     sleeve_od_mm: 26.4
     sliding_clearance_mm: 0.4
     stem_length_mm: 110.0
+guide:
+  hardware:
+    bolt:
+      id: hardware_set_screw_m6_100_mm_length
+      name: M6 × 100 mm hex bolt
+      quantity: 1
+      repo: oomp_hardware_bolt_version_5
+    nut:
+      id: hardware_nut_m6
+      name: M6 hex nut
+      quantity: 2
+      repo: oomp_hardware_bolt_version_5
+  steps:
+  - action: Clear the sleeve recess. Lower one M6 nut into the hexagonal pocket inside
+      the wide sleeve.
+    add:
+    - outer
+    - retainer
+    move:
+      retainer:
+      - 0
+      - 0
+      - 130
+    title: Seat the sleeve nut
+  - action: Insert the M6 × 100 mm bolt from below. Tighten with a 10 mm socket so
+      the bolt stays fixed as the post turns.
+    add:
+    - bolt
+    move:
+      bolt:
+      - 0
+      - 0
+      - -104
+    title: Lock the bolt
+  - action: Seat the second M6 nut in the open end of the inner post. Keep the nut
+      captive as you turn the post upright.
+    add:
+    - inner
+    - adjuster
+    move:
+      adjuster:
+      - 0
+      - 0
+      - 130
+      inner:
+      - 0
+      - 0
+      - 155
+    title: Fit the adjustment nut
+  - action: Slide the post into the sleeve and turn it by hand onto the fixed bolt.
+      Set the height with the graphics card lifted clear.
+    add: []
+    move:
+      adjuster:
+      - 0
+      - 0
+      - 64.0
+      inner:
+      - 0
+      - 0
+      - 64.0
+    title: Engage the thread
+  subtitle: M6 × 100 mm bolt / 3 × 3 mounting plates
+  title: Graphics card support
 height: 3
 oobb_details:
   bolt_socket_depth_mm: 4.35
@@ -139,6 +206,17 @@ oobb_details:
   piece: pair
   plate_depth_mm: 3.0
   print_gap_mm: 10.0
+  printed_pieces:
+  - index: 1
+    name: Threaded inner post
+    plate: 1
+    role: inner
+    source: 3dpr_inner
+  - index: 2
+    name: Outer sleeve and foot
+    plate: 1
+    role: outer
+    source: 3dpr_outer
   retaining_nut_depth_mm: 5.2
   run_scad: true
   run_solidcraft: false

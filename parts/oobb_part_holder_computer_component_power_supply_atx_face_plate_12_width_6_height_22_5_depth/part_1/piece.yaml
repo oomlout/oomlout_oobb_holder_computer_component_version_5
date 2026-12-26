@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_power_supply_atx_face_plate_12_width_6_height_22_5_depth
+index: 1
+role: power_supply_face_plate
+name: Power supply face plate
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/7mp2ki_1
+  bip: https://oom.lt/bip/seminar_kiwi_cinnamon_range_1
+  md5: https://oom.lt/md5/c38f6c_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_power_supply_atx_face_plate_12_width_6_height_22_5_depth_1

@@ -1,0 +1,11 @@
+parent: oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth
+index: 9
+role: socket_4
+name: Socket insert 4
+folder: part_9
+plate: 1
+links:
+  a: https://oom.lt/a/3bpc6t_9
+  bip: https://oom.lt/bip/festival_scan_pledge_attack_9
+  md5: https://oom.lt/md5/553806_9
+  oomp: https://oom.lt/oomp/oobb_part_holder_computer_component_fan_140_mm_compact_11_width_11_height_3_depth_9
