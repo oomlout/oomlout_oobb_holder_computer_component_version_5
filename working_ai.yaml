@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_holder_computer_component_version_5/
   title: OOBB computer component holders
   featured: oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth
   purpose: Fit a fan, drive, power supply or card to an OOBB frame. Pick the holder by its mounting pattern and
