@@ -62,7 +62,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Compare hole centres and standoff height with the component drawing. Check cable access before closing the frame.
+**Check the result** — Compare hole centres and standoff height with the component drawing. Check cable access before closing the frame. For this fan, measure 105 mm between hole centres and allow for a 114 mm air opening. Choose inserts to match your screw heads.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf) · [First of 13 indexed pieces](part_1/)
 <!-- workshop:end -->

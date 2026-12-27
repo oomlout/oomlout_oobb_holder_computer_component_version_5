@@ -11,3 +11,4 @@ svglib
 PyMuPDF>=1.24
 playwright
 pytest
+-r showcase/requirements.txt

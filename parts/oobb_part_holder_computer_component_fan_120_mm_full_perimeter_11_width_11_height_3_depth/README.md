@@ -1,6 +1,10 @@
 # 120 mm fan plate, full perimeter, 11 × 11 OOBB
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — For this fan, measure 105 mm between hole centres and allow for a 114 mm air opening. Choose inserts to match your screw heads.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
