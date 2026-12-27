@@ -1,5 +1,19 @@
 # OOBB computer component holders
 
+<!-- workshop:start -->
+Fit a fan, drive, power supply or card to an OOBB frame. Pick the holder by its mounting pattern and the space needed for plugs.
+
+[Example design](parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/) · [Print project](parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/working.3mf) · [Print layout](parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/3dpr.stl) · [Offline guide](parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_holder_computer_component_fan_120_mm_full_perimeter_11_width_11_height_3_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a full-perimeter fan mount](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*A 120 mm fan sits on the 11 × 11 full-perimeter plate. The cable leaves at the edge, clear of the air opening. The OOMP fan and M3 fasteners illustrate the fit.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — For this fan, measure 105 mm between hole centres and allow for a 114 mm air opening. Choose inserts to match your screw heads.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 Choose a fan mount, drive tray, motherboard frame, power supply plate, expansion card bracket, NZXT grid adapter or adjustable graphics card support for the 15 mm OOBB grid.
 
 Built with [Oomlout’s OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) and the [computer component catalogue](https://github.com/oomlout/oomp_computer_version_5).

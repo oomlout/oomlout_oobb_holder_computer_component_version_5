@@ -1,5 +1,9 @@
 # ATX power supply faceplate with M6 and M3 top and side rails
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 [Open assembly guide](https://oomlout.github.io/oomlout_oobb_holder_computer_component_version_5/parts/oobb_part_holder_computer_component_power_supply_atx_face_plate_12_width_6_height_22_5_depth/assembly/assembly_instructions.html) · [Offline HTML](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf)
 
 [Print project](working.3mf) · [Production STL](3dpr.stl) · [OpenSCAD](3dpr.scad) · [Design definition](../../config/part_details/oobb_part_holder_computer_component_power_supply_atx_face_plate_12_width_6_height_22_5_depth/working.yaml) · [Build notes](README_AI.md)
